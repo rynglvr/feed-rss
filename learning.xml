@@ -5,7 +5,7 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Word of the Day, Big Idea, and Statistics — the daily learning posts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 16:01:12 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 23:59:25 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/learning.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Big Idea: The Simulation Argument — Daily Learning</title>
@@ -235,11 +235,8 @@
       <guid isPermaLink="false">700dd6ca-db36-4199-bb96-f33157216574</guid>
       <pubDate>Sat, 21 Nov 2026 15:01:09 GMT</pubDate>
       <category>Daily Learning</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/700dd6ca-db36-4199-bb96-f33157216574.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/700dd6ca-db36-4199-bb96-f33157216574.jpg"/>
       <description>In 2010, LessWrong user Roko proposed that a future superintelligent AI might simulate and punish anyone who knew about it but did nothing to help create it. The idea was broadly rejected because punishment after the AI exists cannot change whether it came into being.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/700dd6ca-db36-4199-bb96-f33157216574.jpg" alt="Big Idea: Roko&#x27;s Basilisk — Daily Learning"/></p>
-<p>In 2010, <a href="https://www.lesswrong.com/w/rokos-basilisk?version=1.7.0">LessWrong</a> user Roko proposed that a future superintelligent AI might simulate and punish anyone who knew about it but did nothing to help create it. The idea was broadly rejected because punishment after the AI exists cannot change whether it came into being.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>In 2010, <a href="https://www.lesswrong.com/w/rokos-basilisk?version=1.7.0">LessWrong</a> user Roko proposed that a future superintelligent AI might simulate and punish anyone who knew about it but did nothing to help create it. The idea was broadly rejected because punishment after the AI exists cannot change whether it came into being.</p>]]></content:encoded>
     </item>
     <item>
       <title>Word of the Day: noctivagant — Daily Learning</title>
@@ -247,11 +244,8 @@
       <guid isPermaLink="false">93ded6b3-6fbe-4623-9873-a40dd6d5e69e</guid>
       <pubDate>Sat, 21 Nov 2026 15:00:52 GMT</pubDate>
       <category>Daily Learning</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/93ded6b3-6fbe-4623-9873-a40dd6d5e69e.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/93ded6b3-6fbe-4623-9873-a40dd6d5e69e.jpg"/>
       <description>Noctivagant (nok-TIV-uh-gunt) is an adjective meaning wandering or active at night, from Latin nox (night) + vagari (to wander). The noctivagant fox slipped through the sleeping neighborhood long after the streetlights had flickered on, sharper than nocturnal because it captures the wandering, not just the wakefulness.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/93ded6b3-6fbe-4623-9873-a40dd6d5e69e.jpg" alt="Word of the Day: noctivagant — Daily Learning"/></p>
-<p><a href="https://Www.Etymonline.com/word/noctivagant">Noctivagant</a> (nok-TIV-uh-gunt) is an adjective meaning wandering or active at night, from Latin nox (night) + vagari (to wander). The noctivagant fox slipped through the sleeping neighborhood long after the streetlights had flickered on, sharper than nocturnal because it captures the wandering, not just the wakefulness.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><a href="https://Www.Etymonline.com/word/noctivagant">Noctivagant</a> (nok-TIV-uh-gunt) is an adjective meaning wandering or active at night, from Latin nox (night) + vagari (to wander). The noctivagant fox slipped through the sleeping neighborhood long after the streetlights had flickered on, sharper than nocturnal because it captures the wandering, not just the wakefulness.</p>]]></content:encoded>
     </item>
     <item>
       <title>Big Idea: The St. Petersburg Paradox — Daily Learning</title>
