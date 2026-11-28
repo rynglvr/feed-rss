@@ -5,8 +5,68 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 16:01:12 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 23:59:25 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Michelle Yeoh is Olwen in Blade Runner 2099</title>
+      <link>https://github.com/rynglvr/feed-rss#3f89d802-aa5f-4403-9126-35882145f2eb</link>
+      <guid isPermaLink="false">3f89d802-aa5f-4403-9126-35882145f2eb</guid>
+      <pubDate>Sat, 28 Nov 2026 23:32:43 GMT</pubDate>
+      <category>Sci-fi TV</category>
+      <description>All eight episodes premiered November 25, 2026 on Prime Video. The series is set 50 years after Blade Runner 2049, in a world where Replicants are now dominant.</description>
+      <content:encoded><![CDATA[<p>All eight episodes premiered November 25, 2026 on Prime Video. The series is set 50 years after Blade Runner 2049, in a world where Replicants are now dominant.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Iran used Starlink against U.S. forces, Post reports</title>
+      <link>https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/</link>
+      <guid isPermaLink="false">6e68e568-5b9a-489d-8280-7445f04abe5d</guid>
+      <pubDate>Sat, 28 Nov 2026 23:02:40 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/6e68e568-5b9a-489d-8280-7445f04abe5d.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/6e68e568-5b9a-489d-8280-7445f04abe5d.jpg"/>
+      <description>The Washington Post reported that Iran used Starlink for command and control and to oversee one-way attack drone operations early in the war. SpaceX later tightened Starlink sales with identity-verification requirements for resellers and paused its Indirect Reselling Program.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/6e68e568-5b9a-489d-8280-7445f04abe5d.jpg" alt="Iran used Starlink against U.S. forces, Post reports"/></p>
+<p><a href="https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/">The Washington Post</a> reported that Iran used Starlink for command and control and to oversee one-way attack drone operations early in the war. SpaceX later tightened Starlink sales with identity-verification requirements for resellers and paused its Indirect Reselling Program.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Google to require AI agents use MCP servers for Workspace</title>
+      <link>https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps</link>
+      <guid isPermaLink="false">3b972c04-9a20-4114-bcd2-db8bc6db770b</guid>
+      <pubDate>Sat, 28 Nov 2026 23:02:03 GMT</pubDate>
+      <category>Tech news</category>
+      <description>From February 1, 2027, AI agents accessing Workspace data must go through Google&#x27;s Workspace MCP servers or the Workspace CLI. Developer Gergely Orosz called that switch &#x27;good intentions but terrible execution&#x27; on November 26.</description>
+      <content:encoded><![CDATA[<p>From February 1, 2027, AI agents accessing Workspace data must go through <a href="https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps">Google&#x27;s Workspace MCP servers</a> or the Workspace CLI. Developer Gergely Orosz called that switch &#x27;good intentions but terrible execution&#x27; on November 26.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Trump-backed WLFI falls ~50% overnight</title>
+      <link>https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/</link>
+      <guid isPermaLink="false">5d1168d8-43ca-4cb1-831f-a21a95ea5d56</guid>
+      <pubDate>Sat, 28 Nov 2026 23:01:11 GMT</pubDate>
+      <category>Tech news</category>
+      <description>World Liberty Financial&#x27;s WLFI token was valued at around $0.018 on Saturday morning, down from $0.039 a day earlier. The company said Binance had automatically settled and closed outstanding perpetual futures contracts tied to the token.</description>
+      <content:encoded><![CDATA[<p>World Liberty Financial&#x27;s WLFI token was <a href="https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/">valued at around $0.018 on Saturday morning</a>, down from $0.039 a day earlier. The company said Binance had automatically settled and closed outstanding perpetual futures contracts tied to the token.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>AI data centres are crowding out defence suppliers</title>
+      <link>https://www.ft.com/content/76143592-b1c8-42d2-bf4c-17aa87255467</link>
+      <guid isPermaLink="false">db1b791e-61e9-4ce6-b746-89ab5c1d339e</guid>
+      <pubDate>Sat, 28 Nov 2026 23:00:25 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/db1b791e-61e9-4ce6-b746-89ab5c1d339e.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/db1b791e-61e9-4ce6-b746-89ab5c1d339e.jpg"/>
+      <description>America&#x27;s AI data-centre build-out is now competing with its aerospace and defence industry for the same workers, land, power and components. Despite almost $1tn of revenue in 2025, the industry buys in small volumes, so it has little purchasing power against the hyperscalers.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/db1b791e-61e9-4ce6-b746-89ab5c1d339e.jpg" alt="AI data centres are crowding out defence suppliers"/></p>
+<p>America&#x27;s <a href="https://www.ft.com/content/76143592-b1c8-42d2-bf4c-17aa87255467">AI data-centre build-out</a> is now competing with its aerospace and defence industry for the same workers, land, power and components. Despite almost $1tn of revenue in 2025, the industry buys in small volumes, so it has little purchasing power against the hyperscalers.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Gundam returns with a trailer for SEED Freedom Zero</title>
+      <link>https://movieweb.com/gundam-freedom-zero-new-trailer/</link>
+      <guid isPermaLink="false">e36989a9-9bc5-49ef-8cb5-0db5ec57a3cc</guid>
+      <pubDate>Sat, 28 Nov 2026 22:36:02 GMT</pubDate>
+      <category>Sci-fi anime</category>
+      <description>Mobile Suit Gundam SEED Freedom Zero finally has its official trailer. It opens in Japan on January 15, 2027, with North American theaters to follow in February.</description>
+      <content:encoded><![CDATA[<p><a href="https://movieweb.com/gundam-freedom-zero-new-trailer/">Mobile Suit Gundam SEED Freedom Zero</a> finally has its official trailer. It opens in Japan on January 15, 2027, with North American theaters to follow in February.</p>]]></content:encoded>
+    </item>
     <item>
       <title>A 52 KB engine runs a model in a browser tab</title>
       <link>https://tesseracted.com/experiments-llm-os/</link>
@@ -1255,11 +1315,8 @@
       <guid isPermaLink="false">102f7c4e-46fa-41c4-8b21-46dcf2fcb0ad</guid>
       <pubDate>Sat, 21 Nov 2026 15:35:09 GMT</pubDate>
       <category>Horror movies</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/102f7c4e-46fa-41c4-8b21-46dcf2fcb0ad.webp" type="image/webp" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/102f7c4e-46fa-41c4-8b21-46dcf2fcb0ad.webp"/>
       <description>Jason, the 13th Friday the 13th film, opens worldwide in theaters Friday, August 13, 2027, the first theatrical entry since the 2009 reboot. Principal photography wrapped November 18, 2026.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/102f7c4e-46fa-41c4-8b21-46dcf2fcb0ad.webp" alt="Steve Miner returns to direct Jason"/></p>
-<p><a href="https://www.fangoria.com/jason-new-friday-the-13th-release-date/">Jason</a>, the 13th Friday the 13th film, opens worldwide in theaters Friday, August 13, 2027, the first theatrical entry since the 2009 reboot. Principal photography wrapped November 18, 2026.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><a href="https://www.fangoria.com/jason-new-friday-the-13th-release-date/">Jason</a>, the 13th Friday the 13th film, opens worldwide in theaters Friday, August 13, 2027, the first theatrical entry since the 2009 reboot. Principal photography wrapped November 18, 2026.</p>]]></content:encoded>
     </item>
     <item>
       <title>METR finds rapid gains on AI research benchmarks — Axis of Ordinary</title>
@@ -1276,11 +1333,8 @@
       <guid isPermaLink="false">007338e0-c835-492a-9d39-d76203f29e44</guid>
       <pubDate>Sat, 21 Nov 2026 15:04:39 GMT</pubDate>
       <category>Mathematics</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/007338e0-c835-492a-9d39-d76203f29e44.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/007338e0-c835-492a-9d39-d76203f29e44.jpg"/>
       <description>From Axis of Ordinary — Links for 2026-11-20: Independent checkers accept Claude-assisted Riemann proof — Levent Alpöge released a Lean proof of the classical Riemann hypothesis and its generalization to Dirichlet L-functions, developed with Claude. Andrew Sutherland reports that the five headline theorems use only Lean&#x27;s three standard axioms and that the independent nanoda checker accepted the…</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/007338e0-c835-492a-9d39-d76203f29e44.jpg" alt="Claude-assisted Riemann hypothesis proof passes independent checks"/></p>
-<p>From <a href="https://axisofordinary.substack.com/p/links-for-2026-11-20">Axis of Ordinary — Links for 2026-11-20</a>: <a href="https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/">Independent checkers accept Claude-assisted Riemann proof</a> — Levent Alpöge released a Lean proof of the classical Riemann hypothesis and its generalization to Dirichlet L-functions, developed with Claude. Andrew Sutherland reports that the five headline theorems use only Lean&#x27;s three standard axioms and that the independent nanoda checker accepted the full proof. Later checks in the Lean community also succeeded. In his commentary, Scott Aaronson argues that mathematicians still have to distill the ideas into an argument people can read and reuse.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>From <a href="https://axisofordinary.substack.com/p/links-for-2026-11-20">Axis of Ordinary — Links for 2026-11-20</a>: <a href="https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/">Independent checkers accept Claude-assisted Riemann proof</a> — Levent Alpöge released a Lean proof of the classical Riemann hypothesis and its generalization to Dirichlet L-functions, developed with Claude. Andrew Sutherland reports that the five headline theorems use only Lean&#x27;s three standard axioms and that the independent nanoda checker accepted the full proof. Later checks in the Lean community also succeeded. In his commentary, Scott Aaronson argues that mathematicians still have to distill the ideas into an argument people can read and reuse.</p>]]></content:encoded>
     </item>
     <item>
       <title>A claimed singularity for unforced Navier–Stokes — Axis of Ordinary</title>
@@ -1306,11 +1360,8 @@
       <guid isPermaLink="false">db4c1af5-a6ac-40da-a277-9a5dddb431c8</guid>
       <pubDate>Sat, 21 Nov 2026 15:03:17 GMT</pubDate>
       <category>Statistics</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/db4c1af5-a6ac-40da-a277-9a5dddb431c8.webp" type="image/webp" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/db4c1af5-a6ac-40da-a277-9a5dddb431c8.webp"/>
       <description>Test 100 betting angles and 20 come back &quot;significant&quot; at a 5% false discovery rate, and expect about 1 of those 20 winners to be a mirage, since the rate is the expected share of claimed discoveries that are false positives. The Benjamini–Hochberg procedure is the standard way to hold that share in check, which is why genomics, A/B testing, and quant research lean on it when thousands of tests…</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/db4c1af5-a6ac-40da-a277-9a5dddb431c8.webp" alt="Statistics: The False Discovery Rate — Daily Learning"/></p>
-<p>Test 100 betting angles and 20 come back &quot;significant&quot; at a 5% <a href="https://www.publichealth.columbia.edu/research/population-health-methods/false-discovery-rate">false discovery rate</a>, and expect about 1 of those 20 winners to be a mirage, since the rate is the expected share of claimed discoveries that are false positives. The Benjamini–Hochberg procedure is the standard way to hold that share in check, which is why genomics, A/B testing, and quant research lean on it when thousands of tests run at once.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Test 100 betting angles and 20 come back &quot;significant&quot; at a 5% <a href="https://www.publichealth.columbia.edu/research/population-health-methods/false-discovery-rate">false discovery rate</a>, and expect about 1 of those 20 winners to be a mirage, since the rate is the expected share of claimed discoveries that are false positives. The Benjamini–Hochberg procedure is the standard way to hold that share in check, which is why genomics, A/B testing, and quant research lean on it when thousands of tests run at once.</p>]]></content:encoded>
     </item>
     <item>
       <title>SoftBank&#x27;s Son explored a possible $1T SK Hynix buyout</title>
@@ -1318,11 +1369,8 @@
       <guid isPermaLink="false">a1cc3ddc-3f0c-412e-abc5-15003fd3fc2e</guid>
       <pubDate>Sat, 21 Nov 2026 15:03:16 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a1cc3ddc-3f0c-412e-abc5-15003fd3fc2e.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a1cc3ddc-3f0c-412e-abc5-15003fd3fc2e.jpg"/>
       <description>Masayoshi Son recently approached Wall Street institutions about financing a possible trillion-dollar buyout of SK Hynix, The Information reported, citing people familiar with the matter. SoftBank says the deal is &quot;no longer under active consideration.&quot;</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a1cc3ddc-3f0c-412e-abc5-15003fd3fc2e.jpg" alt="SoftBank&#x27;s Son explored a possible $1T SK Hynix buyout"/></p>
-<p>Masayoshi Son recently approached Wall Street institutions about financing a <a href="https://www.techmeme.com/261120/p45#a261120p45">possible trillion-dollar buyout of SK Hynix</a>, The Information reported, citing people familiar with the matter. SoftBank says the deal is &quot;no longer under active consideration.&quot;</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Masayoshi Son recently approached Wall Street institutions about financing a <a href="https://www.techmeme.com/261120/p45#a261120p45">possible trillion-dollar buyout of SK Hynix</a>, The Information reported, citing people familiar with the matter. SoftBank says the deal is &quot;no longer under active consideration.&quot;</p>]]></content:encoded>
     </item>
     <item>
       <title>Nasdaq 100 fell 10.4% in its worst week in more than six years</title>
@@ -1330,59 +1378,8 @@
       <guid isPermaLink="false">2821b1a0-b1a2-46fe-b73f-b706415d960e</guid>
       <pubDate>Sat, 21 Nov 2026 15:02:47 GMT</pubDate>
       <category>Stock market</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2821b1a0-b1a2-46fe-b73f-b706415d960e.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2821b1a0-b1a2-46fe-b73f-b706415d960e.png"/>
       <description>The index fell 5.6% on Friday. Shares in Anthropic and Nvidia tumbled as fears over AI spending gripped Wall Street.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2821b1a0-b1a2-46fe-b73f-b706415d960e.png" alt="Nasdaq 100 fell 10.4% in its worst week in more than six years"/></p>
-<p>The index <a href="https://www.techmeme.com/261120/p42#a261120p42">fell 5.6% on Friday</a>. Shares in Anthropic and Nvidia tumbled as fears over AI spending gripped Wall Street.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Laser-trapped atoms may beat supercooled chips on qubit errors</title>
-      <link>https://www.techmeme.com/261121/p5#a261121p5</link>
-      <guid isPermaLink="false">c1cf15a0-dbc1-465f-936e-de50c72f0446</guid>
-      <pubDate>Sat, 21 Nov 2026 15:02:20 GMT</pubDate>
-      <category>Quantum physics</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c1cf15a0-dbc1-465f-936e-de50c72f0446.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c1cf15a0-dbc1-465f-936e-de50c72f0446.jpg"/>
-      <description>Laser-trapped atoms may make correcting qubit errors easier than the supercooled chips Google and others use. Infleqtion says its Sqale machine entangled 30 logical qubits using 80 physical qubits in September 2026.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c1cf15a0-dbc1-465f-936e-de50c72f0446.jpg" alt="Laser-trapped atoms may beat supercooled chips on qubit errors"/></p>
-<p><a href="https://www.techmeme.com/261121/p5#a261121p5">Laser-trapped atoms may make correcting qubit errors easier</a> than the supercooled chips Google and others use. Infleqtion says its Sqale machine entangled 30 logical qubits using 80 physical qubits in September 2026.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>DeepMind&#x27;s philosopher puts a number on machine consciousness</title>
-      <link>https://www.techmeme.com/261121/p6#a261121p6</link>
-      <guid isPermaLink="false">5be31bc5-3178-4ac3-9011-cffe64bb5779</guid>
-      <pubDate>Sat, 21 Nov 2026 15:01:42 GMT</pubDate>
-      <category>AI philosophy</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5be31bc5-3178-4ac3-9011-cffe64bb5779.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5be31bc5-3178-4ac3-9011-cffe64bb5779.jpg"/>
-      <description>In the Financial Times interview, Henry Shevlin puts the chance that existing models contain something that could be called a form of consciousness at roughly 20%. He joined Google DeepMind in May 2026 as its in-house Philosopher.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5be31bc5-3178-4ac3-9011-cffe64bb5779.jpg" alt="DeepMind&#x27;s philosopher puts a number on machine consciousness"/></p>
-<p>In <a href="https://www.techmeme.com/261121/p6#a261121p6">the Financial Times interview</a>, Henry Shevlin puts the chance that existing models contain something that could be called a form of consciousness at roughly 20%. He joined Google DeepMind in May 2026 as its in-house Philosopher.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Second FBI breach in recent months hits crime database</title>
-      <link>https://www.techmeme.com/261120/p44#a261120p44</link>
-      <guid isPermaLink="false">5c88da82-37c3-4da8-81e1-68eb45e181cf</guid>
-      <pubDate>Sat, 21 Nov 2026 15:00:57 GMT</pubDate>
-      <category>Cybersecurity</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5c88da82-37c3-4da8-81e1-68eb45e181cf.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5c88da82-37c3-4da8-81e1-68eb45e181cf.jpg"/>
-      <description>The FBI is investigating an apparent breach of its National Crime Information Center database, two people briefed on the investigation said. Law enforcement nationwide uses the database to share information on warrants and background checks.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5c88da82-37c3-4da8-81e1-68eb45e181cf.jpg" alt="Second FBI breach in recent months hits crime database"/></p>
-<p>The FBI is investigating an apparent breach of its <a href="https://www.techmeme.com/261120/p44#a261120p44">National Crime Information Center database</a>, two people briefed on the investigation said. Law enforcement nationwide uses the database to share information on warrants and background checks.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Conway the Machine releases new album OTIS</title>
-      <link>https://hip-hopvibe.com/uncategorized/stream-conway-the-machine-otis/</link>
-      <guid isPermaLink="false">42bf587c-3b0e-4168-a44a-2e19b6718f08</guid>
-      <pubDate>Sat, 21 Nov 2026 10:35:21 GMT</pubDate>
-      <category>Hip hop</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/42bf587c-3b0e-4168-a44a-2e19b6718f08.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/42bf587c-3b0e-4168-a44a-2e19b6718f08.jpg"/>
-      <description>Conway the Machine released OTIS on Friday, November 20. “Lupita!” puts Ghostface Killah, Raekwon, and Method Man together on one track.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/42bf587c-3b0e-4168-a44a-2e19b6718f08.jpg" alt="Conway the Machine releases new album OTIS"/></p>
-<p><a href="https://hip-hopvibe.com/uncategorized/stream-conway-the-machine-otis/">Conway the Machine</a> released OTIS on Friday, November 20. “Lupita!” puts Ghostface Killah, Raekwon, and Method Man together on one track.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>The index <a href="https://www.techmeme.com/261120/p42#a261120p42">fell 5.6% on Friday</a>. Shares in Anthropic and Nvidia tumbled as fears over AI spending gripped Wall Street.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
