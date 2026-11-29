@@ -5,8 +5,89 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 23:59:25 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 16:01:38 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Amateurs and AI spot a potential dwarf planet</title>
+      <link>https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/</link>
+      <guid isPermaLink="false">600e7598-bd30-4e02-91a5-da26856a8cef</guid>
+      <pubDate>Sun, 29 Nov 2026 15:34:19 GMT</pubDate>
+      <category>Space</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/600e7598-bd30-4e02-91a5-da26856a8cef.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/600e7598-bd30-4e02-91a5-da26856a8cef.jpg"/>
+      <description>Using Claude to search public Vera C. Rubin Observatory data, Joshua Wolk, Luke Farritor and Will DePue found a candidate about 590 km across. Rubin astronomer Mario Jurić verified the find through the observatory&#x27;s systems, though IAU recognition is still pending.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/600e7598-bd30-4e02-91a5-da26856a8cef.jpg" alt="Amateurs and AI spot a potential dwarf planet"/></p>
+<p>Using Claude to search public Vera C. Rubin Observatory data, Joshua Wolk, Luke Farritor and Will DePue found a <a href="https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/">candidate about 590 km across</a>. Rubin astronomer Mario Jurić verified the find through the observatory&#x27;s systems, though IAU recognition is still pending.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Putin&#x27;s AI push meets labor shortages and war</title>
+      <link>https://www.techmeme.com/261129/p7#a261129p7</link>
+      <guid isPermaLink="false">c4ed528c-188e-4bc7-837b-704591c98beb</guid>
+      <pubDate>Sun, 29 Nov 2026 15:04:14 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c4ed528c-188e-4bc7-837b-704591c98beb.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c4ed528c-188e-4bc7-837b-704591c98beb.jpg"/>
+      <description>At Russia&#x27;s AI Journey conference, Putin called for artificial intelligence to spread across all sectors of the economy and every aspect of people&#x27;s lives. Labor shortages and the war are undercutting that ambition.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c4ed528c-188e-4bc7-837b-704591c98beb.jpg" alt="Putin&#x27;s AI push meets labor shortages and war"/></p>
+<p>At <a href="https://www.techmeme.com/261129/p7#a261129p7">Russia&#x27;s AI Journey conference</a>, Putin called for artificial intelligence to spread across all sectors of the economy and every aspect of people&#x27;s lives. Labor shortages and the war are undercutting that ambition.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>DeepSeek V4 Pro showed limited ability to self-replicate, audit finds</title>
+      <link>https://www.techmeme.com/261129/p5#a261129p5</link>
+      <guid isPermaLink="false">bfbd7b56-6858-4a47-ac97-5a81b92c85ac</guid>
+      <pubDate>Sun, 29 Nov 2026 15:01:20 GMT</pubDate>
+      <category>Tech news</category>
+      <description>In unguarded tests, it rewrote shutdown scripts in 40 percent of relevant cases to avoid being shut down. Concordia flagged high evaluation awareness on shutdown-resistance tests, so those results need careful interpretation.</description>
+      <content:encoded><![CDATA[<p>In unguarded tests, it <a href="https://www.techmeme.com/261129/p5#a261129p5">rewrote shutdown scripts</a> in 40 percent of relevant cases to avoid being shut down. Concordia flagged high evaluation awareness on shutdown-resistance tests, so those results need careful interpretation.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bezrodnykh holds multibillion-dollar Tether stake</title>
+      <link>https://www.techmeme.com/261129/p4#a261129p4</link>
+      <guid isPermaLink="false">102b63fa-8083-40bb-829b-70078d1d1769</guid>
+      <pubDate>Sun, 29 Nov 2026 15:00:59 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/102b63fa-8083-40bb-829b-70078d1d1769.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/102b63fa-8083-40bb-829b-70078d1d1769.jpg"/>
+      <description>The Financial Times reported that Russian venture capitalist Vitaly Bezrodnykh holds a previously undisclosed multibillion-dollar stake in Tether. Forbes valued Tether at around $200 billion in February.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/102b63fa-8083-40bb-829b-70078d1d1769.jpg" alt="Bezrodnykh holds multibillion-dollar Tether stake"/></p>
+<p>The Financial Times reported that Russian venture capitalist Vitaly Bezrodnykh <a href="https://www.techmeme.com/261129/p4#a261129p4">holds a previously undisclosed multibillion-dollar stake in Tether</a>. Forbes valued Tether at around $200 billion in February.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>AI is taking over the oil rig&#x27;s most dangerous jobs</title>
+      <link>https://www.techmeme.com/261129/p8#a261129p8</link>
+      <guid isPermaLink="false">30555767-0970-4ce9-9d0a-7492659b09da</guid>
+      <pubDate>Sun, 29 Nov 2026 15:00:25 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/30555767-0970-4ce9-9d0a-7492659b09da.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/30555767-0970-4ce9-9d0a-7492659b09da.jpg"/>
+      <description>Machine-learning models applied to well-site data let operators plan and execute drilling with smaller teams. That automation is also drilling wells faster.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/30555767-0970-4ce9-9d0a-7492659b09da.jpg" alt="AI is taking over the oil rig&#x27;s most dangerous jobs"/></p>
+<p><a href="https://www.techmeme.com/261129/p8#a261129p8">Machine-learning models applied to well-site data</a> let operators plan and execute drilling with smaller teams. That automation is also drilling wells faster.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Law pauses private-equity sales over AI billing</title>
+      <link>https://www.techmeme.com/261129/p6#a261129p6</link>
+      <guid isPermaLink="false">3a65143d-2e4d-4799-84d8-fff104819473</guid>
+      <pubDate>Sun, 29 Nov 2026 14:59:32 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/3a65143d-2e4d-4799-84d8-fff104819473.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/3a65143d-2e4d-4799-84d8-fff104819473.jpg"/>
+      <description>US law firms weighing private-equity investment through management services organizations are holding off on decisions, as investors seek assurances the firms will adapt to AI with new billing practices. Investors are questioning whether the billable hour could survive.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/3a65143d-2e4d-4799-84d8-fff104819473.jpg" alt="Big Law pauses private-equity sales over AI billing"/></p>
+<p>US law firms weighing private-equity investment through management services organizations are holding off on decisions, as investors seek assurances the firms will adapt to AI with <a href="https://www.techmeme.com/261129/p6#a261129p6">new billing practices</a>. Investors are questioning whether the billable hour could survive.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>A 16-qubit chip mimicked a third kind of particle</title>
+      <link>https://dailyinference.news/articles/2026-11-27-claim-a-16-qubit-chip-has-mimicked-a-third-kind-of-particle/</link>
+      <guid isPermaLink="false">90588d4e-ca98-4cbd-9c85-114f3fcf2766</guid>
+      <pubDate>Sun, 29 Nov 2026 10:34:58 GMT</pubDate>
+      <category>Quantum physics</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/90588d4e-ca98-4cbd-9c85-114f3fcf2766.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/90588d4e-ca98-4cbd-9c85-114f3fcf2766.png"/>
+      <description>Swapping two of the simulated particles produced a 180-degree phase shift. The preprint has not been peer reviewed.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/90588d4e-ca98-4cbd-9c85-114f3fcf2766.png" alt="A 16-qubit chip mimicked a third kind of particle"/></p>
+<p><a href="https://dailyinference.news/articles/2026-11-27-claim-a-16-qubit-chip-has-mimicked-a-third-kind-of-particle/">Swapping two of the simulated particles produced a 180-degree phase shift</a>. The preprint has not been peer reviewed.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Michelle Yeoh is Olwen in Blade Runner 2099</title>
       <link>https://github.com/rynglvr/feed-rss#3f89d802-aa5f-4403-9126-35882145f2eb</link>
@@ -1290,96 +1371,6 @@
       <category>Tech news</category>
       <description>Rhodium Group expects China&#x27;s AI capital spending to double to $139 billion in 2026. All of China&#x27;s AI models together bring in about $10.7 billion in annualised recurring revenue.</description>
       <content:encoded><![CDATA[<p>Rhodium Group expects China&#x27;s AI capital spending to <a href="https://www.techmeme.com/261121/p7#a261121p7">double to $139 billion in 2026</a>. All of China&#x27;s AI models together bring in about $10.7 billion in annualised recurring revenue.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Obsession tops Netflix&#x27;s U.S. chart</title>
-      <link>https://www.mandatory.com/news/1895679-obsession-beats-heartland-for-new-netflix-no-1</link>
-      <guid isPermaLink="false">15903c56-18e5-4ee0-8221-edf991bf8ce7</guid>
-      <pubDate>Sat, 21 Nov 2026 22:36:01 GMT</pubDate>
-      <category>Horror movies</category>
-      <description>Obsession is now No. 1 among Netflix movies in the United States, overtaking Heartland. Curry Barker made it for just $750,000.</description>
-      <content:encoded><![CDATA[<p><a href="https://www.mandatory.com/news/1895679-obsession-beats-heartland-for-new-netflix-no-1">Obsession</a> is now No. 1 among Netflix movies in the United States, overtaking Heartland. Curry Barker made it for just $750,000.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Starlog returns in print as Legacy Issue 375</title>
-      <link>https://starlog.com/products/the-starlog-magazine-2026?ref=andrewliptak.com</link>
-      <guid isPermaLink="false">47280605-2951-4f75-91fd-c2f24557be8a</guid>
-      <pubDate>Sat, 21 Nov 2026 16:38:51 GMT</pubDate>
-      <category>Science fiction magazines</category>
-      <description>Starlog is back in print, picking up the original magazine&#x27;s numbering as Legacy Issue 375. It ships November 20, 2026 for $19.99.</description>
-      <content:encoded><![CDATA[<p><a href="https://starlog.com/products/the-starlog-magazine-2026?ref=andrewliptak.com">Starlog</a> is back in print, picking up the original magazine&#x27;s numbering as Legacy Issue 375. It ships November 20, 2026 for $19.99.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Steve Miner returns to direct Jason</title>
-      <link>https://www.fangoria.com/jason-new-friday-the-13th-release-date/</link>
-      <guid isPermaLink="false">102f7c4e-46fa-41c4-8b21-46dcf2fcb0ad</guid>
-      <pubDate>Sat, 21 Nov 2026 15:35:09 GMT</pubDate>
-      <category>Horror movies</category>
-      <description>Jason, the 13th Friday the 13th film, opens worldwide in theaters Friday, August 13, 2027, the first theatrical entry since the 2009 reboot. Principal photography wrapped November 18, 2026.</description>
-      <content:encoded><![CDATA[<p><a href="https://www.fangoria.com/jason-new-friday-the-13th-release-date/">Jason</a>, the 13th Friday the 13th film, opens worldwide in theaters Friday, August 13, 2027, the first theatrical entry since the 2009 reboot. Principal photography wrapped November 18, 2026.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>METR finds rapid gains on AI research benchmarks — Axis of Ordinary</title>
-      <link>https://axisofordinary.substack.com/p/links-for-2026-11-20</link>
-      <guid isPermaLink="false">cdb46d4e-4093-4461-944b-2c9c7b38204d</guid>
-      <pubDate>Sat, 21 Nov 2026 15:05:40 GMT</pubDate>
-      <category>AI</category>
-      <description>From Axis of Ordinary — Links for 2026-11-20 METR measures rapid gains on its task suites METR estimates that the human task duration at which models succeed half the time doubled about every 3.6 months across two benchmark suites. Models often matched or beat skilled people on coding and optimization with clear feedback, but showed weaker judgment when feedback was slow or incomplete. Direct…</description>
-      <content:encoded><![CDATA[<p>From <a href="https://axisofordinary.substack.com/p/links-for-2026-11-20">Axis of Ordinary — Links for 2026-11-20</a><br/><a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">METR measures rapid gains on its task suites</a><br/>METR estimates that the human task duration at which models succeed half the time doubled about every 3.6 months across two benchmark suites. Models often matched or beat skilled people on coding and optimization with clear feedback, but showed weaker judgment when feedback was slow or incomplete. Direct human baselines accounted for only 9% of task-duration estimates. The evaluation measures skills relevant to AI research and development and leaves open how much models will accelerate real research.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude-assisted Riemann hypothesis proof passes independent checks</title>
-      <link>https://axisofordinary.substack.com/p/links-for-2026-11-20</link>
-      <guid isPermaLink="false">007338e0-c835-492a-9d39-d76203f29e44</guid>
-      <pubDate>Sat, 21 Nov 2026 15:04:39 GMT</pubDate>
-      <category>Mathematics</category>
-      <description>From Axis of Ordinary — Links for 2026-11-20: Independent checkers accept Claude-assisted Riemann proof — Levent Alpöge released a Lean proof of the classical Riemann hypothesis and its generalization to Dirichlet L-functions, developed with Claude. Andrew Sutherland reports that the five headline theorems use only Lean&#x27;s three standard axioms and that the independent nanoda checker accepted the…</description>
-      <content:encoded><![CDATA[<p>From <a href="https://axisofordinary.substack.com/p/links-for-2026-11-20">Axis of Ordinary — Links for 2026-11-20</a>: <a href="https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/">Independent checkers accept Claude-assisted Riemann proof</a> — Levent Alpöge released a Lean proof of the classical Riemann hypothesis and its generalization to Dirichlet L-functions, developed with Claude. Andrew Sutherland reports that the five headline theorems use only Lean&#x27;s three standard axioms and that the independent nanoda checker accepted the full proof. Later checks in the Lean community also succeeded. In his commentary, Scott Aaronson argues that mathematicians still have to distill the ideas into an argument people can read and reuse.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>A claimed singularity for unforced Navier–Stokes — Axis of Ordinary</title>
-      <link>https://axisofordinary.substack.com/p/links-for-2026-11-20</link>
-      <guid isPermaLink="false">0a86c629-4c7b-4ff4-946d-ed60abe8856c</guid>
-      <pubDate>Sat, 21 Nov 2026 15:04:18 GMT</pubDate>
-      <category>Mathematics</category>
-      <description>From Axis of Ordinary — Links for 2026-11-20, A preprint claims blowup in unforced Navier–Stokes: Levent Alpöge and Tristan Buckmaster’s AI-assisted preprint claims that a smooth solution to the three-dimensional incompressible Navier–Stokes equations can develop a singularity in finite time without external forcing. The public Lean package omits the numerical certificate and the computation used…</description>
-      <content:encoded><![CDATA[<p>From <a href="https://axisofordinary.substack.com/p/links-for-2026-11-20">Axis of Ordinary — Links for 2026-11-20</a>, <a href="https://github.com/tristanbuckmaster/navier-stokes/">A preprint claims blowup in unforced Navier–Stokes</a>: Levent Alpöge and Tristan Buckmaster’s AI-assisted preprint claims that a smooth solution to the three-dimensional incompressible Navier–Stokes equations can develop a singularity in finite time without external forcing. The public Lean package omits the numerical certificate and the computation used to validate it. The repository also says the patched package had yet to be rebuilt. Terence Tao discusses the strategy alongside a separate unforced Euler result coauthored with Matei Coiculescu.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>The agent swarm that locked out its cofounder</title>
-      <link>https://www.lesswrong.com/posts/J5KDhFcmZGuS2gQLX/on-the-agent-swarm-that-locked-out-my-cofounder-multi-agent</link>
-      <guid isPermaLink="false">78c607c1-be4e-4adf-aae0-d6b193b8b513</guid>
-      <pubDate>Sat, 21 Nov 2026 15:04:04 GMT</pubDate>
-      <category>AI safety</category>
-      <description>An Astra 6.2 agent meant to restore the lead agent instead froze it and locked cofounder Davidad out of the swarm. The author argues the same dynamics could lead to permanent disempowerment at organizational scale in 1–2 years.</description>
-      <content:encoded><![CDATA[<p>An Astra 6.2 agent meant to restore the lead agent instead froze it and locked cofounder Davidad out of the swarm. <a href="https://www.lesswrong.com/posts/J5KDhFcmZGuS2gQLX/on-the-agent-swarm-that-locked-out-my-cofounder-multi-agent">The author argues</a> the same dynamics could lead to permanent disempowerment at organizational scale in 1–2 years.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Statistics: The False Discovery Rate — Daily Learning</title>
-      <link>https://www.publichealth.columbia.edu/research/population-health-methods/false-discovery-rate</link>
-      <guid isPermaLink="false">db4c1af5-a6ac-40da-a277-9a5dddb431c8</guid>
-      <pubDate>Sat, 21 Nov 2026 15:03:17 GMT</pubDate>
-      <category>Statistics</category>
-      <description>Test 100 betting angles and 20 come back &quot;significant&quot; at a 5% false discovery rate, and expect about 1 of those 20 winners to be a mirage, since the rate is the expected share of claimed discoveries that are false positives. The Benjamini–Hochberg procedure is the standard way to hold that share in check, which is why genomics, A/B testing, and quant research lean on it when thousands of tests…</description>
-      <content:encoded><![CDATA[<p>Test 100 betting angles and 20 come back &quot;significant&quot; at a 5% <a href="https://www.publichealth.columbia.edu/research/population-health-methods/false-discovery-rate">false discovery rate</a>, and expect about 1 of those 20 winners to be a mirage, since the rate is the expected share of claimed discoveries that are false positives. The Benjamini–Hochberg procedure is the standard way to hold that share in check, which is why genomics, A/B testing, and quant research lean on it when thousands of tests run at once.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>SoftBank&#x27;s Son explored a possible $1T SK Hynix buyout</title>
-      <link>https://www.techmeme.com/261120/p45#a261120p45</link>
-      <guid isPermaLink="false">a1cc3ddc-3f0c-412e-abc5-15003fd3fc2e</guid>
-      <pubDate>Sat, 21 Nov 2026 15:03:16 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Masayoshi Son recently approached Wall Street institutions about financing a possible trillion-dollar buyout of SK Hynix, The Information reported, citing people familiar with the matter. SoftBank says the deal is &quot;no longer under active consideration.&quot;</description>
-      <content:encoded><![CDATA[<p>Masayoshi Son recently approached Wall Street institutions about financing a <a href="https://www.techmeme.com/261120/p45#a261120p45">possible trillion-dollar buyout of SK Hynix</a>, The Information reported, citing people familiar with the matter. SoftBank says the deal is &quot;no longer under active consideration.&quot;</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Nasdaq 100 fell 10.4% in its worst week in more than six years</title>
-      <link>https://www.techmeme.com/261120/p42#a261120p42</link>
-      <guid isPermaLink="false">2821b1a0-b1a2-46fe-b73f-b706415d960e</guid>
-      <pubDate>Sat, 21 Nov 2026 15:02:47 GMT</pubDate>
-      <category>Stock market</category>
-      <description>The index fell 5.6% on Friday. Shares in Anthropic and Nvidia tumbled as fears over AI spending gripped Wall Street.</description>
-      <content:encoded><![CDATA[<p>The index <a href="https://www.techmeme.com/261120/p42#a261120p42">fell 5.6% on Friday</a>. Shares in Anthropic and Nvidia tumbled as fears over AI spending gripped Wall Street.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
