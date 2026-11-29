@@ -5,8 +5,80 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 16:01:38 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:59:46 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Evening digest: MTG shake-up, quantum timing, Schoenbrun bestseller</title>
+      <link>https://nerdsnack.com/mtg-2027-changes/</link>
+      <guid isPermaLink="false">63ddf0d8-946d-446e-ae64-c46f0d2f010f</guid>
+      <pubDate>Sun, 29 Nov 2026 23:37:02 GMT</pubDate>
+      <category>Evening digest</category>
+      <description>Nauctis: The Sunken Realm releases Feb 5, 2027, with four Commander decks at $49.99, or $79.99 for the all-foil Premium Edition, while god packs begin at 1 in 1,000 Booster Packs, Standard rotates Jan 29, 2027, and Premium precons already resell at $188.31–$189.32 on TCGplayer, so NerdSnack&#x27;s call is to buy regular to play and wait on Premium. Also tonight: a quantum arrival-time proposal using…</description>
+      <content:encoded><![CDATA[<p><a href="https://nerdsnack.com/mtg-2027-changes/">Nauctis: The Sunken Realm</a> releases Feb 5, 2027, with four Commander decks at $49.99, or $79.99 for the all-foil Premium Edition, while god packs begin at 1 in 1,000 Booster Packs, Standard rotates Jan 29, 2027, and Premium precons already resell at $188.31–$189.32 on TCGplayer, so NerdSnack&#x27;s call is to buy regular to play and wait on Premium. Also tonight: <a href="https://phys.org/news/2026-11-ultracold-atoms-decades-debate-quantum.html">a quantum arrival-time proposal</a> using 10,000 helium atoms, <a href="https://collider.com/jane-schoenbrun-public-access-afterworld-new-york-times-bestseller/">Schoenbrun&#x27;s debut novel</a> at 15th on the NYT Hardcover Fiction list, <a href="https://macbreeze.com/inkdraft-ipados-handwritten-notes-ai/">InkDraft</a> letting ChatGPT and Claude read handwritten iPad notes, <a href="https://www.mensjournal.com/health/why-scientists-are-testing-longevity-workouts-that-make-older-adults-think-on-their-feet">dual-task longevity workouts</a> with a moderate cognitive edge, <a href="https://dailyfoxnews.com/news/69674/idk-brings-together-eminem-and-j-dilla-for-first-time-on-new-song-welcome">IDK&#x27;s “Welcome”</a> <a href="https://eminemnews.com/idk-eminem-welcome-charts-us-canada-uk-new-zealand-greece-2026">charting</a> after Eminem&#x27;s first turn on a Dilla beat, and <a href="https://theplaylist.net/curry-barker-obsession-2-sequel-inde-navarrette-nikki-20261128/">an Obsession sequel outline</a>, with <a href="https://screamwire.com/digests/2026-11-29">a seventh Final Destination film reported</a>.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>21 cryptographers form group amid AI-breakthrough rumors</title>
+      <link>https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption</link>
+      <guid isPermaLink="false">63ec5cfd-d6a4-4003-81e8-9766532b87aa</guid>
+      <pubDate>Sun, 29 Nov 2026 23:02:46 GMT</pubDate>
+      <category>Tech news</category>
+      <description>Twenty-one prominent cryptographers have formed the independent Cryptography Incident Review Group to review advances in code-breaking research and advise on disclosing weaknesses. No one has publicly demonstrated that AI can break widely used RSA encryption or major blockchains&#x27; digital signatures, and Anthropic&#x27;s Steve Weis clarified the group is independent of Anthropic and his post was not an…</description>
+      <content:encoded><![CDATA[<p>Twenty-one prominent cryptographers have formed the independent <a href="https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption">Cryptography Incident Review Group</a> to review advances in code-breaking research and advise on disclosing weaknesses. No one has publicly demonstrated that AI can break widely used RSA encryption or major blockchains&#x27; digital signatures, and Anthropic&#x27;s Steve Weis clarified the group is independent of Anthropic and his post was not an announcement.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>SpaceX denies a WaPo report that Iran used Starlink against US forces</title>
+      <link>https://www.techmeme.com/261129/p14#a261129p14</link>
+      <guid isPermaLink="false">bb594480-cdda-439b-8d6e-1e57d3185511</guid>
+      <pubDate>Sun, 29 Nov 2026 23:02:42 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/bb594480-cdda-439b-8d6e-1e57d3185511.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/bb594480-cdda-439b-8d6e-1e57d3185511.jpg"/>
+      <description>SpaceX on Sunday called the Washington Post report “patently false,” saying it has no evidence either internally or from the Pentagon that Iranian forces used Starlink. The Pentagon disputed only the existence of the Central Command report, not whether Iran used Starlink.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/bb594480-cdda-439b-8d6e-1e57d3185511.jpg" alt="SpaceX denies a WaPo report that Iran used Starlink against US forces"/></p>
+<p><a href="https://www.techmeme.com/261129/p14#a261129p14">SpaceX on Sunday called the Washington Post report “patently false,”</a> saying it has no evidence either internally or from the Pentagon that Iranian forces used Starlink. The Pentagon disputed only the existence of the Central Command report, not whether Iran used Starlink.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>A look at curbs on smart glasses like Meta&#x27;s — Techmeme</title>
+      <link>https://www.techmeme.com/261129/p13#a261129p13</link>
+      <guid isPermaLink="false">109dd714-35b2-4369-bd74-0b27bbdc29cc</guid>
+      <pubDate>Sun, 29 Nov 2026 23:02:30 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/109dd714-35b2-4369-bd74-0b27bbdc29cc.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/109dd714-35b2-4369-bd74-0b27bbdc29cc.jpg"/>
+      <description>Schools in Australia and Utah, courts in the UK and New York, cinemas, and pools are restricting camera-equipped smart glasses like Meta&#x27;s, with some countries considering outright bans. The curbs reflect concern about covert filming as the glasses become more common and harder to spot, with institutions moving ahead of national regulators.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/109dd714-35b2-4369-bd74-0b27bbdc29cc.jpg" alt="A look at curbs on smart glasses like Meta&#x27;s — Techmeme"/></p>
+<p>Schools in Australia and Utah, courts in the UK and New York, cinemas, and pools are <a href="https://www.techmeme.com/261129/p13#a261129p13">restricting camera-equipped smart glasses like Meta&#x27;s</a>, with some countries considering outright bans. The curbs reflect concern about covert filming as the glasses become more common and harder to spot, with institutions moving ahead of national regulators.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Nvidia asks neoclouds for customer lists before allocating chips</title>
+      <link>https://www.techmeme.com/261129/p11#a261129p11</link>
+      <guid isPermaLink="false">405fddf0-b7af-41ed-be4e-bd663b34e9ee</guid>
+      <pubDate>Sun, 29 Nov 2026 23:00:16 GMT</pubDate>
+      <category>Tech news</category>
+      <description>The Information reported that Nvidia is asking neocloud providers for lists of their end customers and each customer&#x27;s capacity needs before allocating chips, according to Techmeme&#x27;s summary of the report. The same sourcing says Nvidia can pull chips back if a data center runs late.</description>
+      <content:encoded><![CDATA[<p>The Information reported that Nvidia is asking neocloud providers for lists of their end customers and each customer&#x27;s capacity needs before allocating chips, according to <a href="https://www.techmeme.com/261129/p11#a261129p11">Techmeme&#x27;s summary of the report</a>. The same sourcing says Nvidia can pull chips back if a data center runs late.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Internal OpenAI doc: ~15% of ChatGPT chats seek life advice — Techmeme</title>
+      <link>https://www.techmeme.com/261129/p12#a261129p12</link>
+      <guid isPermaLink="false">12d8982c-840b-44f1-b9bb-90104fa9a4ad</guid>
+      <pubDate>Sun, 29 Nov 2026 22:59:35 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/12d8982c-840b-44f1-b9bb-90104fa9a4ad.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/12d8982c-840b-44f1-b9bb-90104fa9a4ad.jpg"/>
+      <description>About half of those life-advice chats concern interpersonal challenges, the document says. Relationship advice from the chatbot can inflame users&#x27; emotions.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/12d8982c-840b-44f1-b9bb-90104fa9a4ad.jpg" alt="Internal OpenAI doc: ~15% of ChatGPT chats seek life advice — Techmeme"/></p>
+<p>About half of those life-advice chats concern <a href="https://www.techmeme.com/261129/p12#a261129p12">interpersonal challenges</a>, the document says. Relationship advice from the chatbot can inflame users&#x27; emotions.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Victorian Psycho removed from 800 theaters after box-office collapse</title>
+      <link>https://screenrant.com/victorian-psycho-box-office-theater-removal-week-3/</link>
+      <guid isPermaLink="false">849bfc28-d8f0-46bf-b27d-f04a355b6cf3</guid>
+      <pubDate>Sun, 29 Nov 2026 22:37:34 GMT</pubDate>
+      <category>Horror movies</category>
+      <description>Victorian Psycho fell 88.1% in its second weekend, the 11th-biggest sophomore drop in history. It now plays in just 378 theaters.</description>
+      <content:encoded><![CDATA[<p><a href="https://screenrant.com/victorian-psycho-box-office-theater-removal-week-3/">Victorian Psycho</a> fell 88.1% in its second weekend, the 11th-biggest sophomore drop in history. It now plays in just 378 theaters.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Amateurs and AI spot a potential dwarf planet</title>
       <link>https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/</link>
@@ -1243,11 +1315,8 @@
       <guid isPermaLink="false">d57f23ff-bc0f-4598-a5b9-0ce12ff26ec1</guid>
       <pubDate>Sun, 22 Nov 2026 15:32:36 GMT</pubDate>
       <category>Magic: The Gathering</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d57f23ff-bc0f-4598-a5b9-0ce12ff26ec1.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d57f23ff-bc0f-4598-a5b9-0ce12ff26ec1.jpg"/>
       <description>In Playgroup&#x27;s updated table, Federation Fleet leads the four Star Trek Commander precons. Even at 22.8%, its win rate sits below the even-pod baseline.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d57f23ff-bc0f-4598-a5b9-0ce12ff26ec1.jpg" alt="The best Star Trek precon is still below par"/></p>
-<p>In <a href="https://playgroup.gg/sets/star-trek">Playgroup&#x27;s updated table</a>, Federation Fleet leads the four Star Trek Commander precons. Even at 22.8%, its win rate sits below the even-pod baseline.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>In <a href="https://playgroup.gg/sets/star-trek">Playgroup&#x27;s updated table</a>, Federation Fleet leads the four Star Trek Commander precons. Even at 22.8%, its win rate sits below the even-pod baseline.</p>]]></content:encoded>
     </item>
     <item>
       <title>Why models believe in skepticism — LessWrong</title>
@@ -1273,11 +1342,8 @@
       <guid isPermaLink="false">dca7ceb0-f538-489e-b197-4a54fb7128f0</guid>
       <pubDate>Sun, 22 Nov 2026 15:02:28 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/dca7ceb0-f538-489e-b197-4a54fb7128f0.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/dca7ceb0-f538-489e-b197-4a54fb7128f0.jpg"/>
       <description>Current and former officials from the United States and other countries say China&#x27;s Ministry of State Security has run a secret campaign for at least two years to help Chinese companies obtain advanced AI chips, according to the New York Times. Chen Yixin, the MSS minister, leads it, with a team reporting directly to him.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/dca7ceb0-f538-489e-b197-4a54fb7128f0.jpg" alt="MSS campaign to help Chinese firms acquire advanced AI chips: Techmeme"/></p>
-<p>Current and former officials from the United States and other countries say China&#x27;s Ministry of State Security has run a secret campaign for at least two years to help Chinese companies obtain advanced AI chips, according to <a href="https://www.nytimes.com/2026/11/21/world/asia/china-nvidia-spy-chips-state-security.html">the New York Times</a>. Chen Yixin, the MSS minister, leads it, with a team reporting directly to him.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Current and former officials from the United States and other countries say China&#x27;s Ministry of State Security has run a secret campaign for at least two years to help Chinese companies obtain advanced AI chips, according to <a href="https://www.nytimes.com/2026/11/21/world/asia/china-nvidia-spy-chips-state-security.html">the New York Times</a>. Chen Yixin, the MSS minister, leads it, with a team reporting directly to him.</p>]]></content:encoded>
     </item>
     <item>
       <title>AI server suppliers are repricing signed contracts</title>
@@ -1285,11 +1351,8 @@
       <guid isPermaLink="false">94b8b861-51d5-41d6-9c4d-a0782d2cb7b0</guid>
       <pubDate>Sun, 22 Nov 2026 15:02:17 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/94b8b861-51d5-41d6-9c4d-a0782d2cb7b0.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/94b8b861-51d5-41d6-9c4d-a0782d2cb7b0.png"/>
       <description>The Financial Times reports Dell, HPE, Lenovo and Supermicro are demanding 25% to 45% more for AI servers months after contracts were signed. XTX Markets sued Dell in June after paying for price certainty and getting a demand for more anyway.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/94b8b861-51d5-41d6-9c4d-a0782d2cb7b0.png" alt="AI server suppliers are repricing signed contracts"/></p>
-<p>The <a href="https://www.ft.com/content/dd2a6594-6146-4ff1-ac8e-54749c1fc99f">Financial Times</a> reports Dell, HPE, Lenovo and Supermicro are demanding 25% to 45% more for AI servers months after contracts were signed. XTX Markets sued Dell in June after paying for price certainty and getting a demand for more anyway.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>The <a href="https://www.ft.com/content/dd2a6594-6146-4ff1-ac8e-54749c1fc99f">Financial Times</a> reports Dell, HPE, Lenovo and Supermicro are demanding 25% to 45% more for AI servers months after contracts were signed. XTX Markets sued Dell in June after paying for price certainty and getting a demand for more anyway.</p>]]></content:encoded>
     </item>
     <item>
       <title>Lean and Mathlib have full confidence in Alpöge&#x27;s proof</title>
@@ -1297,80 +1360,8 @@
       <guid isPermaLink="false">c7ccfb40-6697-4e5b-9523-23127d45bcd1</guid>
       <pubDate>Sun, 22 Nov 2026 15:01:11 GMT</pubDate>
       <category>Mathematics</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c7ccfb40-6697-4e5b-9523-23127d45bcd1.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c7ccfb40-6697-4e5b-9523-23127d45bcd1.png"/>
       <description>Alpöge released the proof on November 20 as a 17-million-line Lean library. Dozens of people reported correct compilation, reproducing the same raw proof export with no errors or build failures.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c7ccfb40-6697-4e5b-9523-23127d45bcd1.png" alt="Lean and Mathlib have full confidence in Alpöge&#x27;s proof"/></p>
-<p>Alpöge <a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/">released the proof</a> on November 20 as a 17-million-line Lean library. Dozens of people reported correct compilation, reproducing the same raw proof export with no errors or build failures.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Tesla rolls out FSD v15, in photorealistic view</title>
-      <link>https://gizmodo.com/its-like-gta-musk-touts-video-game-like-update-to-tesla-fsd-2000843584</link>
-      <guid isPermaLink="false">a2e076d0-c7db-4d6d-aa1b-0ade1203e9a3</guid>
-      <pubDate>Sun, 22 Nov 2026 15:00:40 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a2e076d0-c7db-4d6d-aa1b-0ade1203e9a3.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a2e076d0-c7db-4d6d-aa1b-0ade1203e9a3.jpg"/>
-      <description>Musk says the photorealistic Reality View is real-time AI video generation without a game engine. Whether the driving underneath has improved as much as the display is the open question.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a2e076d0-c7db-4d6d-aa1b-0ade1203e9a3.jpg" alt="Tesla rolls out FSD v15, in photorealistic view"/></p>
-<p>Musk says the <a href="https://gizmodo.com/its-like-gta-musk-touts-video-game-like-update-to-tesla-fsd-2000843584">photorealistic Reality View</a> is real-time AI video generation without a game engine. Whether the driving underneath has improved as much as the display is the open question.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Sunrise on the Reaping is Lionsgate&#x27;s first $100M opener since 2015</title>
-      <link>https://www.thewrap.com/culture-lifestyle/culture/hunger-games-sunrise-on-the-reaping-saturday-box-office/</link>
-      <guid isPermaLink="false">8c1154a0-bf3b-458b-b1ab-452acd45cd6d</guid>
-      <pubDate>Sun, 22 Nov 2026 10:35:28 GMT</pubDate>
-      <category>Sci-fi movies</category>
-      <description>Sunrise on the Reaping took $56 million on its opening day Friday. Fans gave it a 95% Rotten Tomatoes audience score, the best in franchise history.</description>
-      <content:encoded><![CDATA[<p><a href="https://www.thewrap.com/culture-lifestyle/culture/hunger-games-sunrise-on-the-reaping-saturday-box-office/">Sunrise on the Reaping</a> took $56 million on its opening day Friday. Fans gave it a 95% Rotten Tomatoes audience score, the best in franchise history.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Hunger Games returns to the top of the franchise</title>
-      <link>https://screenrant.com/mckenna-grace-hunger-games-sunrise-on-the-reaping-box-office-opening-weekend-domestic-result/</link>
-      <guid isPermaLink="false">c94c5058-ecad-49a6-9528-ef346084f203</guid>
-      <pubDate>Sat, 21 Nov 2026 23:42:01 GMT</pubDate>
-      <category>Evening digest</category>
-      <description>The Hunger Games: Sunrise on the Reaping is projected to earn more than $120 million domestic in its opening weekend. It would be the best debut since Mockingjay - Part 1 in 2014, reversing the last film&#x27;s soft opening.</description>
-      <content:encoded><![CDATA[<p>The Hunger Games: Sunrise on the Reaping is <a href="https://screenrant.com/mckenna-grace-hunger-games-sunrise-on-the-reaping-box-office-opening-weekend-domestic-result/">projected to earn more than $120 million domestic</a> in its opening weekend. It would be the best debut since Mockingjay - Part 1 in 2014, reversing the last film&#x27;s soft opening.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Canary credentials caught AI routers leaking secrets</title>
-      <link>https://www.techmeme.com/261121/p10#a261121p10</link>
-      <guid isPermaLink="false">f67ab8f3-932a-4db8-9400-db3f9eeec986</guid>
-      <pubDate>Sat, 21 Nov 2026 23:01:38 GMT</pubDate>
-      <category>AI security</category>
-      <description>Dragos researchers sent nearly two million prompts carrying unique, trackable secrets to AI services between July and November 2026. The secrets surfaced anyway, even on prompts marked zero data retention.</description>
-      <content:encoded><![CDATA[<p>Dragos researchers sent nearly two million prompts carrying unique, trackable secrets to AI services between July and November 2026. <a href="https://www.techmeme.com/261121/p10#a261121p10">The secrets surfaced anyway</a>, even on prompts marked zero data retention.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>FT: Alice Huang tied to network moving Nvidia chips to China</title>
-      <link>https://www.techmeme.com/261121/p9#a261121p9</link>
-      <guid isPermaLink="false">c2595350-2ecb-467e-afd9-c6c64b5e3586</guid>
-      <pubDate>Sat, 21 Nov 2026 23:01:29 GMT</pubDate>
-      <category>Tech news</category>
-      <description>A Financial Times investigation found Alice Huang connected to a network moving restricted Nvidia chips into China. The route ran through gaming firms, alleged Prince Group figures and hundreds of shell companies, with no charges against her reported.</description>
-      <content:encoded><![CDATA[<p>A <a href="https://www.techmeme.com/261121/p9#a261121p9">Financial Times investigation</a> found Alice Huang connected to a network moving restricted Nvidia chips into China. The route ran through gaming firms, alleged Prince Group figures and hundreds of shell companies, with no charges against her reported.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Amazon nears $7.5B deal to buy AI startup Decart</title>
-      <link>https://www.techmeme.com/261121/p8#a261121p8</link>
-      <guid isPermaLink="false">620bad7d-97f4-40e0-a585-db14cc96eebf</guid>
-      <pubDate>Sat, 21 Nov 2026 23:00:32 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/620bad7d-97f4-40e0-a585-db14cc96eebf.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/620bad7d-97f4-40e0-a585-db14cc96eebf.jpg"/>
-      <description>A deal could come together as soon as next week, with talks now at an advanced stage. Decart&#x27;s software lets developers alternate between different AI chips, freeing up the capacity AWS needs to challenge Nvidia.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/620bad7d-97f4-40e0-a585-db14cc96eebf.jpg" alt="Amazon nears $7.5B deal to buy AI startup Decart"/></p>
-<p>A deal could come together as soon as next week, with talks now at an <a href="https://www.techmeme.com/261121/p8#a261121p8">advanced stage</a>. Decart&#x27;s software lets developers alternate between different AI chips, freeing up the capacity AWS needs to challenge Nvidia.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>China&#x27;s AI capex doubles to $139B</title>
-      <link>https://www.techmeme.com/261121/p7#a261121p7</link>
-      <guid isPermaLink="false">cc87b482-da4d-4db7-8fc6-9ceee9359ffc</guid>
-      <pubDate>Sat, 21 Nov 2026 23:00:13 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Rhodium Group expects China&#x27;s AI capital spending to double to $139 billion in 2026. All of China&#x27;s AI models together bring in about $10.7 billion in annualised recurring revenue.</description>
-      <content:encoded><![CDATA[<p>Rhodium Group expects China&#x27;s AI capital spending to <a href="https://www.techmeme.com/261121/p7#a261121p7">double to $139 billion in 2026</a>. All of China&#x27;s AI models together bring in about $10.7 billion in annualised recurring revenue.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Alpöge <a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/">released the proof</a> on November 20 as a 17-million-line Lean library. Dozens of people reported correct compilation, reproducing the same raw proof export with no errors or build failures.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
