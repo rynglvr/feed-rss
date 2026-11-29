@@ -5,8 +5,41 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Word of the Day, Big Idea, and Statistics — the daily learning posts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 23:59:25 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 16:01:38 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/learning.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Big Idea: The Chinese Room — Daily Learning</title>
+      <link>http://www.britannica.com/topic/Chinese-room-argument</link>
+      <guid isPermaLink="false">1e2225bc-d776-4f25-9331-4ba2c9122f95</guid>
+      <pubDate>Sun, 29 Nov 2026 15:05:51 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>In 1980 John Searle imagined the Chinese Room, a person who knows no Chinese following a rulebook in a locked room and returning fluent Chinese answers without understanding a word. His point was that shuffling symbols by rules is not grasping what they mean, so a fluent machine may only simulate understanding.</description>
+      <content:encoded><![CDATA[<p>In 1980 John Searle imagined <a href="http://www.britannica.com/topic/Chinese-room-argument">the Chinese Room</a>, a person who knows no Chinese following a rulebook in a locked room and returning fluent Chinese answers without understanding a word. His point was that shuffling symbols by rules is not grasping what they mean, so a fluent machine may only simulate understanding.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Word of the Day: petrichor — Daily Learning</title>
+      <link>https://www.csiro.au/en/news/All/Articles/2015/March/The-smell-of-rain-how-our-scientists-invented-a-new-word</link>
+      <guid isPermaLink="false">51ce0d5d-53ff-4d79-9eba-94607c1028df</guid>
+      <pubDate>Sun, 29 Nov 2026 15:02:21 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/51ce0d5d-53ff-4d79-9eba-94607c1028df.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/51ce0d5d-53ff-4d79-9eba-94607c1028df.jpg"/>
+      <description>petrichor (PET-ri-kor) is a noun for the earthy scent rain releases from dry soil, coined in 1964 by Isabel Joy Bear and Richard Thomas from the Greek petra, stone, and ichor, the blood of the gods. When the shower passed, petrichor hung in the air over the sun-baked pavement.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/51ce0d5d-53ff-4d79-9eba-94607c1028df.jpg" alt="Word of the Day: petrichor — Daily Learning"/></p>
+<p><a href="https://www.csiro.au/en/news/All/Articles/2015/March/The-smell-of-rain-how-our-scientists-invented-a-new-word">petrichor</a> (PET-ri-kor) is a noun for the earthy scent rain releases from dry soil, coined in 1964 by Isabel Joy Bear and Richard Thomas from the Greek petra, stone, and ichor, the blood of the gods. When the shower passed, petrichor hung in the air over the sun-baked pavement.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Likelihood Ratios — Daily Learning</title>
+      <link>http://clinicalbiostats.com/tutorials/actuarial-exam-p/interpreting-likelihood-ratios-as-evidence/</link>
+      <guid isPermaLink="false">5b584ca5-2dcb-4e00-a880-2eb8f3107b0d</guid>
+      <pubDate>Sun, 29 Nov 2026 15:01:24 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5b584ca5-2dcb-4e00-a880-2eb8f3107b0d.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5b584ca5-2dcb-4e00-a880-2eb8f3107b0d.png"/>
+      <description>A likelihood ratio tells you how much more likely a clue is if one idea is true than if a rival idea is true. A tell that shows up twice as often when your opponent is bluffing than when they are strong has a likelihood ratio of 2, so starting at 1-to-9 against a bluff, it moves you to 2-to-9.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5b584ca5-2dcb-4e00-a880-2eb8f3107b0d.png" alt="Statistics: Likelihood Ratios — Daily Learning"/></p>
+<p>A <a href="http://clinicalbiostats.com/tutorials/actuarial-exam-p/interpreting-likelihood-ratios-as-evidence/">likelihood ratio</a> tells you how much more likely a clue is if one idea is true than if a rival idea is true. A tell that shows up twice as often when your opponent is bluffing than when they are strong has a likelihood ratio of 2, so starting at 1-to-9 against a bluff, it moves you to 2-to-9.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Big Idea: The Simulation Argument — Daily Learning</title>
       <link>https://ora.ox.ac.uk/objects/uuid:44c386c4-5d9e-4ecf-a47c-9631a2a59747/download_file?file_format=pdf&amp;safe_filename=Are%2Byou%2Bliving%2Bin%2Ba%2Bcomputer%2Bsimulation%253F&amp;type_of_work=Journal+article</link>
@@ -462,33 +495,6 @@
       <category>Daily Learning</category>
       <description>Liminal, pronounced LIM-ih-nul, is an adjective for a transitional, in-between state. That strange quiet hour between finishing a project and starting the next is a liminal one.</description>
       <content:encoded><![CDATA[<p>Liminal, pronounced LIM-ih-nul, is an adjective for a <a href="https://www.merriam-webster.com/dictionary/liminal">transitional, in-between state</a>. That strange quiet hour between finishing a project and starting the next is a liminal one.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Big Idea: The Gettier Problem — Daily Learning</title>
-      <link>https://plato.stanford.edu/entries/knowledge-analysis/</link>
-      <guid isPermaLink="false">ad4a43e2-09a3-4fdf-a1b8-16a40032ade6</guid>
-      <pubDate>Thu, 12 Nov 2026 15:29:21 GMT</pubDate>
-      <category>Daily Learning</category>
-      <description>In June 1963, Edmund Gettier argued in a three-page paper that justified true belief is not enough for knowledge. Smith had good reason to believe the man who would get the job had ten coins in his pocket, yet he was right only because he himself got the job and had ten coins himself.</description>
-      <content:encoded><![CDATA[<p>In June 1963, Edmund Gettier argued in a three-page paper that <a href="https://plato.stanford.edu/entries/knowledge-analysis/">justified true belief</a> is not enough for knowledge. Smith had good reason to believe the man who would get the job had ten coins in his pocket, yet he was right only because he himself got the job and had ten coins himself.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Anodyne: too bland to object to</title>
-      <link>https://www.merriam-webster.com/dictionary/anodyne</link>
-      <guid isPermaLink="false">29864319-5cc3-4dea-a9f0-75076f2e74b6</guid>
-      <pubDate>Thu, 12 Nov 2026 15:28:39 GMT</pubDate>
-      <category>Daily Learning</category>
-      <description>Anodyne (AN-uh-dyne) is, per Merriam-Webster, not likely to offend or arouse tensions, and as a noun it is something that soothes pain. &quot;The otherwise anodyne comments sounded quite inflammatory when taken out of context&quot; shows the useful distinction: it is merely too bland to object to, not genuinely harmless.</description>
-      <content:encoded><![CDATA[<p>Anodyne (AN-uh-dyne) is, per <a href="https://www.merriam-webster.com/dictionary/anodyne">Merriam-Webster</a>, not likely to offend or arouse tensions, and as a noun it is something that soothes pain. &quot;The otherwise anodyne comments sounded quite inflammatory when taken out of context&quot; shows the useful distinction: it is merely too bland to object to, not genuinely harmless.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Statistics: Publication Bias - Daily Learning</title>
-      <link>https://www.scribbr.com/research-bias/publication-bias/</link>
-      <guid isPermaLink="false">3459fc60-f395-4852-af61-190bbc2c2ea2</guid>
-      <pubDate>Thu, 12 Nov 2026 15:28:13 GMT</pubDate>
-      <category>Daily Learning</category>
-      <description>Publication bias, as Scribbr defined it in October 2022, is what happens when exciting, positive results get published while null or boring ones stay unpublished in a drawer, the file-drawer problem. Imagine 20 labs test a useless betting system and, by chance, one finds a “significant” edge, and only that study gets published, so readers see a system that works.</description>
-      <content:encoded><![CDATA[<p><a href="https://www.scribbr.com/research-bias/publication-bias/">Publication bias</a>, as Scribbr defined it in October 2022, is what happens when exciting, positive results get published while null or boring ones stay unpublished in a drawer, the file-drawer problem. Imagine 20 labs test a useless betting system and, by chance, one finds a “significant” edge, and only that study gets published, so readers see a system that works.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
