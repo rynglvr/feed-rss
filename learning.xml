@@ -5,8 +5,41 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Word of the Day, Big Idea, and Statistics — the daily learning posts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 23:59:46 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:02:51 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/learning.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Statistics: Shrinkage estimation — Daily Learning</title>
+      <link>https://www.statometrics.com/academy/ratings-and-models/shrinkage</link>
+      <guid isPermaLink="false">90d862cb-c342-43d8-9f77-31f652ff5a5c</guid>
+      <pubDate>Mon, 30 Nov 2026 15:28:23 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/90d862cb-c342-43d8-9f77-31f652ff5a5c.webp" type="image/webp" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/90d862cb-c342-43d8-9f77-31f652ff5a5c.webp"/>
+      <description>A team that has gone over 2.5 goals in 5 of its first 6 matches looks like an 83% proposition, but shrinkage pulls that noisy rate toward the 52% league average, landing at about 58%, so at a book price of 1.60 the apparent edge disappears. The same pull is the James–Stein surprise: when you estimate three or more things at once, shrinking each toward the average beats the raw numbers on total…</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/90d862cb-c342-43d8-9f77-31f652ff5a5c.webp" alt="Statistics: Shrinkage estimation — Daily Learning"/></p>
+<p>A team that has gone over 2.5 goals in 5 of its first 6 matches looks like an 83% proposition, but <a href="https://www.statometrics.com/academy/ratings-and-models/shrinkage">shrinkage</a> pulls that noisy rate toward the 52% league average, landing at about 58%, so at a book price of 1.60 the apparent edge disappears. The same pull is the <a href="https://r-statistics.co/Empirical-Bayes-in-R.html">James–Stein surprise</a>: when you estimate three or more things at once, shrinking each toward the average beats the raw numbers on total error, even for unrelated quantities.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Hard Problem of Consciousness — Daily Learning</title>
+      <link>http://consc.net/papers/facing.pdf</link>
+      <guid isPermaLink="false">c6cd5946-91b0-4593-8a0b-a0be858db0c0</guid>
+      <pubDate>Mon, 30 Nov 2026 15:27:08 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>In a 1995 paper, David Chalmers framed the hard problem of consciousness as a single question: why brain activity comes with subjective experience at all, the redness of red or the ache of pain. If even a complete account of the neurons and functions leaves that question open, how would we ever know whether a machine that did everything you do actually feels anything?</description>
+      <content:encoded><![CDATA[<p>In a <a href="http://consc.net/papers/facing.pdf">1995 paper</a>, David Chalmers framed the hard problem of consciousness as a single question: why brain activity comes with subjective experience at all, the redness of red or the ache of pain. If even a complete account of the neurons and functions leaves that question open, how would we ever know whether a machine that did everything you do actually feels anything?</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Word of the Day: synecdoche — Daily Learning</title>
+      <link>https://www.merriam-webster.com/grammar/synecdoche-metonymy-usage-differences?ref=certainsound.net</link>
+      <guid isPermaLink="false">639713f8-4e59-4259-8fc0-0d7edaa366e3</guid>
+      <pubDate>Mon, 30 Nov 2026 15:09:55 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/639713f8-4e59-4259-8fc0-0d7edaa366e3.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/639713f8-4e59-4259-8fc0-0d7edaa366e3.jpg"/>
+      <description>Synecdoche (sih-NECK-duh-key) is a noun for a figure of speech in which a part stands for the whole, or, less commonly, the whole for a part. She showed off her new wheels, meaning her new car.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/639713f8-4e59-4259-8fc0-0d7edaa366e3.jpg" alt="Word of the Day: synecdoche — Daily Learning"/></p>
+<p><a href="https://www.merriam-webster.com/grammar/synecdoche-metonymy-usage-differences?ref=certainsound.net">Synecdoche</a> (sih-NECK-duh-key) is a noun for a figure of speech in which a part stands for the whole, or, less commonly, the whole for a part. She showed off her new wheels, meaning her new car.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Big Idea: The Chinese Room — Daily Learning</title>
       <link>http://www.britannica.com/topic/Chinese-room-argument</link>
@@ -462,33 +495,6 @@
       <category>Daily Learning</category>
       <description>Numinous (NOO-min-uhs) is an adjective describing something that evokes awe, wonder, or the presence of something sacred, mysterious, or beyond ordinary understanding. Standing among the weathered stones of an ancient ruin, she felt a numinous hush, as if something sacred were still listening.</description>
       <content:encoded><![CDATA[<p><a href="https://www.oxfordlearnersdictionaries.com/definition/english/numinous">Numinous</a> (NOO-min-uhs) is an adjective describing something that evokes awe, wonder, or the presence of something sacred, mysterious, or beyond ordinary understanding. Standing among the weathered stones of an ancient ruin, she felt a numinous hush, as if something sacred were still listening.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Statistics: Credible vs. Confidence Intervals — Daily Learning</title>
-      <link>https://en.wikipedia.org/wiki/Credible_interval</link>
-      <guid isPermaLink="false">7627183e-39df-422c-96a3-692ee3e5deab</guid>
-      <pubDate>Fri, 13 Nov 2026 15:33:40 GMT</pubDate>
-      <category>Daily Learning</category>
-      <description>After a quarterback&#x27;s first 40 throws, a model might put his true completion rate between 58% and 68%, and as a 95% credible interval that means you are 95% sure his true rate is in there. The confidence interval from the same data can look identical on paper, yet it answers a different question: if you repeated the procedure many times, about 95% of the intervals it produced would contain the…</description>
-      <content:encoded><![CDATA[<p>After a quarterback&#x27;s first 40 throws, a model might put his true completion rate between 58% and 68%, and as a 95% <a href="https://en.wikipedia.org/wiki/Credible_interval">credible interval</a> that means you are 95% sure his true rate is in there. The confidence interval from the same data can look identical on paper, yet it answers a different question: if you repeated the procedure many times, about 95% of the intervals it produced would contain the true value.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Big Idea: The Simulation Argument — Daily Learning</title>
-      <link>https://simulation-argument.com/simulation.html</link>
-      <guid isPermaLink="false">e21bfaed-9394-4dbb-aeb8-be4638109d77</guid>
-      <pubDate>Fri, 13 Nov 2026 15:28:30 GMT</pubDate>
-      <category>Daily Learning</category>
-      <description>Nick Bostrom&#x27;s 2003 argument is that a posthuman civilization could run so many detailed simulations of conscious minds that the simulated would vastly outnumber the real. That leaves three options: humanity goes extinct before reaching that stage, posthumans almost never run such simulations, or we are almost certainly living in one.</description>
-      <content:encoded><![CDATA[<p><a href="https://simulation-argument.com/simulation.html">Nick Bostrom&#x27;s 2003 argument</a> is that a posthuman civilization could run so many detailed simulations of conscious minds that the simulated would vastly outnumber the real. That leaves three options: humanity goes extinct before reaching that stage, posthumans almost never run such simulations, or we are almost certainly living in one.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Word of the Day: liminal — Daily Learning</title>
-      <link>https://www.merriam-webster.com/dictionary/liminal</link>
-      <guid isPermaLink="false">dab1c8a2-c090-4cca-8642-1fcaa910958a</guid>
-      <pubDate>Fri, 13 Nov 2026 15:27:26 GMT</pubDate>
-      <category>Daily Learning</category>
-      <description>Liminal, pronounced LIM-ih-nul, is an adjective for a transitional, in-between state. That strange quiet hour between finishing a project and starting the next is a liminal one.</description>
-      <content:encoded><![CDATA[<p>Liminal, pronounced LIM-ih-nul, is an adjective for a <a href="https://www.merriam-webster.com/dictionary/liminal">transitional, in-between state</a>. That strange quiet hour between finishing a project and starting the next is a liminal one.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
