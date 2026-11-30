@@ -5,7 +5,7 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Word of the Day, Big Idea, and Statistics — the daily learning posts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 16:01:38 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:59:46 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/learning.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Big Idea: The Chinese Room — Daily Learning</title>
@@ -235,11 +235,8 @@
       <guid isPermaLink="false">f9f3cce6-8324-4e6c-a425-f1c6ebd91af2</guid>
       <pubDate>Sun, 22 Nov 2026 15:05:13 GMT</pubDate>
       <category>Daily Learning</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f9f3cce6-8324-4e6c-a425-f1c6ebd91af2.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f9f3cce6-8324-4e6c-a425-f1c6ebd91af2.png"/>
       <description>Frank Jackson&#x27;s Knowledge Argument imagines Mary, a brilliant colour scientist who knows all the physical facts about vision yet has spent her whole life in a black-and-white room and never seen colour. When she steps out and sees a red tomato for the first time, Jackson says she learns something new, what it is like to see red, and that leaves the question of whether a machine that knew…</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f9f3cce6-8324-4e6c-a425-f1c6ebd91af2.png" alt="Big Idea: Mary&#x27;s Room — Daily Learning"/></p>
-<p>Frank Jackson&#x27;s <a href="http://seop.illc.uva.nl/entries/qualia-knowledge/">Knowledge Argument</a> imagines Mary, a brilliant colour scientist who knows all the physical facts about vision yet has spent her whole life in a black-and-white room and never seen colour. When she steps out and sees a red tomato for the first time, Jackson says she learns something new, what it is like to see red, and that leaves the question of whether a machine that knew everything about a mind would know what having one feels like.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Frank Jackson&#x27;s <a href="http://seop.illc.uva.nl/entries/qualia-knowledge/">Knowledge Argument</a> imagines Mary, a brilliant colour scientist who knows all the physical facts about vision yet has spent her whole life in a black-and-white room and never seen colour. When she steps out and sees a red tomato for the first time, Jackson says she learns something new, what it is like to see red, and that leaves the question of whether a machine that knew everything about a mind would know what having one feels like.</p>]]></content:encoded>
     </item>
     <item>
       <title>Word of the Day: quiddity — Daily Learning</title>
@@ -256,11 +253,8 @@
       <guid isPermaLink="false">8dd83dea-5b86-4050-818b-d36a8afda9a5</guid>
       <pubDate>Sun, 22 Nov 2026 15:01:15 GMT</pubDate>
       <category>Daily Learning</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8dd83dea-5b86-4050-818b-d36a8afda9a5.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8dd83dea-5b86-4050-818b-d36a8afda9a5.png"/>
       <description>When you can&#x27;t collect more data, resample the data you already have, drawing many new samples of the same size with replacement and recomputing your statistic each time. The spread of those values is your uncertainty: 100 poker sessions averaging +$12 a session might land between +$4 and +$20 in 95% of 10,000 resamples.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8dd83dea-5b86-4050-818b-d36a8afda9a5.png" alt="Statistics: Bootstrapping — Daily Learning"/></p>
-<p>When you can&#x27;t collect more data, <a href="https://casrai.org/guides/bootstrapping-statistics">resample the data you already have</a>, drawing many new samples of the same size with replacement and recomputing your statistic each time. The spread of those values is your uncertainty: 100 poker sessions averaging +$12 a session might land between +$4 and +$20 in 95% of 10,000 resamples.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>When you can&#x27;t collect more data, <a href="https://casrai.org/guides/bootstrapping-statistics">resample the data you already have</a>, drawing many new samples of the same size with replacement and recomputing your statistic each time. The spread of those values is your uncertainty: 100 poker sessions averaging +$12 a session might land between +$4 and +$20 in 95% of 10,000 resamples.</p>]]></content:encoded>
     </item>
     <item>
       <title>Big Idea: Roko&#x27;s Basilisk — Daily Learning</title>
