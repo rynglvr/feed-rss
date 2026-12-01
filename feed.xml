@@ -5,8 +5,83 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:02:50 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:01:58 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Drake sweeps Billboard&#x27;s year-end hip-hop charts</title>
+      <link>https://www.hotnewhiphop.com/1017371-drake-artist-of-year-billboard-for-ninth-time-hip-hop-news</link>
+      <guid isPermaLink="false">20468304-c9fc-4a38-866b-a0fe2c801100</guid>
+      <pubDate>Mon, 30 Nov 2026 23:35:48 GMT</pubDate>
+      <category>Hip hop and rap</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/20468304-c9fc-4a38-866b-a0fe2c801100.webp" type="image/webp" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/20468304-c9fc-4a38-866b-a0fe2c801100.webp"/>
+      <description>Billboard named Drake its Top R&amp;B/Hip-Hop Artist of 2026 on Monday, November 30, a record ninth time. ICEMAN topped the year-end Top R&amp;B/Hip-Hop Albums chart.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/20468304-c9fc-4a38-866b-a0fe2c801100.webp" alt="Drake sweeps Billboard&#x27;s year-end hip-hop charts"/></p>
+<p>Billboard named Drake its <a href="https://www.hotnewhiphop.com/1017371-drake-artist-of-year-billboard-for-ninth-time-hip-hop-news">Top R&amp;B/Hip-Hop Artist of 2026</a> on Monday, November 30, a record ninth time. ICEMAN topped the year-end Top R&amp;B/Hip-Hop Albums chart.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Filings show nearly a dozen ties between the Trump family and Nvidia</title>
+      <link>https://www.techmeme.com/261130/p48#a261130p48</link>
+      <guid isPermaLink="false">cf6b1d27-1a22-4130-b1a8-3f43d0715dc9</guid>
+      <pubDate>Mon, 30 Nov 2026 23:06:55 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/cf6b1d27-1a22-4130-b1a8-3f43d0715dc9.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/cf6b1d27-1a22-4130-b1a8-3f43d0715dc9.jpg"/>
+      <description>President Trump directly holds millions of dollars in Nvidia stock. At several tech companies, his sons are officers at firms that co-invest alongside Nvidia.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/cf6b1d27-1a22-4130-b1a8-3f43d0715dc9.jpg" alt="Filings show nearly a dozen ties between the Trump family and Nvidia"/></p>
+<p>President Trump directly holds <a href="https://www.techmeme.com/261130/p48#a261130p48">millions of dollars in Nvidia stock</a>. At several tech companies, his sons are officers at firms that co-invest alongside Nvidia.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenAI proposes principles to keep human control of superintelligence</title>
+      <link>https://www.techmeme.com/261130/p40#a261130p40</link>
+      <guid isPermaLink="false">7ff9f98a-e7b7-46bb-a731-6b89ed6ab16f</guid>
+      <pubDate>Mon, 30 Nov 2026 23:05:02 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7ff9f98a-e7b7-46bb-a731-6b89ed6ab16f.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7ff9f98a-e7b7-46bb-a731-6b89ed6ab16f.png"/>
+      <description>Under the proposal, progress beyond successive capability thresholds would first require demonstrating that sufficient safeguards are in place. It also sets evolving limits on how smart superintelligence can become relative to people.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7ff9f98a-e7b7-46bb-a731-6b89ed6ab16f.png" alt="OpenAI proposes principles to keep human control of superintelligence"/></p>
+<p>Under <a href="https://www.techmeme.com/261130/p40#a261130p40">the proposal</a>, progress beyond successive capability thresholds would first require demonstrating that sufficient safeguards are in place. It also sets evolving limits on how smart superintelligence can become relative to people.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anthropic plans to announce a quantum algorithm that can break ML-KEM</title>
+      <link>https://www.techmeme.com/261130/p45#a261130p45</link>
+      <guid isPermaLink="false">b32d7968-f1d6-429a-90d3-ab752d762546</guid>
+      <pubDate>Mon, 30 Nov 2026 23:03:37 GMT</pubDate>
+      <category>Tech news</category>
+      <description>ML-KEM is the NIST post-quantum standard meant to keep information safe once quantum computers can break older encryption, according to The Guardian via Techmeme. No machine exists that could run it, so the break stays theoretical for now.</description>
+      <content:encoded><![CDATA[<p>ML-KEM is the NIST post-quantum standard meant to keep information safe once quantum computers can break older encryption, <a href="https://www.techmeme.com/261130/p45#a261130p45">according to The Guardian via Techmeme</a>. No machine exists that could run it, so the break stays theoretical for now.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Crux AI seeks to boost its loan to up to $29B — Techmeme</title>
+      <link>https://www.techmeme.com/261130/p44#a261130p44</link>
+      <guid isPermaLink="false">69a8a4dc-e5d9-4bbb-9789-8f5f70ab1453</guid>
+      <pubDate>Mon, 30 Nov 2026 23:02:28 GMT</pubDate>
+      <category>Tech news</category>
+      <description>Crux AI wants the extra borrowing to buy more of Google&#x27;s tensor processing units to lease out as compute. Techmeme, citing Bloomberg, reports it has approached banks about lifting its loan to as much as $29B.</description>
+      <content:encoded><![CDATA[<p>Crux AI wants the extra borrowing to buy more of Google&#x27;s tensor processing units to lease out as compute. <a href="https://www.techmeme.com/261130/p44#a261130p44">Techmeme</a>, citing Bloomberg, reports it has approached banks about lifting its loan to as much as $29B.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>GPU rental rates fell 20%+ as the AI compute market loosens — Techmeme</title>
+      <link>https://www.techmeme.com/261130/p43#a261130p43</link>
+      <guid isPermaLink="false">2ca6dfd2-a6e6-4e97-99c1-f3026ee74ff6</guid>
+      <pubDate>Mon, 30 Nov 2026 23:02:04 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2ca6dfd2-a6e6-4e97-99c1-f3026ee74ff6.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2ca6dfd2-a6e6-4e97-99c1-f3026ee74ff6.jpg"/>
+      <description>Some multiyear Nvidia GPU rental rates have fallen more than 20%. The loosening follows US curbs on Chinese remote access to the chips, which took effect November 19.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2ca6dfd2-a6e6-4e97-99c1-f3026ee74ff6.jpg" alt="GPU rental rates fell 20%+ as the AI compute market loosens — Techmeme"/></p>
+<p>Some multiyear Nvidia GPU rental rates have <a href="https://www.techmeme.com/261130/p43#a261130p43">fallen more than 20%</a>. The loosening follows US curbs on Chinese remote access to the chips, which took effect November 19.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The Unruh effect, without the acceleration</title>
+      <link>https://physics.aps.org/articles/v19/160</link>
+      <guid isPermaLink="false">e2306c48-5d6a-41e8-a560-81241f7d31b4</guid>
+      <pubDate>Mon, 30 Nov 2026 22:36:29 GMT</pubDate>
+      <category>Quantum physics</category>
+      <description>A single trapped calcium ion showed the thermal signature of the Unruh effect without accelerating at all. Reaching a 1 K Unruh temperature the usual way would take acceleration on the order of 10^20 m/s².</description>
+      <content:encoded><![CDATA[<p>A single trapped calcium ion <a href="https://physics.aps.org/articles/v19/160">showed the thermal signature of the Unruh effect</a> without accelerating at all. Reaching a 1 K Unruh temperature the usual way would take acceleration on the order of 10^20 m/s².</p>]]></content:encoded>
+    </item>
     <item>
       <title>Our inability to understand probabilities — 7 Takeaways</title>
       <link>https://7takeaways.com/5211</link>
@@ -1261,11 +1336,8 @@
       <guid isPermaLink="false">8e73aed8-f4c1-452d-b9cf-47d9db3efee7</guid>
       <pubDate>Mon, 23 Nov 2026 15:07:25 GMT</pubDate>
       <category>Thought-provoking ideas</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8e73aed8-f4c1-452d-b9cf-47d9db3efee7.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8e73aed8-f4c1-452d-b9cf-47d9db3efee7.jpg"/>
       <description>From 7 Takeaways issue 302, takeaway 3 of 7. Julia Hubbel&#x27;s “You&#x27;re Never Too Old For This Gift” frames accepting help as a delicate balance as we age, yet a gift to the giver as well as the receiver because we need to feel needed.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8e73aed8-f4c1-452d-b9cf-47d9db3efee7.jpg" alt="Accepting help is a gift to the giver and the receiver. — 7 Takeaways"/></p>
-<p>From <a href="https://7takeaways.com/5196">7 Takeaways issue 302</a>, takeaway 3 of 7. Julia Hubbel&#x27;s <a href="https://toooldforthis.substack.com/p/youre-never-too-old-for-this-gift-ee0?utm_source=7takeaways.com">“You&#x27;re Never Too Old For This Gift”</a> frames accepting help as a delicate balance as we age, yet a gift to the giver as well as the receiver because we need to feel needed.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>From <a href="https://7takeaways.com/5196">7 Takeaways issue 302</a>, takeaway 3 of 7. Julia Hubbel&#x27;s <a href="https://toooldforthis.substack.com/p/youre-never-too-old-for-this-gift-ee0?utm_source=7takeaways.com">“You&#x27;re Never Too Old For This Gift”</a> frames accepting help as a delicate balance as we age, yet a gift to the giver as well as the receiver because we need to feel needed.</p>]]></content:encoded>
     </item>
     <item>
       <title>Youth is no longer a descriptor of my identity. — 7 Takeaways</title>
@@ -1282,11 +1354,8 @@
       <guid isPermaLink="false">897d640d-d831-46a8-828a-2f42a7745581</guid>
       <pubDate>Mon, 23 Nov 2026 15:07:00 GMT</pubDate>
       <category>Thinking clearly</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/897d640d-d831-46a8-828a-2f42a7745581.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/897d640d-d831-46a8-828a-2f42a7745581.jpg"/>
       <description>From 7 Takeaways issue 302, takeaway 7 of 7, Ryan Holiday argues we find what we look for. Looking for the helpers changes what you do.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/897d640d-d831-46a8-828a-2f42a7745581.jpg" alt="Change your view…change your actions. — 7 Takeaways"/></p>
-<p>From <a href="https://7takeaways.com/5196">7 Takeaways issue 302</a>, takeaway 7 of 7, <a href="https://ryanholiday.net/if-you-do-this-your-life-will-be-better-and-it-can-make-the-world-better-too/?utm_source=7takeaways.com">Ryan Holiday</a> argues we find what we look for. Looking for the helpers changes what you do.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>From <a href="https://7takeaways.com/5196">7 Takeaways issue 302</a>, takeaway 7 of 7, <a href="https://ryanholiday.net/if-you-do-this-your-life-will-be-better-and-it-can-make-the-world-better-too/?utm_source=7takeaways.com">Ryan Holiday</a> argues we find what we look for. Looking for the helpers changes what you do.</p>]]></content:encoded>
     </item>
     <item>
       <title>Oregon and Virginia sue SpaceX over Grok Imagine sexualized images</title>
@@ -1294,11 +1363,8 @@
       <guid isPermaLink="false">006d1a14-7ae4-42fd-8603-37d605077368</guid>
       <pubDate>Mon, 23 Nov 2026 15:06:54 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/006d1a14-7ae4-42fd-8603-37d605077368.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/006d1a14-7ae4-42fd-8603-37d605077368.jpg"/>
       <description>SpaceX and X Corp. face separate consumer-protection suits from Oregon and Virginia alleging Grok Imagine&#x27;s &quot;spicy mode&quot; let users turn a photograph of a person into a sexual or nude image or video. A New York Times analysis put more than 1.8 million sexual images of women produced and posted in nine days from December 31, 2025 to January 8, 2026.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/006d1a14-7ae4-42fd-8603-37d605077368.jpg" alt="Oregon and Virginia sue SpaceX over Grok Imagine sexualized images"/></p>
-<p>SpaceX and X Corp. face <a href="https://www.techmeme.com/261123/p19#a261123p19">separate consumer-protection suits</a> from Oregon and Virginia alleging Grok Imagine&#x27;s &quot;spicy mode&quot; let users turn a photograph of a person into a sexual or nude image or video. A New York Times analysis put more than 1.8 million sexual images of women produced and posted in nine days from December 31, 2025 to January 8, 2026.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>SpaceX and X Corp. face <a href="https://www.techmeme.com/261123/p19#a261123p19">separate consumer-protection suits</a> from Oregon and Virginia alleging Grok Imagine&#x27;s &quot;spicy mode&quot; let users turn a photograph of a person into a sexual or nude image or video. A New York Times analysis put more than 1.8 million sexual images of women produced and posted in nine days from December 31, 2025 to January 8, 2026.</p>]]></content:encoded>
     </item>
     <item>
       <title>Extra practice beyond mastery makes learning durable — 7 Takeaways</title>
@@ -1315,11 +1381,8 @@
       <guid isPermaLink="false">249291a4-d2db-4333-9cf2-f58d5f6a40f0</guid>
       <pubDate>Mon, 23 Nov 2026 15:06:08 GMT</pubDate>
       <category>Psychology</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/249291a4-d2db-4333-9cf2-f58d5f6a40f0.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/249291a4-d2db-4333-9cf2-f58d5f6a40f0.jpg"/>
       <description>From 7 Takeaways issue 302 — takeaway 5 of 7, Arthur C. Brooks&#x27;s Four Ways to Be Grateful—And Happier (gift link) treats gratitude not as a feeling to wait and hope for, but as a pattern of behavior to bring into our lives on a regular basis. Because humans suffer from a negativity bias, gratitude has to be an intentional choice, and time and time again it has been shown to be one of the things…</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/249291a4-d2db-4333-9cf2-f58d5f6a40f0.jpg" alt="Gratitude reliably increases happiness — 7 Takeaways"/></p>
-<p>From <a href="https://7takeaways.com/5196">7 Takeaways issue 302</a> — takeaway 5 of 7, Arthur C. Brooks&#x27;s <a href="https://www.theatlantic.com/ideas/archive/2023/11/thanksgiving-gratitude-thankfulness-happiness/676071/?gift=n4JHPAep7CFXurpnPlNj_qthb6HhB4Y_zGkqNu4WUes&amp;utm_source=copy-link&amp;utm_medium=social&amp;utm_campaign=share">Four Ways to Be Grateful—And Happier</a> (gift link) treats gratitude not as a feeling to wait and hope for, but as a pattern of behavior to bring into our lives on a regular basis. Because humans suffer from a negativity bias, gratitude has to be an intentional choice, and time and time again it has been shown to be one of the things that most reliably improves our happiness, so have gratitude.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>From <a href="https://7takeaways.com/5196">7 Takeaways issue 302</a> — takeaway 5 of 7, Arthur C. Brooks&#x27;s <a href="https://www.theatlantic.com/ideas/archive/2023/11/thanksgiving-gratitude-thankfulness-happiness/676071/?gift=n4JHPAep7CFXurpnPlNj_qthb6HhB4Y_zGkqNu4WUes&amp;utm_source=copy-link&amp;utm_medium=social&amp;utm_campaign=share">Four Ways to Be Grateful—And Happier</a> (gift link) treats gratitude not as a feeling to wait and hope for, but as a pattern of behavior to bring into our lives on a regular basis. Because humans suffer from a negativity bias, gratitude has to be an intentional choice, and time and time again it has been shown to be one of the things that most reliably improves our happiness, so have gratitude.</p>]]></content:encoded>
     </item>
     <item>
       <title>Are some men just too hormonal to lead? — 7 Takeaways</title>
@@ -1327,56 +1390,8 @@
       <guid isPermaLink="false">b7fe91c1-4685-413e-97e4-99ac803bacc9</guid>
       <pubDate>Mon, 23 Nov 2026 15:05:10 GMT</pubDate>
       <category>Thought-provoking ideas</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/b7fe91c1-4685-413e-97e4-99ac803bacc9.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/b7fe91c1-4685-413e-97e4-99ac803bacc9.jpg"/>
       <description>From 7 Takeaways issue 302 — takeaway 6 of 7. Leo, drawing on Adam Grant&#x27;s Why C.E.O.s Who Commit Adultery Are Dangerous for Their Companies (gift link) in the New York Times, argues that leaders aren&#x27;t held to standards commensurate with their leadership and people in power seem to get a hall pass, so CEOs and all leaders should be held accountable and lead by example.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/b7fe91c1-4685-413e-97e4-99ac803bacc9.jpg" alt="Are some men just too hormonal to lead? — 7 Takeaways"/></p>
-<p>From <a href="https://7takeaways.com/5196">7 Takeaways issue 302</a> — takeaway 6 of 7. Leo, drawing on Adam Grant&#x27;s <a href="https://www.nytimes.com/2026/11/19/opinion/jensen-huang-ceo-affairs.html?unlocked_article_code=1.SFE.8wXX.ELN-DdL5p18G&amp;smid=url-share">Why C.E.O.s Who Commit Adultery Are Dangerous for Their Companies</a> (gift link) in the New York Times, argues that leaders aren&#x27;t held to standards commensurate with their leadership and people in power seem to get a hall pass, so CEOs and all leaders should be held accountable and lead by example.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Sleeping consistently is more important than sleeping longer—7 Takeaways</title>
-      <link>https://7takeaways.com/5196</link>
-      <guid isPermaLink="false">4e68378f-fd2c-4386-a3c7-1d5f6fb6def5</guid>
-      <pubDate>Mon, 23 Nov 2026 15:04:14 GMT</pubDate>
-      <category>Life hacks</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4e68378f-fd2c-4386-a3c7-1d5f6fb6def5.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4e68378f-fd2c-4386-a3c7-1d5f6fb6def5.jpg"/>
-      <description>From 7 Takeaways issue 302 — takeaway 2 of 7, Leo, who says he is struggling with sleep himself, takes up The most important sleep metric isn&#x27;t hours slept by Ross Pomeroy (Big Think) and says this is one thing he is (accidentally?) doing right. Sleeping consistently is rarely determined by genes, irregular sleep is a choice shaped by habits, surroundings, or obligations, and consistent bed and…</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4e68378f-fd2c-4386-a3c7-1d5f6fb6def5.jpg" alt="Sleeping consistently is more important than sleeping longer—7 Takeaways"/></p>
-<p>From <a href="https://7takeaways.com/5196">7 Takeaways issue 302</a> — takeaway 2 of 7, Leo, who says he is struggling with sleep himself, takes up <a href="https://bigthinkmedia.substack.com/p/the-most-important-sleep-metric-isnt?utm_source=7takeaways.com">The most important sleep metric isn&#x27;t hours slept</a> by Ross Pomeroy (Big Think) and says this is one thing he is (accidentally?) doing right. Sleeping consistently is rarely determined by genes, irregular sleep is a choice shaped by habits, surroundings, or obligations, and consistent bed and wake times appear to be more important than we realize, so do this: sleep well #sleep.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Never Again — The Code</title>
-      <link>https://codenewsletter.ai/p/thinking-machines-shrinks-agentic-coding-to-laptop-size</link>
-      <guid isPermaLink="false">16e69055-b5c0-4fe8-97b5-a1ad6a60921d</guid>
-      <pubDate>Mon, 23 Nov 2026 15:04:03 GMT</pubDate>
-      <category>Coding</category>
-      <description>From The Code (Nov 23, 2026). Never Again: An ex-Apple engineer shared a prompt that digs through your repo&#x27;s history for repeated mistakes, then makes each one impossible (1.8K likes).</description>
-      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/thinking-machines-shrinks-agentic-coding-to-laptop-size">The Code (Nov 23, 2026)</a>.<br/><a href="https://x.com/RayFernando1337/status/2124222002076733869">Never Again</a>: An ex-Apple engineer shared a prompt that digs through your repo&#x27;s history for repeated mistakes, then makes each one impossible (1.8K likes).</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Nvidia reinstates Jensen Huang as CEO; shares jump 25%+ — Techmeme</title>
-      <link>https://www.techmeme.com/261123/p20#a261123p20</link>
-      <guid isPermaLink="false">52b92cef-b4c9-4003-ab67-78f44f4107bd</guid>
-      <pubDate>Mon, 23 Nov 2026 15:03:45 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/52b92cef-b4c9-4003-ab67-78f44f4107bd.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/52b92cef-b4c9-4003-ab67-78f44f4107bd.jpg"/>
-      <description>Nvidia&#x27;s board unanimously reinstated Jensen Huang as chief executive after finding no national security risk. Even so, its independent committee&#x27;s investigation will proceed to conclusion.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/52b92cef-b4c9-4003-ab67-78f44f4107bd.jpg" alt="Nvidia reinstates Jensen Huang as CEO; shares jump 25%+ — Techmeme"/></p>
-<p>Nvidia&#x27;s board <a href="https://www.techmeme.com/261123/p20#a261123p20">unanimously reinstated Jensen Huang as chief executive</a> after finding no national security risk. Even so, its independent committee&#x27;s investigation will proceed to conclusion.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Sierra finalizing $1.75B+ round at a $30B valuation — Techmeme</title>
-      <link>https://www.techmeme.com/261123/p15#a261123p15</link>
-      <guid isPermaLink="false">26e35e77-f8ff-4d0b-9e8f-263ea1152808</guid>
-      <pubDate>Mon, 23 Nov 2026 15:03:18 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/26e35e77-f8ff-4d0b-9e8f-263ea1152808.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/26e35e77-f8ff-4d0b-9e8f-263ea1152808.jpg"/>
-      <description>Sierra, Bret Taylor&#x27;s customer-service AI startup, is finalizing a round of more than $1.75 billion led by Lightspeed and Greenoaks at a $30 billion valuation. That nearly doubles its $15.8 billion valuation from May.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/26e35e77-f8ff-4d0b-9e8f-263ea1152808.jpg" alt="Sierra finalizing $1.75B+ round at a $30B valuation — Techmeme"/></p>
-<p>Sierra, Bret Taylor&#x27;s customer-service AI startup, is <a href="https://www.techmeme.com/261123/p15#a261123p15">finalizing a round of more than $1.75 billion</a> led by Lightspeed and Greenoaks at a $30 billion valuation. That nearly doubles its $15.8 billion valuation from May.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>From <a href="https://7takeaways.com/5196">7 Takeaways issue 302</a> — takeaway 6 of 7. Leo, drawing on Adam Grant&#x27;s <a href="https://www.nytimes.com/2026/11/19/opinion/jensen-huang-ceo-affairs.html?unlocked_article_code=1.SFE.8wXX.ELN-DdL5p18G&amp;smid=url-share">Why C.E.O.s Who Commit Adultery Are Dangerous for Their Companies</a> (gift link) in the New York Times, argues that leaders aren&#x27;t held to standards commensurate with their leadership and people in power seem to get a hall pass, so CEOs and all leaders should be held accountable and lead by example.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
