@@ -5,8 +5,38 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Word of the Day, Big Idea, and Statistics — the daily learning posts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:01:59 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:00:53 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/learning.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Big Idea: The Uncanny Valley — Daily Learning</title>
+      <link>https://spectrum.ieee.org/the-uncanny-valley</link>
+      <guid isPermaLink="false">71795ae8-9bd1-4733-97ad-bc6f316070e8</guid>
+      <pubDate>Tue, 01 Dec 2026 15:01:51 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>In 1970, Japanese roboticist Masahiro Mori described how affinity rises as a machine looks more human, then plunges into eeriness just short of full likeness before rising again at near-perfect realism, a dip he called the uncanny valley in an essay later published in English by IEEE Spectrum in 2012 and summarized in a Britannica overview from 2022. Motion steepens the dip and violated…</description>
+      <content:encoded><![CDATA[<p>In 1970, Japanese roboticist Masahiro Mori described how affinity rises as a machine looks more human, then plunges into eeriness just short of full likeness before rising again at near-perfect realism, a dip he called the uncanny valley in an essay later published in English by <a href="https://spectrum.ieee.org/the-uncanny-valley">IEEE Spectrum</a> in 2012 and summarized in a <a href="https://www.britannica.com/topic/uncanny-valley">Britannica overview</a> from 2022. Motion steepens the dip and violated expectations drive the unease seen in Pixar&#x27;s Tin Toy (1988), Hiroshi Ishiguro&#x27;s Geminoid HI, and <a href="https://www.simplypsychology.org/uncanny-valley.html">a research summary</a> of AI faces and voices living near the valley&#x27;s edge, while Mori later framed the idea in <a href="https://spectrum.ieee.org/what-is-the-uncanny-valley?ref=philmohun.com">an IEEE Spectrum interview</a> from 2019 as advice to robot designers, leaving the open question of whether better AI will erase the valley or sharpen our detection of flaws.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Word of the Day: perspicacious — Daily Learning</title>
+      <link>https://www.britannica.com/dictionary/perspicacious</link>
+      <guid isPermaLink="false">5fc7e359-1299-4ee2-bea0-c57404bd154b</guid>
+      <pubDate>Tue, 01 Dec 2026 15:00:04 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Perspicacious (per-spih-KAY-shus) means having keen insight and sharp judgment, able to notice and understand things quickly and accurately, especially subtle distinctions others miss, as Britannica Dictionary and Oxford Advanced Learner&#x27;s Dictionary define it, and Merriam-Webster notes it implies an unusual power to see through what is puzzling or hidden. Tracing to Latin perspicax,…</description>
+      <content:encoded><![CDATA[<p>Perspicacious (per-spih-KAY-shus) means having keen insight and sharp judgment, able to notice and understand things quickly and accurately, especially subtle distinctions others miss, as <a href="https://www.britannica.com/dictionary/perspicacious">Britannica Dictionary</a> and <a href="https://www.oxfordlearnersdictionaries.com:443/definition/english/perspicacious">Oxford Advanced Learner&#x27;s Dictionary</a> define it, and <a href="https://www.merriam-webster.com/thesaurus/perspicacities?pronunciation&amp;lang=en_us&amp;dir=a&amp;file=askew001">Merriam-Webster</a> notes it implies an unusual power to see through what is puzzling or hidden. Tracing to Latin perspicax, &#x27;sharp-sighted, having the power of seeing through,&#x27; according to <a href="https://www.etymonline.com/word/perspicacity">Etymonline</a>, a perspicacious data scientist might spot the subtle shift in a distribution that everyone else had averaged away.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Low power lets real effects slip by</title>
+      <link>https://en.wikipedia.org/wiki/Power_of_a_test</link>
+      <guid isPermaLink="false">88da2242-1d40-4dcd-8898-338a90e41ce5</guid>
+      <pubDate>Tue, 01 Dec 2026 14:59:29 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/88da2242-1d40-4dcd-8898-338a90e41ce5.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/88da2242-1d40-4dcd-8898-338a90e41ce5.png"/>
+      <description>Statistical power is the chance a test catches a real effect when one exists, which is one minus the false-negative rate. Power rises with sample size and effect size and falls as noise grows, so a small real edge like a bettor&#x27;s 2% advantage needs thousands of trials before it becomes detectable.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/88da2242-1d40-4dcd-8898-338a90e41ce5.png" alt="Low power lets real effects slip by"/></p>
+<p><a href="https://en.wikipedia.org/wiki/Power_of_a_test">Statistical power</a> is the chance a test catches a real effect when one exists, which is one minus the false-negative rate. Power rises with sample size and effect size and falls as noise grows, so a small real edge like a bettor&#x27;s 2% advantage needs thousands of trials before it becomes detectable.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Statistics: Shrinkage estimation — Daily Learning</title>
       <link>https://www.statometrics.com/academy/ratings-and-models/shrinkage</link>
@@ -462,33 +492,6 @@
       <category>Daily Learning</category>
       <description>Oneiric means relating to dreams or dreaming. The foggy morning street felt oneiric, quiet and half-lit, as if I were still dreaming.</description>
       <content:encoded><![CDATA[<p>Oneiric means <a href="https://dictionary.cambridge.org/dictionary/english/oneiric">relating to dreams or dreaming</a>. The foggy morning street felt oneiric, quiet and half-lit, as if I were still dreaming.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Statistics: Likelihood Ratios — Daily Learning</title>
-      <link>https://mental-models.alejandrofernandezcamello.me/bayesian-updating/04-strength-of-evidence</link>
-      <guid isPermaLink="false">8c93e5d4-6a1b-4e35-9216-ec06b3449596</guid>
-      <pubDate>Sat, 14 Nov 2026 15:28:35 GMT</pubDate>
-      <category>Daily Learning</category>
-      <description>A likelihood ratio is the probability of seeing a piece of evidence if a hypothesis is true, divided by the probability of seeing it if the hypothesis is false. A player who bets big on the river 80% of the time with the nuts but only 20% of the time when bluffing gives that bet a likelihood ratio of 4, so Bayes&#x27; rule in odds form multiplies your prior odds that they have it by four.</description>
-      <content:encoded><![CDATA[<p>A likelihood ratio is the probability of seeing a piece of evidence if a hypothesis is true, divided by the probability of seeing it if the hypothesis is false. A player who bets big on the river 80% of the time with the nuts but only 20% of the time when bluffing gives that bet a likelihood ratio of 4, so <a href="https://mental-models.alejandrofernandezcamello.me/bayesian-updating/04-strength-of-evidence">Bayes&#x27; rule in odds form</a> multiplies your prior odds that they have it by four.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Big Idea: The Chinese Room — Daily Learning</title>
-      <link>https://plato.stanford.edu/entries/chinese-room/</link>
-      <guid isPermaLink="false">9bbf03a4-c920-4467-8410-20d393451f33</guid>
-      <pubDate>Sat, 14 Nov 2026 15:28:34 GMT</pubDate>
-      <category>Daily Learning</category>
-      <description>In 1980 John Searle imagined himself locked in a room in the Chinese Room, following an English rulebook to return perfect Chinese answers without understanding a word of Chinese. If a machine can pass every test of understanding by following rules for symbols without grasping what they mean, how would we ever tell the difference?</description>
-      <content:encoded><![CDATA[<p>In 1980 John Searle imagined himself locked in a room in <a href="https://plato.stanford.edu/entries/chinese-room/">the Chinese Room</a>, following an English rulebook to return perfect Chinese answers without understanding a word of Chinese. If a machine can pass every test of understanding by following rules for symbols without grasping what they mean, how would we ever tell the difference?</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Word of the Day: numinous — Daily Learning</title>
-      <link>https://www.oxfordlearnersdictionaries.com/definition/english/numinous</link>
-      <guid isPermaLink="false">d16ad779-e5d9-42f4-ad7c-8ca4da2dd6b9</guid>
-      <pubDate>Sat, 14 Nov 2026 15:27:45 GMT</pubDate>
-      <category>Daily Learning</category>
-      <description>Numinous (NOO-min-uhs) is an adjective describing something that evokes awe, wonder, or the presence of something sacred, mysterious, or beyond ordinary understanding. Standing among the weathered stones of an ancient ruin, she felt a numinous hush, as if something sacred were still listening.</description>
-      <content:encoded><![CDATA[<p><a href="https://www.oxfordlearnersdictionaries.com/definition/english/numinous">Numinous</a> (NOO-min-uhs) is an adjective describing something that evokes awe, wonder, or the presence of something sacred, mysterious, or beyond ordinary understanding. Standing among the weathered stones of an ancient ruin, she felt a numinous hush, as if something sacred were still listening.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
