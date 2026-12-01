@@ -5,7 +5,7 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Word of the Day, Big Idea, and Statistics — the daily learning posts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:02:51 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:01:59 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/learning.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Statistics: Shrinkage estimation — Daily Learning</title>
@@ -235,11 +235,8 @@
       <guid isPermaLink="false">1f7a27d0-204c-47db-b7c5-7224f8e42c75</guid>
       <pubDate>Mon, 23 Nov 2026 15:05:08 GMT</pubDate>
       <category>Daily Learning</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1f7a27d0-204c-47db-b7c5-7224f8e42c75.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1f7a27d0-204c-47db-b7c5-7224f8e42c75.jpg"/>
       <description>The weak anthropic principle, as Britannica sets it out in an update dated November 9, 2026, says we could only ever wake up in a universe where waking up is possible. The strong version goes further, saying the universe must in some sense permit observers to exist.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1f7a27d0-204c-47db-b7c5-7224f8e42c75.jpg" alt="Big Idea: The Anthropic Principle — Daily Learning"/></p>
-<p>The <a href="https://mendel-preview.dev-ext.britannica.com/science/anthropic-principle">weak anthropic principle</a>, as Britannica sets it out in an update dated November 9, 2026, says we could only ever wake up in a universe where waking up is possible. The strong version goes further, saying the universe must in some sense permit observers to exist.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>The <a href="https://mendel-preview.dev-ext.britannica.com/science/anthropic-principle">weak anthropic principle</a>, as Britannica sets it out in an update dated November 9, 2026, says we could only ever wake up in a universe where waking up is possible. The strong version goes further, saying the universe must in some sense permit observers to exist.</p>]]></content:encoded>
     </item>
     <item>
       <title>Statistics: Importance Sampling — Daily Learning</title>
@@ -256,11 +253,8 @@
       <guid isPermaLink="false">32fad7ee-8aed-4c64-866c-6e0bb835c95d</guid>
       <pubDate>Mon, 23 Nov 2026 15:03:06 GMT</pubDate>
       <category>Daily Learning</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/32fad7ee-8aed-4c64-866c-6e0bb835c95d.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/32fad7ee-8aed-4c64-866c-6e0bb835c95d.png"/>
       <description>Eristic (eh-RIS-tik) is an adjective given to arguing for the sake of argument, where winning the dispute matters more than finding the truth. The meeting started as a genuine question about the budget, but it turned eristic once winning the argument mattered more than getting the numbers right.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/32fad7ee-8aed-4c64-866c-6e0bb835c95d.png" alt="Word of the Day: eristic — Daily Learning"/></p>
-<p><a href="https://www.vocabulary.com/dictionary/eristic">Eristic</a> (eh-RIS-tik) is an adjective given to arguing for the sake of argument, where winning the dispute matters more than finding the truth. The meeting started as a genuine question about the budget, but it turned eristic once winning the argument mattered more than getting the numbers right.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><a href="https://www.vocabulary.com/dictionary/eristic">Eristic</a> (eh-RIS-tik) is an adjective given to arguing for the sake of argument, where winning the dispute matters more than finding the truth. The meeting started as a genuine question about the budget, but it turned eristic once winning the argument mattered more than getting the numbers right.</p>]]></content:encoded>
     </item>
     <item>
       <title>Big Idea: Mary&#x27;s Room — Daily Learning</title>
