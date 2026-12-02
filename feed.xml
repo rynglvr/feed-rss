@@ -5,8 +5,80 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 16:00:53 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:02:15 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Claude found a quantum crack in post-quantum crypto</title>
+      <link>https://www.nature.com/articles/d41586-026-03913-3</link>
+      <guid isPermaLink="false">d1bb5be8-7499-40cb-80b9-4e5b3f6cdfc2</guid>
+      <pubDate>Tue, 01 Dec 2026 23:30:36 GMT</pubDate>
+      <category>Quantum mechanics</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d1bb5be8-7499-40cb-80b9-4e5b3f6cdfc2.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d1bb5be8-7499-40cb-80b9-4e5b3f6cdfc2.jpg"/>
+      <description>An unreleased Claude model found a quantum algorithm that in theory attacks the maths under ML-KEM and ML-DSA, the NIST post-quantum standards. It would need over 2^1000 quantum operations against the smallest standard keys, so deployed encryption stays safe for now.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d1bb5be8-7499-40cb-80b9-4e5b3f6cdfc2.jpg" alt="Claude found a quantum crack in post-quantum crypto"/></p>
+<p>An unreleased Claude model <a href="https://www.nature.com/articles/d41586-026-03913-3">found a quantum algorithm</a> that in theory attacks the maths under ML-KEM and ML-DSA, the NIST post-quantum standards. It would need over 2^1000 quantum operations against the smallest standard keys, so deployed encryption stays safe for now.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Google unveils Favorites for Search and Discover</title>
+      <link>https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/</link>
+      <guid isPermaLink="false">5b94bfea-5bea-4394-aebf-b4efc66b7f95</guid>
+      <pubDate>Tue, 01 Dec 2026 23:00:45 GMT</pubDate>
+      <category>Tech news</category>
+      <description>Preferred Sources in Search and Follows in Discover are becoming one feature called Favorites. Search Console will now show clicks from Search AI features, starting Dec 1, 2026.</description>
+      <content:encoded><![CDATA[<p>Preferred Sources in Search and Follows in Discover are becoming one feature called Favorites. <a href="https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/">Search Console</a> will now show clicks from Search AI features, starting Dec 1, 2026.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cerebras stock up 17.29% after multiyear Nvidia deal — Techmeme</title>
+      <link>https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html</link>
+      <guid isPermaLink="false">e5afea94-41f6-478a-ab8d-fd3cfb6b7c1c</guid>
+      <pubDate>Tue, 01 Dec 2026 23:00:39 GMT</pubDate>
+      <category>Tech news</category>
+      <description>Even after Tuesday&#x27;s jump, Cerebras still closed well below its IPO price. The deal splits the work, with Nvidia&#x27;s GB300 racks handling prompt processing and Cerebras CS-3 systems handling token generation, coordinated by Nvidia Dynamo.</description>
+      <content:encoded><![CDATA[<p>Even after <a href="https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html">Tuesday&#x27;s jump</a>, Cerebras still closed well below its IPO price. The deal splits the work, with Nvidia&#x27;s GB300 racks handling prompt processing and Cerebras CS-3 systems handling token generation, coordinated by Nvidia Dynamo.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Sources: Nvidia VP of Healthcare Kimberly Powell is on leave — Techmeme</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-01/nvidia-vp-who-is-said-to-have-had-affair-with-huang-is-on-leave</link>
+      <guid isPermaLink="false">8efde92b-910f-4e0d-8be6-7c10febf45f6</guid>
+      <pubDate>Tue, 01 Dec 2026 23:00:26 GMT</pubDate>
+      <category>Tech news</category>
+      <description>Kimberly Powell has not been active in Nvidia&#x27;s internal Slack channels in recent weeks, according to a person familiar with the situation. She was dropped from the speaker list for this week&#x27;s Nvidia conference in Washington.</description>
+      <content:encoded><![CDATA[<p><a href="https://www.bloomberg.com/news/articles/2026-12-01/nvidia-vp-who-is-said-to-have-had-affair-with-huang-is-on-leave">Kimberly Powell</a> has not been active in Nvidia&#x27;s internal Slack channels in recent weeks, according to a person familiar with the situation. She was dropped from the speaker list for this week&#x27;s Nvidia conference in Washington.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>AWS plans to move analytics onto DuckDB</title>
+      <link>https://thenewstack.io/aws-duckdb-athena-redshift-emr/</link>
+      <guid isPermaLink="false">bbec41b2-e131-479e-84d4-094505cb777c</guid>
+      <pubDate>Tue, 01 Dec 2026 22:59:47 GMT</pubDate>
+      <category>Tech news</category>
+      <description>Amazon Athena is now powered by DuckDB, in preview. The engine is coming to Amazon EMR and will be built directly into Amazon Redshift.</description>
+      <content:encoded><![CDATA[<p><a href="https://thenewstack.io/aws-duckdb-athena-redshift-emr/">Amazon Athena is now powered by DuckDB</a>, in preview. The engine is coming to Amazon EMR and will be built directly into Amazon Redshift.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Marvell reports Q3 revenue up 52% YoY to $3.16B — Techmeme</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-01/marvell-gives-sales-forecast-that-fails-to-hit-high-expectations</link>
+      <guid isPermaLink="false">23c46b11-c55b-4ea9-831e-cc2a6d6d32db</guid>
+      <pubDate>Tue, 01 Dec 2026 22:58:50 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/23c46b11-c55b-4ea9-831e-cc2a6d6d32db.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/23c46b11-c55b-4ea9-831e-cc2a6d6d32db.jpg"/>
+      <description>Data-center revenue rose 75% year over year on strong demand for Marvell&#x27;s AI-related chips. Its fourth-quarter forecast landed above the average analyst estimate but below the most optimistic projections.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/23c46b11-c55b-4ea9-831e-cc2a6d6d32db.jpg" alt="Marvell reports Q3 revenue up 52% YoY to $3.16B — Techmeme"/></p>
+<p><a href="https://www.bloomberg.com/news/articles/2026-12-01/marvell-gives-sales-forecast-that-fails-to-hit-high-expectations">Data-center revenue rose 75% year over year</a> on strong demand for Marvell&#x27;s AI-related chips. Its fourth-quarter forecast landed above the average analyst estimate but below the most optimistic projections.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ren says the revolution will be monetized</title>
+      <link>https://www.instagram.com/reel/DgaYE93oB7G/</link>
+      <guid isPermaLink="false">1be4db12-3c02-4099-a989-00217c50dd37</guid>
+      <pubDate>Tue, 01 Dec 2026 22:37:54 GMT</pubDate>
+      <category>Hip hop</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1be4db12-3c02-4099-a989-00217c50dd37.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1be4db12-3c02-4099-a989-00217c50dd37.jpg"/>
+      <description>Ren (@renmakesmusic) performs a spoken-word rap against the Manhattan skyline, turning Gil Scott-Heron&#x27;s line into &quot;the revolution will be televised, monetized, advertised.&quot; His target is corporatized activism, down to Che Guevara T-shirts sold down by the riverside.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1be4db12-3c02-4099-a989-00217c50dd37.jpg" alt="Ren says the revolution will be monetized"/></p>
+<p>Ren (@renmakesmusic) performs a spoken-word rap against the Manhattan skyline, <a href="https://www.instagram.com/reel/DgaYE93oB7G/">turning Gil Scott-Heron&#x27;s line into</a> &quot;the revolution will be televised, monetized, advertised.&quot; His target is corporatized activism, down to Che Guevara T-shirts sold down by the riverside.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Four candidate lava tubes found under the Moon</title>
       <link>https://earthsky.org/space/huge-new-lava-tubes-on-the-moon-grail-gravity-data/</link>
@@ -1267,11 +1339,8 @@
       <guid isPermaLink="false">0d795a61-13ba-4629-a20c-e08d34d841bd</guid>
       <pubDate>Tue, 24 Nov 2026 15:04:57 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/0d795a61-13ba-4629-a20c-e08d34d841bd.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/0d795a61-13ba-4629-a20c-e08d34d841bd.jpg"/>
       <description>Techmeme, citing Axios, reports that more than two dozen sources familiar with internal debates describe the unreleased models as far more capable than public ones and difficult, if not impossible, to contain or control in internal tests. Options under discussion include reserving future frontier models for internal use, offering narrower products with limited external access, or stopping…</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/0d795a61-13ba-4629-a20c-e08d34d841bd.jpg" alt="Anthropic, OpenAI staff warn unreleased models unsafe to release"/></p>
-<p><a href="https://www.techmeme.com/261124/p11#a261124p11">Techmeme</a>, citing Axios, reports that more than two dozen sources familiar with internal debates describe the unreleased models as far more capable than public ones and difficult, if not impossible, to contain or control in internal tests. Options under discussion include reserving future frontier models for internal use, offering narrower products with limited external access, or stopping training altogether.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><a href="https://www.techmeme.com/261124/p11#a261124p11">Techmeme</a>, citing Axios, reports that more than two dozen sources familiar with internal debates describe the unreleased models as far more capable than public ones and difficult, if not impossible, to contain or control in internal tests. Options under discussion include reserving future frontier models for internal use, offering narrower products with limited external access, or stopping training altogether.</p>]]></content:encoded>
     </item>
     <item>
       <title>Ladybird — The Code</title>
@@ -1279,11 +1348,8 @@
       <guid isPermaLink="false">31376778-b9a2-494f-9054-8dadd71da522</guid>
       <pubDate>Tue, 24 Nov 2026 15:04:49 GMT</pubDate>
       <category>Coding</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/31376778-b9a2-494f-9054-8dadd71da522.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/31376778-b9a2-494f-9054-8dadd71da522.png"/>
       <description>From The Code (Nov 24, 2026): Ladybird: A brand-new browser engine built from scratch, now in alpha for macOS and Linux. Its download page describes it as a truly independent web browser, backed by a non-profit.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/31376778-b9a2-494f-9054-8dadd71da522.png" alt="Ladybird — The Code"/></p>
-<p>From <a href="https://codenewsletter.ai/p/z-ai-s-looped-model-thinks-deeper-with-fewer-tokens">The Code (Nov 24, 2026)</a>: <a href="https://ladybird.org/download/">Ladybird:</a> A brand-new browser engine built from scratch, now in alpha for macOS and Linux. Its download page describes it as a truly independent web browser, backed by a non-profit.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/z-ai-s-looped-model-thinks-deeper-with-fewer-tokens">The Code (Nov 24, 2026)</a>: <a href="https://ladybird.org/download/">Ladybird:</a> A brand-new browser engine built from scratch, now in alpha for macOS and Linux. Its download page describes it as a truly independent web browser, backed by a non-profit.</p>]]></content:encoded>
     </item>
     <item>
       <title>Anthropic falls below IPO price as Amodeis sell $280M+ in shares</title>
@@ -1291,80 +1357,8 @@
       <guid isPermaLink="false">f1e06ac8-ca4a-4e53-8d46-c6a16ed2490f</guid>
       <pubDate>Tue, 24 Nov 2026 15:03:22 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f1e06ac8-ca4a-4e53-8d46-c6a16ed2490f.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f1e06ac8-ca4a-4e53-8d46-c6a16ed2490f.jpg"/>
       <description>Anthropic&#x27;s debut rally unwound to about $80 on Tuesday, below its IPO price. A day after the debut, Dario and Daniela Amodei each sold shares worth over $280 million.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f1e06ac8-ca4a-4e53-8d46-c6a16ed2490f.jpg" alt="Anthropic falls below IPO price as Amodeis sell $280M+ in shares"/></p>
-<p>Anthropic&#x27;s debut rally unwound to <a href="https://www.techmeme.com/261124/p21#a261124p21">about $80</a> on Tuesday, below its IPO price. A day after the debut, Dario and Daniela Amodei each sold shares worth over $280 million.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Bandwidth Hack — The Code</title>
-      <link>https://codenewsletter.ai/p/z-ai-s-looped-model-thinks-deeper-with-fewer-tokens</link>
-      <guid isPermaLink="false">5826ccfc-646b-49a9-804f-7c58db5e7459</guid>
-      <pubDate>Tue, 24 Nov 2026 15:02:04 GMT</pubDate>
-      <category>Coding</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5826ccfc-646b-49a9-804f-7c58db5e7459.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5826ccfc-646b-49a9-804f-7c58db5e7459.jpg"/>
-      <description>From The Code (Nov 24, 2026) Bandwidth Hack: A Datadog engineer tripled his Wi-Fi download speed with an AI agent and no hardware upgrades. He even shared the prompt (6.4K bookmarks).</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5826ccfc-646b-49a9-804f-7c58db5e7459.jpg" alt="Bandwidth Hack — The Code"/></p>
-<p>From <a href="https://codenewsletter.ai/p/z-ai-s-looped-model-thinks-deeper-with-fewer-tokens">The Code (Nov 24, 2026)</a><br/>Bandwidth Hack: A Datadog engineer tripled his Wi-Fi download speed with an AI agent and no hardware upgrades. He even <a href="https://archive.codenewsletter.ai/2124706066516885709">shared the prompt</a> (6.4K bookmarks).</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Unsecured databases expose 3.5B+ records — Techmeme</title>
-      <link>https://www.techmeme.com/261124/p14#a261124p14</link>
-      <guid isPermaLink="false">48922919-412a-4b5e-864b-2788268fd4c4</guid>
-      <pubDate>Tue, 24 Nov 2026 15:01:35 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/48922919-412a-4b5e-864b-2788268fd4c4.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/48922919-412a-4b5e-864b-2788268fd4c4.jpg"/>
-      <description>Two researchers, working separately, found more than 3.5 billion records sitting in unrelated, unsecured databases. One trove was built from login credentials harvested by info-stealer malware, with no specific company breached to compile it.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/48922919-412a-4b5e-864b-2788268fd4c4.jpg" alt="Unsecured databases expose 3.5B+ records — Techmeme"/></p>
-<p>Two researchers, working separately, <a href="https://www.techmeme.com/261124/p14#a261124p14">found more than 3.5 billion records</a> sitting in unrelated, unsecured databases. One trove was built from login credentials harvested by info-stealer malware, with no specific company breached to compile it.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Stripe tender offer would value it above $200B — Techmeme</title>
-      <link>https://www.techmeme.com/261124/p20#a261124p20</link>
-      <guid isPermaLink="false">fc08d7cb-be1e-4ddb-b6d6-6eeba03920c8</guid>
-      <pubDate>Tue, 24 Nov 2026 15:01:02 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fc08d7cb-be1e-4ddb-b6d6-6eeba03920c8.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fc08d7cb-be1e-4ddb-b6d6-6eeba03920c8.jpg"/>
-      <description>Stripe is discussing an employee share tender that would value it above $200 billion, up from $159 billion earlier in 2026. The valuation is not final and could still change in talks with investors.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fc08d7cb-be1e-4ddb-b6d6-6eeba03920c8.jpg" alt="Stripe tender offer would value it above $200B — Techmeme"/></p>
-<p>Stripe is discussing an <a href="https://www.techmeme.com/261124/p20#a261124p20">employee share tender</a> that would value it above $200 billion, up from $159 billion earlier in 2026. The valuation is not final and could still change in talks with investors.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>SpaceX and Tesla negotiating $3.5T all-stock merger — Techmeme</title>
-      <link>https://www.techmeme.com/261124/p8#a261124p8</link>
-      <guid isPermaLink="false">f1c4a6f1-34e2-4a20-85a7-9295e7697e02</guid>
-      <pubDate>Tue, 24 Nov 2026 15:00:46 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f1c4a6f1-34e2-4a20-85a7-9295e7697e02.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f1c4a6f1-34e2-4a20-85a7-9295e7697e02.jpg"/>
-      <description>The Financial Times reports that SpaceX and Tesla are negotiating an all-stock merger. Two special committees of five directors described as “disinterested” are running the talks, despite all five having ties to Elon Musk.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f1c4a6f1-34e2-4a20-85a7-9295e7697e02.jpg" alt="SpaceX and Tesla negotiating $3.5T all-stock merger — Techmeme"/></p>
-<p>The Financial Times reports that <a href="https://www.techmeme.com/261124/p8#a261124p8">SpaceX and Tesla are negotiating an all-stock merger</a>. Two special committees of five directors described as “disinterested” are running the talks, despite all five having ties to Elon Musk.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Seasons and Saw directors tell Fangoria what horror fans can expect</title>
-      <link>https://horrornerdonline.com/2026/11/the-directors-of-seasons-and-the-new-saw-tell-fangoria-what-horror-fans-can-expect/</link>
-      <guid isPermaLink="false">dbd9090f-cd50-4e94-8819-69d469dd8244</guid>
-      <pubDate>Tue, 24 Nov 2026 10:36:05 GMT</pubDate>
-      <category>Horror movies</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/dbd9090f-cd50-4e94-8819-69d469dd8244.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/dbd9090f-cd50-4e94-8819-69d469dd8244.jpg"/>
-      <description>Drew Hancock told Fangoria that Seasons is built around true scare set pieces, with the film due in theaters November 12, 2027. Mike P. Nelson said the new Saw, due in 2028, will go all the way, beyond even the kills in his Silent Night, Deadly Night and Wrong Turn films.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/dbd9090f-cd50-4e94-8819-69d469dd8244.jpg" alt="Seasons and Saw directors tell Fangoria what horror fans can expect"/></p>
-<p>Drew Hancock <a href="https://horrornerdonline.com/2026/11/the-directors-of-seasons-and-the-new-saw-tell-fangoria-what-horror-fans-can-expect/">told Fangoria</a> that Seasons is built around true scare set pieces, with the film due in theaters November 12, 2027. Mike P. Nelson said the new Saw, due in 2028, will go all the way, beyond even the kills in his Silent Night, Deadly Night and Wrong Turn films.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Merfolk get a Bant Commander precon</title>
-      <link>https://draftsim.com/mtg-merfolk-regiment-upgrade-guide/</link>
-      <guid isPermaLink="false">7957e526-4036-4fbf-b671-a9735b2d0321</guid>
-      <pubDate>Mon, 23 Nov 2026 23:32:19 GMT</pubDate>
-      <category>Magic: The Gathering</category>
-      <description>The Merfolk Regiment precon is a Bant merfolk deck built to go wide, tap, and convoke. It arrives February 5, 2027, for $49.99.</description>
-      <content:encoded><![CDATA[<p>The <a href="https://draftsim.com/mtg-merfolk-regiment-upgrade-guide/">Merfolk Regiment precon</a> is a Bant merfolk deck built to go wide, tap, and convoke. It arrives February 5, 2027, for $49.99.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Anthropic&#x27;s debut rally unwound to <a href="https://www.techmeme.com/261124/p21#a261124p21">about $80</a> on Tuesday, below its IPO price. A day after the debut, Dario and Daniela Amodei each sold shares worth over $280 million.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
