@@ -5,8 +5,38 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Word of the Day, Big Idea, and Statistics — the daily learning posts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:02:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:05:14 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/learning.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Big Idea: Parfit&#x27;s Teletransporter — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Teletransportation_paradox</link>
+      <guid isPermaLink="false">478f7522-455e-4168-9210-1813e738ce54</guid>
+      <pubDate>Wed, 02 Dec 2026 15:05:49 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>In 1984&#x27;s Reasons and Persons, Derek Parfit&#x27;s teletransporter scans you, destroys the original, and rebuilds an exact copy on Mars with your memories and personality intact. Because the copy would be psychologically identical whether the original lived or died, Parfit argues there is no further fact about sameness beyond that continuity, which is the question a mind upload or a simulated mind…</description>
+      <content:encoded><![CDATA[<p>In 1984&#x27;s Reasons and Persons, Derek Parfit&#x27;s <a href="https://en.wikipedia.org/wiki/Teletransportation_paradox">teletransporter</a> scans you, destroys the original, and rebuilds an exact copy on Mars with your memories and personality intact. Because the copy would be psychologically identical whether the original lived or died, Parfit argues there is no further fact about sameness beyond that continuity, which is the question a mind upload or a simulated mind would also have to answer.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: The Gambler&#x27;s Fallacy — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Gambler%27s_fallacy</link>
+      <guid isPermaLink="false">0afb8926-976f-44c5-87f9-6c550c5041f3</guid>
+      <pubDate>Wed, 02 Dec 2026 15:04:08 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Tails feels due after five heads in a row, but five heads from the start is only about a 3% shot, while the sixth flip is still exactly 50/50. That feeling pushes bettors to raise their stakes after a losing run and poker players to chase a flush they think is due, even though a fresh spin or a freshly shuffled hand starts from scratch.</description>
+      <content:encoded><![CDATA[<p>Tails feels due after <a href="https://en.wikipedia.org/wiki/Gambler%27s_fallacy">five heads in a row</a>, but five heads from the start is only about a 3% shot, while the sixth flip is still exactly 50/50. That feeling pushes bettors to raise their stakes after a losing run and poker players to chase a flush they think is due, even though a fresh spin or a freshly shuffled hand starts from scratch.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Word of the Day: evanescent — Daily Learning</title>
+      <link>https://www.dictionary.com/browse/evanescent?misspelling=evernescent&amp;noredirect=true</link>
+      <guid isPermaLink="false">5e16de88-6712-4edc-b47b-e4e087ed61b3</guid>
+      <pubDate>Wed, 02 Dec 2026 15:02:13 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5e16de88-6712-4edc-b47b-e4e087ed61b3.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5e16de88-6712-4edc-b47b-e4e087ed61b3.jpg"/>
+      <description>Evanescent (ev-uh-NESS-uhnt) is an adjective meaning lasting only a very short time, quickly fading or vanishing, like mist in morning sun. The insight was evanescent and vanished before I could write it down.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5e16de88-6712-4edc-b47b-e4e087ed61b3.jpg" alt="Word of the Day: evanescent — Daily Learning"/></p>
+<p><a href="https://www.dictionary.com/browse/evanescent?misspelling=evernescent&amp;noredirect=true">Evanescent</a> (ev-uh-NESS-uhnt) is an adjective meaning lasting only a very short time, quickly fading or vanishing, like mist in morning sun. The insight was evanescent and vanished before I could write it down.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Big Idea: The Uncanny Valley — Daily Learning</title>
       <link>https://spectrum.ieee.org/the-uncanny-valley</link>
@@ -462,33 +492,6 @@
       <category>Daily Learning</category>
       <description>Partial pooling pulls each group&#x27;s estimate partway toward the overall average instead of judging groups alone or lumping them together, with the pull hardest for small samples. A rookie who went 2-for-3, at 67%, might land near 50% against a 45% team average while a veteran with 400 attempts barely moves, so an early hot streak should not be taken at face value.</description>
       <content:encoded><![CDATA[<p><a href="https://r-statistics.co/Bayesian-Hierarchical-Models-in-R.html">Partial pooling</a> pulls each group&#x27;s estimate partway toward the overall average instead of judging groups alone or lumping them together, with the pull hardest for small samples. A rookie who went 2-for-3, at 67%, might land near 50% against a 45% team average while a veteran with 400 attempts barely moves, so an early hot streak should not be taken at face value.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Statistics: Markov Chain Monte Carlo (MCMC) — Daily Learning</title>
-      <link>https://www.asingh.tech/blog/mcmc-intuition-algorithms-diagnostics</link>
-      <guid isPermaLink="false">3cea371c-4976-4a2e-86e9-aa1913650037</guid>
-      <pubDate>Sun, 15 Nov 2026 15:32:32 GMT</pubDate>
-      <category>Daily Learning</category>
-      <description>When a posterior is too tangled to calculate directly, a random walk can map it, the way you would map a dark room, by where you spend the most time. A proposed spot is accepted with probability equal to its probability divided by the current spot&#x27;s, capped at one, so a spot half as likely is taken half the time.</description>
-      <content:encoded><![CDATA[<p>When a posterior is too tangled to calculate directly, a <a href="https://www.asingh.tech/blog/mcmc-intuition-algorithms-diagnostics">random walk</a> can map it, the way you would map a dark room, by where you spend the most time. A proposed spot is accepted with probability equal to its probability divided by the current spot&#x27;s, capped at one, so a spot half as likely is taken half the time.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Big Idea: The Ship of Theseus — Daily Learning</title>
-      <link>https://en.wikipedia.org/wiki/Ship_of_Theseus</link>
-      <guid isPermaLink="false">17d3bb98-aa93-4f52-a99f-f7a1c34f3b95</guid>
-      <pubDate>Sun, 15 Nov 2026 15:30:16 GMT</pubDate>
-      <category>Daily Learning</category>
-      <description>The Athenians kept Theseus&#x27;s thirty-oared ship afloat by swapping each decaying plank for new timber until none of the original wood remained. The discarded planks rebuilt into a second ship pose the same question as a mind rebuilt neuron by neuron, whether sameness lives in the pattern or in the material.</description>
-      <content:encoded><![CDATA[<p>The Athenians kept <a href="https://en.wikipedia.org/wiki/Ship_of_Theseus">Theseus&#x27;s thirty-oared ship</a> afloat by swapping each decaying plank for new timber until none of the original wood remained. The discarded planks rebuilt into a second ship pose the same question as a mind rebuilt neuron by neuron, whether sameness lives in the pattern or in the material.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Word of the Day: oneiric</title>
-      <link>https://dictionary.cambridge.org/dictionary/english/oneiric</link>
-      <guid isPermaLink="false">b4b302c7-d46d-40c0-ab04-eba099eb5c63</guid>
-      <pubDate>Sun, 15 Nov 2026 15:27:10 GMT</pubDate>
-      <category>Daily Learning</category>
-      <description>Oneiric means relating to dreams or dreaming. The foggy morning street felt oneiric, quiet and half-lit, as if I were still dreaming.</description>
-      <content:encoded><![CDATA[<p>Oneiric means <a href="https://dictionary.cambridge.org/dictionary/english/oneiric">relating to dreams or dreaming</a>. The foggy morning street felt oneiric, quiet and half-lit, as if I were still dreaming.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
