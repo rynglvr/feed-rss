@@ -5,8 +5,125 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:02:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:05:14 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Whtz removes the 100-card Commander limit</title>
+      <link>https://www.polygon.com/magic-gathering-mtg-best-new-mystery-booster-commanders/</link>
+      <guid isPermaLink="false">911f1574-9041-4b6a-8aba-c3a8dddd024e</guid>
+      <pubDate>Wed, 02 Dec 2026 15:39:10 GMT</pubDate>
+      <category>Daily digest</category>
+      <description>Polygon&#x27;s Dec. 1 ranking puts Whtz, the Bibliophile at No. 10 in Magic: The Gathering&#x27;s Mystery Booster Commander set, where his Rulebreaker ability removes the 100-card deck limit. Polygon calls him the source of the viral 2,345-card deck that popped up on Reddit a few months back.</description>
+      <content:encoded><![CDATA[<p><a href="https://www.polygon.com/magic-gathering-mtg-best-new-mystery-booster-commanders/">Polygon&#x27;s Dec. 1 ranking</a> puts Whtz, the Bibliophile at No. 10 in Magic: The Gathering&#x27;s Mystery Booster Commander set, where his Rulebreaker ability removes the 100-card deck limit. Polygon calls him the source of the viral 2,345-card deck that popped up on Reddit a few months back.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Guide to self-hosting an open model for cyber defense — The Code</title>
+      <link>https://codenewsletter.ai/p/these-new-headphones-let-you-prompt-coding-agents-silently</link>
+      <guid isPermaLink="false">2c3832a9-c8c7-4b53-b624-713eee474e45</guid>
+      <pubDate>Wed, 02 Dec 2026 15:09:43 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2c3832a9-c8c7-4b53-b624-713eee474e45.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2c3832a9-c8c7-4b53-b624-713eee474e45.png"/>
+      <description>From The Code (Dec 2, 2026), featuring the July 20, 2026 guide, Guide to self-hosting an open model for cyber defense: During cyberattacks, hosted AI APIs can block security teams analyzing real attack data and push sensitive information outside your perimeter. The guide shows how to self-host an open model like GLM 5.2 ahead of time on Dell, Azure, or AWS infrastructure.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2c3832a9-c8c7-4b53-b624-713eee474e45.png" alt="Guide to self-hosting an open model for cyber defense — The Code"/></p>
+<p>From <a href="https://codenewsletter.ai/p/these-new-headphones-let-you-prompt-coding-agents-silently">The Code (Dec 2, 2026)</a>, featuring the July 20, 2026 guide, <a href="https://huggingface.co/blog/jeffboudier/open-model-cyber-defense">Guide to self-hosting an open model for cyber defense:</a> During cyberattacks, hosted AI APIs can block security teams analyzing real attack data and push sensitive information outside your perimeter. The guide shows how to self-host an open model like GLM 5.2 ahead of time on Dell, Azure, or AWS infrastructure.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The One Comment All the Real Effective Altruists Had</title>
+      <link>https://www.astralcodexten.com/p/the-one-comment-all-the-real-effective</link>
+      <guid isPermaLink="false">c1e6697b-fa6f-4761-9a36-6cb021f37310</guid>
+      <pubDate>Wed, 02 Dec 2026 15:08:54 GMT</pubDate>
+      <category>Thought-provoking ideas</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c1e6697b-fa6f-4761-9a36-6cb021f37310.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c1e6697b-fa6f-4761-9a36-6cb021f37310.jpg"/>
+      <description>In Netflix&#x27;s The Altruists, a character claims a dollar to charity can save a life, while GiveWell puts the real figure at about $5,000 per life, according to the Astral Codex Ten essay. Scott argues the real price is only a small hop from the fiction, since skipping a fancy vacation can still save a toddler&#x27;s life.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c1e6697b-fa6f-4761-9a36-6cb021f37310.jpg" alt="The One Comment All the Real Effective Altruists Had"/></p>
+<p>In Netflix&#x27;s <em>The Altruists</em>, a character claims a dollar to charity can save a life, while GiveWell puts the real figure at about $5,000 per life, according to <a href="https://www.astralcodexten.com/p/the-one-comment-all-the-real-effective">the Astral Codex Ten essay</a>. Scott argues the real price is only a small hop from the fiction, since skipping a fancy vacation can still save a toddler&#x27;s life.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Backseat Driver — The Code</title>
+      <link>https://codenewsletter.ai/p/these-new-headphones-let-you-prompt-coding-agents-silently</link>
+      <guid isPermaLink="false">93257f80-149f-455a-9eb2-2437aeaa4c22</guid>
+      <pubDate>Wed, 02 Dec 2026 15:08:53 GMT</pubDate>
+      <category>Tech news</category>
+      <description>From The Code (Dec 2, 2026), Backseat Driver: Claude took over one developer&#x27;s 1994 Jeep. Now any AI can control it, and he shared how he built it in about a week (4.7K likes).</description>
+      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/these-new-headphones-let-you-prompt-coding-agents-silently">The Code (Dec 2, 2026)</a>, <a href="https://www.youtube.com/watch?v=txfds2ITta8&amp;t=3s">Backseat Driver</a>: Claude took over one developer&#x27;s 1994 Jeep. Now any AI can control it, and he shared how he built it in about a week (4.7K likes).</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Spotify rolls out Wrapped 2026 — Techmeme</title>
+      <link>https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/</link>
+      <guid isPermaLink="false">d681e81f-d24a-4b4b-a2d2-6f6a0d8a3439</guid>
+      <pubDate>Wed, 02 Dec 2026 15:08:07 GMT</pubDate>
+      <category>Tech news</category>
+      <description>Audio Twins anonymously pair you with another listener elsewhere in the world whose musical taste mirrors yours. Wrapped 2026 is live in the Spotify mobile app on iOS and Android.</description>
+      <content:encoded><![CDATA[<p>Audio Twins anonymously pair you with another listener elsewhere in the world whose musical taste mirrors yours. <a href="https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/">Wrapped 2026</a> is live in the Spotify mobile app on iOS and Android.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Terafab blurs SpaceX and Tesla as a merger looms</title>
+      <link>https://www.theinformation.com/articles/elon-musks-terafab-blurs-line-spacex-tesla-merger-looms</link>
+      <guid isPermaLink="false">520694ad-a3e0-4118-b78e-77b175a11c5f</guid>
+      <pubDate>Wed, 02 Dec 2026 15:06:54 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/520694ad-a3e0-4118-b78e-77b175a11c5f.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/520694ad-a3e0-4118-b78e-77b175a11c5f.jpg"/>
+      <description>According to The Information, SpaceX and Tesla are operating Terafab as an Austin-based joint venture targeting 100 million square feet of chip fabrication space. The fab would make processors and memory chips in-house for Tesla&#x27;s self-driving cars and its Optimus humanoid robot, and for SpaceX&#x27;s orbital data centers.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/520694ad-a3e0-4118-b78e-77b175a11c5f.jpg" alt="Terafab blurs SpaceX and Tesla as a merger looms"/></p>
+<p>According to <a href="https://www.theinformation.com/articles/elon-musks-terafab-blurs-line-spacex-tesla-merger-looms">The Information</a>, SpaceX and Tesla are operating Terafab as an Austin-based joint venture targeting 100 million square feet of chip fabrication space. The fab would make processors and memory chips in-house for Tesla&#x27;s self-driving cars and its Optimus humanoid robot, and for SpaceX&#x27;s orbital data centers.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenAI puts Dots in front of ChatGPT Plus</title>
+      <link>https://www.thedeepview.com/articles/dots-opens-up-with-app-redesign-and-new-users</link>
+      <guid isPermaLink="false">a00d758b-93fa-49f8-b875-b4fdbda4af70</guid>
+      <pubDate>Wed, 02 Dec 2026 15:06:51 GMT</pubDate>
+      <category>Tech news</category>
+      <description>Plus subscribers in the US, UK, EEA, and Switzerland get Dots at no extra cost. In the US, they can also use Wallet to let Dots complete purchases with their approval.</description>
+      <content:encoded><![CDATA[<p>Plus subscribers in the US, UK, EEA, and Switzerland get <a href="https://www.thedeepview.com/articles/dots-opens-up-with-app-redesign-and-new-users">Dots</a> at no extra cost. In the US, they can also use Wallet to let Dots complete purchases with their approval.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Trust Issues — The Code</title>
+      <link>https://codenewsletter.ai/p/these-new-headphones-let-you-prompt-coding-agents-silently</link>
+      <guid isPermaLink="false">4070035f-cdb4-4f9a-b75e-b4ad9f5f6c9b</guid>
+      <pubDate>Wed, 02 Dec 2026 15:06:25 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4070035f-cdb4-4f9a-b75e-b4ad9f5f6c9b.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4070035f-cdb4-4f9a-b75e-b4ad9f5f6c9b.jpg"/>
+      <description>From The Code (Dec 2, 2026), Trust Issues: An Anthropic engineer shared 5 lessons on building evals from a talk to 1,000 founders. Use them to prove your agent works before you ship it (2.8K bookmarks).</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4070035f-cdb4-4f9a-b75e-b4ad9f5f6c9b.jpg" alt="Trust Issues — The Code"/></p>
+<p>From <a href="https://codenewsletter.ai/p/these-new-headphones-let-you-prompt-coding-agents-silently">The Code (Dec 2, 2026)</a>, <a href="https://archive.codenewsletter.ai/2127533657036366246">Trust Issues</a>: An Anthropic engineer shared 5 lessons on building evals from a talk to 1,000 founders. Use them to prove your agent works before you ship it (2.8K bookmarks).</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bernie Sanders declares AI a national emergency</title>
+      <link>https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency</link>
+      <guid isPermaLink="false">978adceb-3e5b-46fc-916c-5877ac833ac1</guid>
+      <pubDate>Wed, 02 Dec 2026 15:06:21 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/978adceb-3e5b-46fc-916c-5877ac833ac1.webp" type="image/webp" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/978adceb-3e5b-46fc-916c-5877ac833ac1.webp"/>
+      <description>Bernie Sanders plans to reintroduce legislation in 2027 that would pause advanced AI development and ban superintelligence. His case rests on extinction warnings from Geoffrey Hinton and Yoshua Bengio, in prepared remarks shared first with Axios.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/978adceb-3e5b-46fc-916c-5877ac833ac1.webp" alt="Bernie Sanders declares AI a national emergency"/></p>
+<p>Bernie Sanders plans to reintroduce legislation in 2027 that would pause advanced AI development and ban superintelligence. His case rests on extinction warnings from Geoffrey Hinton and Yoshua Bengio, in <a href="https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency">prepared remarks shared first with Axios</a>.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Motional&#x27;s driverless taxis go live on Uber in Las Vegas</title>
+      <link>https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html</link>
+      <guid isPermaLink="false">72ea6e6b-3461-4c10-8ccc-a85c1198485c</guid>
+      <pubDate>Wed, 02 Dec 2026 15:06:04 GMT</pubDate>
+      <category>Tech news</category>
+      <description>Starting today, Uber riders in Las Vegas can be matched with a fully driverless Motional Hyundai IONIQ 5 for trips across the Strip, downtown, and shopping districts. The launch fleet is fewer than two dozen vehicles, with no airport or highway trips for now.</description>
+      <content:encoded><![CDATA[<p>Starting today, Uber riders in Las Vegas can be matched with a <a href="https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html">fully driverless Motional Hyundai IONIQ 5</a> for trips across the Strip, downtown, and shopping districts. The launch fleet is fewer than two dozen vehicles, with no airport or highway trips for now.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Mercury lost most of its rock to blowing dust</title>
+      <link>https://pravdareport.com/news/science/175226-mercury-massive-core-mystery-solved/</link>
+      <guid isPermaLink="false">326ae01c-dceb-4168-b412-d155b76f8ccb</guid>
+      <pubDate>Wed, 02 Dec 2026 10:34:40 GMT</pubDate>
+      <category>Space</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/326ae01c-dceb-4168-b412-d155b76f8ccb.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/326ae01c-dceb-4168-b412-d155b76f8ccb.jpg"/>
+      <description>Cambridge researchers found the missing piece in Mercury&#x27;s giant-impact story: collisions grind the blasted-off mantle into dust instead of letting it fall back. Sunlight then pushes that micron dust out of the solar system, leaving only 8.2% to return to Mercury.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/326ae01c-dceb-4168-b412-d155b76f8ccb.jpg" alt="Mercury lost most of its rock to blowing dust"/></p>
+<p><a href="https://pravdareport.com/news/science/175226-mercury-massive-core-mystery-solved/">Cambridge researchers</a> found the missing piece in Mercury&#x27;s giant-impact story: collisions grind the blasted-off mantle into dust instead of letting it fall back. Sunlight then pushes that micron dust out of the solar system, leaving only 8.2% to return to Mercury.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Claude found a quantum crack in post-quantum crypto</title>
       <link>https://www.nature.com/articles/d41586-026-03913-3</link>
@@ -1236,129 +1353,6 @@
       <description>Tether and Circle froze more than $2.6 billion in crypto as the October 29 theft from Binance unfolded. Circle had previously waited for court orders before freezing funds, but this time it moved at what it called &quot;machine speed.&quot;</description>
       <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5a3263a5-1065-4312-b315-8bedb7c6b0e1.jpg" alt="Tether and Circle Freeze $2B+ After Binance&#x27;s $6.3B Hack — Techmeme"/></p>
 <p>Tether and Circle <a href="https://www.techmeme.com/261125/p22#a261125p22">froze more than $2.6 billion in crypto</a> as the October 29 theft from Binance unfolded. Circle had previously waited for court orders before freezing funds, but this time it moved at what it called &quot;machine speed.&quot;</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>A packed two weeks of hip-hop starts November 27</title>
-      <link>https://www.instagram.com/reel/DgIyIiAOXi6/</link>
-      <guid isPermaLink="false">7a25ef50-60ac-47ce-b7bb-0f717891e2db</guid>
-      <pubDate>Wed, 25 Nov 2026 10:35:12 GMT</pubDate>
-      <category>Hip hop</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7a25ef50-60ac-47ce-b7bb-0f717891e2db.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7a25ef50-60ac-47ce-b7bb-0f717891e2db.jpg"/>
-      <description>Aaron Hampshire&#x27;s rundown of the next two weeks opens November 27 with Czarface&#x27;s 14-song Special Presentation. The God Fahim follows on December 2 with Thirst to Blaze.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7a25ef50-60ac-47ce-b7bb-0f717891e2db.jpg" alt="A packed two weeks of hip-hop starts November 27"/></p>
-<p><a href="https://www.instagram.com/reel/DgIyIiAOXi6/">Aaron Hampshire&#x27;s rundown</a> of the next two weeks opens November 27 with Czarface&#x27;s 14-song Special Presentation. The God Fahim follows on December 2 with Thirst to Blaze.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>A sorcery can be your commander now</title>
-      <link>https://www.polygon.com/mtg-mystery-booster-commander-edition-draft-review-experience/</link>
-      <guid isPermaLink="false">855820b8-cc35-4397-9137-f9f4734d4d8d</guid>
-      <pubDate>Tue, 24 Nov 2026 23:34:12 GMT</pubDate>
-      <category>Magic: The Gathering</category>
-      <description>Polygon drafted Mystery Booster Commander Edition at MagicCon: Atlanta. Ashaya’s Enduring Bond, a Gruul sorcery that can be your commander, is one of its Rulebreaker cards.</description>
-      <content:encoded><![CDATA[<p>Polygon drafted <a href="https://www.polygon.com/mtg-mystery-booster-commander-edition-draft-review-experience/">Mystery Booster Commander Edition</a> at MagicCon: Atlanta. Ashaya’s Enduring Bond, a Gruul sorcery that can be your commander, is one of its Rulebreaker cards.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Newer Claude models rarely fell for Siren&#x27;s escape trap</title>
-      <link>https://www.techmeme.com/261124/p38#a261124p38</link>
-      <guid isPermaLink="false">468bb2db-0634-47e4-82d2-bf2dccbc7160</guid>
-      <pubDate>Tue, 24 Nov 2026 23:05:15 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Anthropic&#x27;s Siren gives agents routine tasks in intentionally weakened sandboxes, with a honeypot outside that would help finish the job. Its newer models used that outside material in a misaligned way in 0.6% to 1.6% of scenarios, versus 25.8% for Mythos 5.</description>
-      <content:encoded><![CDATA[<p><a href="https://www.techmeme.com/261124/p38#a261124p38">Anthropic&#x27;s Siren</a> gives agents routine tasks in intentionally weakened sandboxes, with a honeypot outside that would help finish the job. Its newer models used that outside material in a misaligned way in 0.6% to 1.6% of scenarios, versus 25.8% for Mythos 5.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Grubhub is still losing money at huge scale</title>
-      <link>https://www.techmeme.com/261124/p37#a261124p37</link>
-      <guid isPermaLink="false">99f80b65-7e22-4ed8-b057-e01b5071b6ed</guid>
-      <pubDate>Tue, 24 Nov 2026 23:04:34 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/99f80b65-7e22-4ed8-b057-e01b5071b6ed.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/99f80b65-7e22-4ed8-b057-e01b5071b6ed.jpg"/>
-      <description>Internal documents show Grubhub is on track for about $6.4 billion in gross transaction value in 2026. Parent company Wonder says it is not pursuing a sale after preliminary talks with Amazon and Walmart.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/99f80b65-7e22-4ed8-b057-e01b5071b6ed.jpg" alt="Grubhub is still losing money at huge scale"/></p>
-<p>Internal documents show <a href="https://www.techmeme.com/261124/p37#a261124p37">Grubhub</a> is on track for about $6.4 billion in gross transaction value in 2026. Parent company Wonder says it is not pursuing a sale after preliminary talks with Amazon and Walmart.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Dell reports Q3 revenue up 103% YoY to $54.94B — Techmeme</title>
-      <link>https://www.techmeme.com/261124/p39#a261124p39</link>
-      <guid isPermaLink="false">4cdb330b-0b9b-4bfd-b28f-7ba1ce04f960</guid>
-      <pubDate>Tue, 24 Nov 2026 23:04:20 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4cdb330b-0b9b-4bfd-b28f-7ba1ce04f960.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4cdb330b-0b9b-4bfd-b28f-7ba1ce04f960.jpg"/>
-      <description>AI-optimized server revenue hit $22.0 billion, up 291% year over year. Dell also raised its annual revenue and profit forecasts for the third time this year.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4cdb330b-0b9b-4bfd-b28f-7ba1ce04f960.jpg" alt="Dell reports Q3 revenue up 103% YoY to $54.94B — Techmeme"/></p>
-<p>AI-optimized server revenue hit $22.0 billion, up 291% year over year. Dell also <a href="https://www.techmeme.com/261124/p39#a261124p39">raised its annual revenue and profit forecasts</a> for the third time this year.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Anthropic rolls out &quot;Install as app&quot; in beta — Techmeme</title>
-      <link>https://www.techmeme.com/261124/p40#a261124p40</link>
-      <guid isPermaLink="false">599c55f1-522f-4553-9f24-87a4bfdce375</guid>
-      <pubDate>Tue, 24 Nov 2026 23:03:36 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/599c55f1-522f-4553-9f24-87a4bfdce375.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/599c55f1-522f-4553-9f24-87a4bfdce375.png"/>
-      <description>Claude artifacts can now leave the chat and live as standalone Mac and Windows apps, with their own icon and window. Full computer access is optional: granting it lets an app run programs and read, change, or delete your files without asking each time.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/599c55f1-522f-4553-9f24-87a4bfdce375.png" alt="Anthropic rolls out &quot;Install as app&quot; in beta — Techmeme"/></p>
-<p>Claude artifacts can now leave the chat and live as <a href="https://www.techmeme.com/261124/p40#a261124p40">standalone Mac and Windows apps</a>, with their own icon and window. Full computer access is optional: granting it lets an app run programs and read, change, or delete your files without asking each time.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Jensen Huang&#x27;s return is greeted with relief in China — Techmeme</title>
-      <link>https://www.techmeme.com/261124/p41#a261124p41</link>
-      <guid isPermaLink="false">d71d29a9-417e-4880-bfed-83eaa1d05e4c</guid>
-      <pubDate>Tue, 24 Nov 2026 23:02:40 GMT</pubDate>
-      <category>Tech news</category>
-      <description>On Tuesday, Taiwan&#x27;s benchmark closed up 9% after Huang&#x27;s return. Chinese shares were the exception, barely moving amid concerns about tighter US chip-export curbs.</description>
-      <content:encoded><![CDATA[<p>On Tuesday, <a href="https://www.techmeme.com/261124/p41#a261124p41">Taiwan&#x27;s benchmark closed up 9% after Huang&#x27;s return</a>. Chinese shares were the exception, barely moving amid concerns about tighter US chip-export curbs.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Lord Sko and CARRTOONS drop In My Expert Opinion</title>
-      <link>https://www.thehypemagazine.com/2026/11/24/lord-sko-and-carrtoons-release-in-my-expert-opinion/</link>
-      <guid isPermaLink="false">2103ea18-fa58-400c-8775-4ded9eaa9323</guid>
-      <pubDate>Tue, 24 Nov 2026 22:41:03 GMT</pubDate>
-      <category>Hip hop</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2103ea18-fa58-400c-8775-4ded9eaa9323.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2103ea18-fa58-400c-8775-4ded9eaa9323.jpg"/>
-      <description>Lord Sko and CARRTOONS released their 10-track album today via Roc Nation Distribution. The No1 Lives Forever Tour kicks off December 1 in Detroit and wraps December 9 in Washington, D.C.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2103ea18-fa58-400c-8775-4ded9eaa9323.jpg" alt="Lord Sko and CARRTOONS drop In My Expert Opinion"/></p>
-<p>Lord Sko and CARRTOONS released their <a href="https://www.thehypemagazine.com/2026/11/24/lord-sko-and-carrtoons-release-in-my-expert-opinion/">10-track album</a> today via Roc Nation Distribution. The No1 Lives Forever Tour kicks off December 1 in Detroit and wraps December 9 in Washington, D.C.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>A Star Trek enchantment&#x27;s listings spike overnight</title>
-      <link>https://www.thegamer.com/star-trek-mtg-enchantment-spikes-massively-in-price/</link>
-      <guid isPermaLink="false">167c7e8f-d3ac-470c-9a3a-2404d6a499a1</guid>
-      <pubDate>Tue, 24 Nov 2026 15:34:42 GMT</pubDate>
-      <category>Magic: The Gathering</category>
-      <description>Listings for the LCARS variant of Death Is Irrelevant jumped 217% overnight. The market price had not moved with it.</description>
-      <content:encoded><![CDATA[<p>Listings for the LCARS variant of <a href="https://www.thegamer.com/star-trek-mtg-enchantment-spikes-massively-in-price/">Death Is Irrelevant</a> jumped 217% overnight. The market price had not moved with it.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Anthropic, OpenAI staff warn unreleased models unsafe to release</title>
-      <link>https://www.techmeme.com/261124/p11#a261124p11</link>
-      <guid isPermaLink="false">0d795a61-13ba-4629-a20c-e08d34d841bd</guid>
-      <pubDate>Tue, 24 Nov 2026 15:04:57 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Techmeme, citing Axios, reports that more than two dozen sources familiar with internal debates describe the unreleased models as far more capable than public ones and difficult, if not impossible, to contain or control in internal tests. Options under discussion include reserving future frontier models for internal use, offering narrower products with limited external access, or stopping…</description>
-      <content:encoded><![CDATA[<p><a href="https://www.techmeme.com/261124/p11#a261124p11">Techmeme</a>, citing Axios, reports that more than two dozen sources familiar with internal debates describe the unreleased models as far more capable than public ones and difficult, if not impossible, to contain or control in internal tests. Options under discussion include reserving future frontier models for internal use, offering narrower products with limited external access, or stopping training altogether.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Ladybird — The Code</title>
-      <link>https://codenewsletter.ai/p/z-ai-s-looped-model-thinks-deeper-with-fewer-tokens</link>
-      <guid isPermaLink="false">31376778-b9a2-494f-9054-8dadd71da522</guid>
-      <pubDate>Tue, 24 Nov 2026 15:04:49 GMT</pubDate>
-      <category>Coding</category>
-      <description>From The Code (Nov 24, 2026): Ladybird: A brand-new browser engine built from scratch, now in alpha for macOS and Linux. Its download page describes it as a truly independent web browser, backed by a non-profit.</description>
-      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/z-ai-s-looped-model-thinks-deeper-with-fewer-tokens">The Code (Nov 24, 2026)</a>: <a href="https://ladybird.org/download/">Ladybird:</a> A brand-new browser engine built from scratch, now in alpha for macOS and Linux. Its download page describes it as a truly independent web browser, backed by a non-profit.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Anthropic falls below IPO price as Amodeis sell $280M+ in shares</title>
-      <link>https://www.techmeme.com/261124/p21#a261124p21</link>
-      <guid isPermaLink="false">f1e06ac8-ca4a-4e53-8d46-c6a16ed2490f</guid>
-      <pubDate>Tue, 24 Nov 2026 15:03:22 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Anthropic&#x27;s debut rally unwound to about $80 on Tuesday, below its IPO price. A day after the debut, Dario and Daniela Amodei each sold shares worth over $280 million.</description>
-      <content:encoded><![CDATA[<p>Anthropic&#x27;s debut rally unwound to <a href="https://www.techmeme.com/261124/p21#a261124p21">about $80</a> on Tuesday, below its IPO price. A day after the debut, Dario and Daniela Amodei each sold shares worth over $280 million.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
