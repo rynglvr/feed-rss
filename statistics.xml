@@ -5,7 +5,7 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 19:57:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 23:57:58 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Statistics: Expected Value of Information — Daily Learning</title>
@@ -88,11 +88,8 @@
       <guid isPermaLink="false">641846f8-6533-40c4-8b68-7701560e5550</guid>
       <pubDate>Thu, 26 Nov 2026 15:04:44 GMT</pubDate>
       <category>Daily Learning</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/641846f8-6533-40c4-8b68-7701560e5550.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/641846f8-6533-40c4-8b68-7701560e5550.jpg"/>
       <description>A mammography test that usually catches cancer and sometimes flags healthy women still leaves a positive result meaning only about a 9.2% chance of cancer when the condition is rare. Most gynecologists asked got that wrong, reading the chance of a positive given cancer as the chance of cancer given a positive.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/641846f8-6533-40c4-8b68-7701560e5550.jpg" alt="Statistics: The Prosecutor&#x27;s Fallacy — Daily Learning"/></p>
-<p>A mammography test that usually catches cancer and sometimes flags healthy women still leaves a positive result meaning <a href="https://sigmasquared.co/education/bayes">only about a 9.2% chance of cancer</a> when the condition is rare. Most gynecologists asked got that wrong, reading the chance of a positive given cancer as the chance of cancer given a positive.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>A mammography test that usually catches cancer and sometimes flags healthy women still leaves a positive result meaning <a href="https://sigmasquared.co/education/bayes">only about a 9.2% chance of cancer</a> when the condition is rare. Most gynecologists asked got that wrong, reading the chance of a positive given cancer as the chance of cancer given a positive.</p>]]></content:encoded>
     </item>
     <item>
       <title>Statistics: The Birthday Paradox — Daily Learning</title>
