@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Ryan&#x27;s Statistics</title>
+    <link>https://github.com/rynglvr/feed-rss</link>
+    <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 03 Dec 2026 19:57:03 GMT</lastBuildDate>
+    <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Statistics: Expected Value of Information — Daily Learning</title>
+      <link>https://www.cs.ubc.ca/~poole/aibook/2e/html2e/ArtInt2e.Ch9.S4.html</link>
+      <guid isPermaLink="false">e16773b0-8f52-4813-8632-478d196198ee</guid>
+      <pubDate>Thu, 03 Dec 2026 15:04:59 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Information is worth only what it changes about your decision, measured in expected payoff. On a $100 even-money bet at 50/50, a perfect tip that reveals the winner before you bet is worth $50 in expectation.</description>
+      <content:encoded><![CDATA[<p>Information is worth only what it <a href="https://www.cs.ubc.ca/~poole/aibook/2e/html2e/ArtInt2e.Ch9.S4.html">changes about your decision</a>, measured in expected payoff. On a $100 even-money bet at 50/50, a perfect tip that reveals the winner before you bet is worth $50 in expectation.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: The Gambler&#x27;s Fallacy — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Gambler%27s_fallacy</link>
+      <guid isPermaLink="false">0afb8926-976f-44c5-87f9-6c550c5041f3</guid>
+      <pubDate>Wed, 02 Dec 2026 15:04:08 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Tails feels due after five heads in a row, but five heads from the start is only about a 3% shot, while the sixth flip is still exactly 50/50. That feeling pushes bettors to raise their stakes after a losing run and poker players to chase a flush they think is due, even though a fresh spin or a freshly shuffled hand starts from scratch.</description>
+      <content:encoded><![CDATA[<p>Tails feels due after <a href="https://en.wikipedia.org/wiki/Gambler%27s_fallacy">five heads in a row</a>, but five heads from the start is only about a 3% shot, while the sixth flip is still exactly 50/50. That feeling pushes bettors to raise their stakes after a losing run and poker players to chase a flush they think is due, even though a fresh spin or a freshly shuffled hand starts from scratch.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Low power lets real effects slip by</title>
+      <link>https://en.wikipedia.org/wiki/Power_of_a_test</link>
+      <guid isPermaLink="false">88da2242-1d40-4dcd-8898-338a90e41ce5</guid>
+      <pubDate>Tue, 01 Dec 2026 14:59:29 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/88da2242-1d40-4dcd-8898-338a90e41ce5.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/88da2242-1d40-4dcd-8898-338a90e41ce5.png"/>
+      <description>Statistical power is the chance a test catches a real effect when one exists, which is one minus the false-negative rate. Power rises with sample size and effect size and falls as noise grows, so a small real edge like a bettor&#x27;s 2% advantage needs thousands of trials before it becomes detectable.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/88da2242-1d40-4dcd-8898-338a90e41ce5.png" alt="Low power lets real effects slip by"/></p>
+<p><a href="https://en.wikipedia.org/wiki/Power_of_a_test">Statistical power</a> is the chance a test catches a real effect when one exists, which is one minus the false-negative rate. Power rises with sample size and effect size and falls as noise grows, so a small real edge like a bettor&#x27;s 2% advantage needs thousands of trials before it becomes detectable.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Shrinkage estimation — Daily Learning</title>
+      <link>https://www.statometrics.com/academy/ratings-and-models/shrinkage</link>
+      <guid isPermaLink="false">90d862cb-c342-43d8-9f77-31f652ff5a5c</guid>
+      <pubDate>Mon, 30 Nov 2026 15:28:23 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/90d862cb-c342-43d8-9f77-31f652ff5a5c.webp" type="image/webp" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/90d862cb-c342-43d8-9f77-31f652ff5a5c.webp"/>
+      <description>A team that has gone over 2.5 goals in 5 of its first 6 matches looks like an 83% proposition, but shrinkage pulls that noisy rate toward the 52% league average, landing at about 58%, so at a book price of 1.60 the apparent edge disappears. The same pull is the James–Stein surprise: when you estimate three or more things at once, shrinking each toward the average beats the raw numbers on total…</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/90d862cb-c342-43d8-9f77-31f652ff5a5c.webp" alt="Statistics: Shrinkage estimation — Daily Learning"/></p>
+<p>A team that has gone over 2.5 goals in 5 of its first 6 matches looks like an 83% proposition, but <a href="https://www.statometrics.com/academy/ratings-and-models/shrinkage">shrinkage</a> pulls that noisy rate toward the 52% league average, landing at about 58%, so at a book price of 1.60 the apparent edge disappears. The same pull is the <a href="https://r-statistics.co/Empirical-Bayes-in-R.html">James–Stein surprise</a>: when you estimate three or more things at once, shrinking each toward the average beats the raw numbers on total error, even for unrelated quantities.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Likelihood Ratios — Daily Learning</title>
+      <link>http://clinicalbiostats.com/tutorials/actuarial-exam-p/interpreting-likelihood-ratios-as-evidence/</link>
+      <guid isPermaLink="false">5b584ca5-2dcb-4e00-a880-2eb8f3107b0d</guid>
+      <pubDate>Sun, 29 Nov 2026 15:01:24 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5b584ca5-2dcb-4e00-a880-2eb8f3107b0d.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5b584ca5-2dcb-4e00-a880-2eb8f3107b0d.png"/>
+      <description>A likelihood ratio tells you how much more likely a clue is if one idea is true than if a rival idea is true. A tell that shows up twice as often when your opponent is bluffing than when they are strong has a likelihood ratio of 2, so starting at 1-to-9 against a bluff, it moves you to 2-to-9.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5b584ca5-2dcb-4e00-a880-2eb8f3107b0d.png" alt="Statistics: Likelihood Ratios — Daily Learning"/></p>
+<p>A <a href="http://clinicalbiostats.com/tutorials/actuarial-exam-p/interpreting-likelihood-ratios-as-evidence/">likelihood ratio</a> tells you how much more likely a clue is if one idea is true than if a rival idea is true. A tell that shows up twice as often when your opponent is bluffing than when they are strong has a likelihood ratio of 2, so starting at 1-to-9 against a bluff, it moves you to 2-to-9.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Credible vs Confidence Intervals — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Credible_interval</link>
+      <guid isPermaLink="false">ea67bf3d-9fcc-4baa-8a4a-83afb8e5f33f</guid>
+      <pubDate>Sat, 28 Nov 2026 15:02:08 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ea67bf3d-9fcc-4baa-8a4a-83afb8e5f33f.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ea67bf3d-9fcc-4baa-8a4a-83afb8e5f33f.png"/>
+      <description>After 7 made free throws out of 10, a 95% credible interval of about 39% to 89% means there is a 95% probability the true percentage lies inside it, given your model and prior. A 95% confidence interval from the same shots runs about 40% to 89%, but it says only that repeating the procedure many times would catch the true value in about 95% of the intervals it produced.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ea67bf3d-9fcc-4baa-8a4a-83afb8e5f33f.png" alt="Statistics: Credible vs Confidence Intervals — Daily Learning"/></p>
+<p>After 7 made free throws out of 10, a 95% <a href="https://en.wikipedia.org/wiki/Credible_interval">credible interval</a> of about 39% to 89% means there is a 95% probability the true percentage lies inside it, given your model and prior. A 95% confidence interval from the same shots runs about 40% to 89%, but it says only that repeating the procedure many times would catch the true value in about 95% of the intervals it produced.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: The Monty Hall Problem — Daily Learning</title>
+      <link>https://www.britannica.com/topic/Monty-Hall-problem</link>
+      <guid isPermaLink="false">16b68c12-ef7e-4ab5-94d3-72da7540f476</guid>
+      <pubDate>Fri, 27 Nov 2026 15:06:01 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>When the host, who knows where the car is, opens door 3 to reveal a goat after you pick door 1, switching to door 2 wins 2 times out of 3 while staying wins only 1 time in 3. With 100 doors instead, the door left standing after the host opens 98 goat doors is almost certainly the car.</description>
+      <content:encoded><![CDATA[<p>When the host, who knows where the car is, opens door 3 to reveal a goat after you pick door 1, <a href="https://www.britannica.com/topic/Monty-Hall-problem">switching to door 2 wins 2 times out of 3</a> while staying wins only 1 time in 3. With 100 doors instead, the door left standing after the host opens 98 goat doors is almost certainly the car.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: The Prosecutor&#x27;s Fallacy — Daily Learning</title>
+      <link>https://sigmasquared.co/education/bayes</link>
+      <guid isPermaLink="false">641846f8-6533-40c4-8b68-7701560e5550</guid>
+      <pubDate>Thu, 26 Nov 2026 15:04:44 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/641846f8-6533-40c4-8b68-7701560e5550.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/641846f8-6533-40c4-8b68-7701560e5550.jpg"/>
+      <description>A mammography test that usually catches cancer and sometimes flags healthy women still leaves a positive result meaning only about a 9.2% chance of cancer when the condition is rare. Most gynecologists asked got that wrong, reading the chance of a positive given cancer as the chance of cancer given a positive.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/641846f8-6533-40c4-8b68-7701560e5550.jpg" alt="Statistics: The Prosecutor&#x27;s Fallacy — Daily Learning"/></p>
+<p>A mammography test that usually catches cancer and sometimes flags healthy women still leaves a positive result meaning <a href="https://sigmasquared.co/education/bayes">only about a 9.2% chance of cancer</a> when the condition is rare. Most gynecologists asked got that wrong, reading the chance of a positive given cancer as the chance of cancer given a positive.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: The Birthday Paradox — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Birthday_problem</link>
+      <guid isPermaLink="false">fed99801-280a-4a16-b51d-6aa74bfd3419</guid>
+      <pubDate>Wed, 25 Nov 2026 15:04:26 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>In a group of just 23 people, the chance at least two share a birthday is 50.7%. Count pairs instead of people, and the group makes 253 chances for a match.</description>
+      <content:encoded><![CDATA[<p>In a group of just 23 people, the chance at least two <a href="https://en.wikipedia.org/wiki/Birthday_problem">share a birthday</a> is 50.7%. Count pairs instead of people, and the group makes 253 chances for a match.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Overfitting and the Bias–Variance Tradeoff — Daily Learning</title>
+      <link>https://ds100.org/course-notes/cv-reg/</link>
+      <guid isPermaLink="false">8326a58a-6633-449d-beb1-90c374537825</guid>
+      <pubDate>Tue, 24 Nov 2026 15:04:07 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Say a betting model fitted to 200 past games nails 68% of them, then only 51% of the next 100. It chased quirks of the old sample instead of the real pattern, and that is the bias–variance tradeoff: simple models stay stable but miss real patterns, while complex ones catch more and swing with each new sample.</description>
+      <content:encoded><![CDATA[<p>Say a betting model fitted to 200 past games nails 68% of them, then only 51% of the next 100. It chased quirks of the old sample instead of the real pattern, and that is the <a href="https://ds100.org/course-notes/cv-reg/">bias–variance tradeoff</a>: simple models stay stable but miss real patterns, while complex ones catch more and swing with each new sample.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Importance Sampling — Daily Learning</title>
+      <link>https://aaronstevenwhite.io/stats-in-ling/statistical-inference/importance-sampling.html</link>
+      <guid isPermaLink="false">7305c629-c642-4f81-9a22-b58239111300</guid>
+      <pubDate>Mon, 23 Nov 2026 15:03:16 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>When a distribution is too hard to sample from directly, importance sampling draws from an easier one instead and reweights each draw by how likely it would have been under the target, so the weighted average still answers the original question. A poker player might simulate a rare river card 10 times as often as fair dealing would produce it, then count each such hand as one-tenth as much.</description>
+      <content:encoded><![CDATA[<p>When a distribution is too hard to sample from directly, <a href="https://aaronstevenwhite.io/stats-in-ling/statistical-inference/importance-sampling.html">importance sampling</a> draws from an easier one instead and reweights each draw by how likely it would have been under the target, so the weighted average still answers the original question. A poker player might simulate a rare river card 10 times as often as fair dealing would produce it, then count each such hand as one-tenth as much.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Bootstrapping — Daily Learning</title>
+      <link>https://casrai.org/guides/bootstrapping-statistics</link>
+      <guid isPermaLink="false">8dd83dea-5b86-4050-818b-d36a8afda9a5</guid>
+      <pubDate>Sun, 22 Nov 2026 15:01:15 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>When you can&#x27;t collect more data, resample the data you already have, drawing many new samples of the same size with replacement and recomputing your statistic each time. The spread of those values is your uncertainty: 100 poker sessions averaging +$12 a session might land between +$4 and +$20 in 95% of 10,000 resamples.</description>
+      <content:encoded><![CDATA[<p>When you can&#x27;t collect more data, <a href="https://casrai.org/guides/bootstrapping-statistics">resample the data you already have</a>, drawing many new samples of the same size with replacement and recomputing your statistic each time. The spread of those values is your uncertainty: 100 poker sessions averaging +$12 a session might land between +$4 and +$20 in 95% of 10,000 resamples.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Survivorship Bias — Daily Learning</title>
+      <link>https://psychology.com/biases/survivorship-bias</link>
+      <guid isPermaLink="false">90e6b54f-1ff5-4c19-ad9f-6cff3aeef3ed</guid>
+      <pubDate>Fri, 20 Nov 2026 15:01:44 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Survivorship bias is the error of drawing conclusions only from the winners who survived a process while ignoring the losers who vanished. Imagine 100 bettors try the same touted system, and only the lucky survivors are left posting their winning slips.</description>
+      <content:encoded><![CDATA[<p><a href="https://psychology.com/biases/survivorship-bias">Survivorship bias</a> is the error of drawing conclusions only from the winners who survived a process while ignoring the losers who vanished. Imagine 100 bettors try the same touted system, and only the lucky survivors are left posting their winning slips.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: p-hacking and multiple comparisons — Daily Learning</title>
+      <link>https://www.statsandcats.com/blog/multiple-comparisons-problem</link>
+      <guid isPermaLink="false">2db8ecc6-bf96-4635-9225-249977c86226</guid>
+      <pubDate>Thu, 19 Nov 2026 15:30:13 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>P-hacking is running analysis after analysis until one clears the bar, then reporting that p-value as if it were the only test you ran. Run 20 independent betting angles at the usual 5% threshold and roughly 64% of the time at least one will look significant by luck alone, as a May 7, 2026 explainer on the multiple-comparisons problem lays out.</description>
+      <content:encoded><![CDATA[<p>P-hacking is running analysis after analysis until one clears the bar, then reporting that p-value as if it were the only test you ran. Run 20 independent betting angles at the usual 5% threshold and roughly 64% of the time at least one will look significant by luck alone, as a May 7, 2026 explainer on <a href="https://www.statsandcats.com/blog/multiple-comparisons-problem">the multiple-comparisons problem</a> lays out.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Calibration — Daily Learning</title>
+      <link>https://altstreet.investments/reference/mechanics/forecast-calibration</link>
+      <guid isPermaLink="false">d9e5d679-9ae0-437d-a1f7-a82b90ecf67f</guid>
+      <pubDate>Wed, 18 Nov 2026 15:28:57 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>A bettor pricing 100 bets at 60% should win about 60 of them, so 45 wins means the price was too high. Checking it means sorting predictions into buckets by the probability you stated and comparing each bucket&#x27;s actual hit rate with its stated number, to see whether you are calibrated.</description>
+      <content:encoded><![CDATA[<p>A bettor pricing 100 bets at 60% should win about 60 of them, so 45 wins means the price was too high. Checking it means sorting predictions into buckets by the probability you stated and comparing each bucket&#x27;s actual hit rate with its stated number, to see whether you are <a href="https://altstreet.investments/reference/mechanics/forecast-calibration">calibrated</a>.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Expected Value of Information — Daily Learning</title>
+      <link>https://www.blackbearpt.com/blog/valueofinformation</link>
+      <guid isPermaLink="false">4cf8dc20-41cb-46d6-a85d-8988d45b1c29</guid>
+      <pubDate>Tue, 17 Nov 2026 15:30:42 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Information is worth only what it changes about your decision: if learning the answer would leave your action the same, it has no decision value for that choice. On a $50 call with a 40% chance of winning a $150 pot, a perfect read would be worth $30 on average, so a tell or solver study costing more than that is a skip.</description>
+      <content:encoded><![CDATA[<p>Information is <a href="https://www.blackbearpt.com/blog/valueofinformation">worth only what it changes about your decision</a>: if learning the answer would leave your action the same, it has no decision value for that choice. On a $50 call with a 40% chance of winning a $150 pot, a perfect read would be worth $30 on average, so a tell or solver study costing more than that is a skip.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Hierarchical Models and Partial Pooling — Daily Learning</title>
+      <link>https://r-statistics.co/Bayesian-Hierarchical-Models-in-R.html</link>
+      <guid isPermaLink="false">2e5259a2-3cd5-4e3c-9ac7-62ba378dad6e</guid>
+      <pubDate>Mon, 16 Nov 2026 15:29:07 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Partial pooling pulls each group&#x27;s estimate partway toward the overall average instead of judging groups alone or lumping them together, with the pull hardest for small samples. A rookie who went 2-for-3, at 67%, might land near 50% against a 45% team average while a veteran with 400 attempts barely moves, so an early hot streak should not be taken at face value.</description>
+      <content:encoded><![CDATA[<p><a href="https://r-statistics.co/Bayesian-Hierarchical-Models-in-R.html">Partial pooling</a> pulls each group&#x27;s estimate partway toward the overall average instead of judging groups alone or lumping them together, with the pull hardest for small samples. A rookie who went 2-for-3, at 67%, might land near 50% against a 45% team average while a veteran with 400 attempts barely moves, so an early hot streak should not be taken at face value.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Markov Chain Monte Carlo (MCMC) — Daily Learning</title>
+      <link>https://www.asingh.tech/blog/mcmc-intuition-algorithms-diagnostics</link>
+      <guid isPermaLink="false">3cea371c-4976-4a2e-86e9-aa1913650037</guid>
+      <pubDate>Sun, 15 Nov 2026 15:32:32 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>When a posterior is too tangled to calculate directly, a random walk can map it, the way you would map a dark room, by where you spend the most time. A proposed spot is accepted with probability equal to its probability divided by the current spot&#x27;s, capped at one, so a spot half as likely is taken half the time.</description>
+      <content:encoded><![CDATA[<p>When a posterior is too tangled to calculate directly, a <a href="https://www.asingh.tech/blog/mcmc-intuition-algorithms-diagnostics">random walk</a> can map it, the way you would map a dark room, by where you spend the most time. A proposed spot is accepted with probability equal to its probability divided by the current spot&#x27;s, capped at one, so a spot half as likely is taken half the time.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Likelihood Ratios — Daily Learning</title>
+      <link>https://mental-models.alejandrofernandezcamello.me/bayesian-updating/04-strength-of-evidence</link>
+      <guid isPermaLink="false">8c93e5d4-6a1b-4e35-9216-ec06b3449596</guid>
+      <pubDate>Sat, 14 Nov 2026 15:28:35 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>A likelihood ratio is the probability of seeing a piece of evidence if a hypothesis is true, divided by the probability of seeing it if the hypothesis is false. A player who bets big on the river 80% of the time with the nuts but only 20% of the time when bluffing gives that bet a likelihood ratio of 4, so Bayes&#x27; rule in odds form multiplies your prior odds that they have it by four.</description>
+      <content:encoded><![CDATA[<p>A likelihood ratio is the probability of seeing a piece of evidence if a hypothesis is true, divided by the probability of seeing it if the hypothesis is false. A player who bets big on the river 80% of the time with the nuts but only 20% of the time when bluffing gives that bet a likelihood ratio of 4, so <a href="https://mental-models.alejandrofernandezcamello.me/bayesian-updating/04-strength-of-evidence">Bayes&#x27; rule in odds form</a> multiplies your prior odds that they have it by four.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Credible vs. Confidence Intervals — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Credible_interval</link>
+      <guid isPermaLink="false">7627183e-39df-422c-96a3-692ee3e5deab</guid>
+      <pubDate>Fri, 13 Nov 2026 15:33:40 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>After a quarterback&#x27;s first 40 throws, a model might put his true completion rate between 58% and 68%, and as a 95% credible interval that means you are 95% sure his true rate is in there. The confidence interval from the same data can look identical on paper, yet it answers a different question: if you repeated the procedure many times, about 95% of the intervals it produced would contain the…</description>
+      <content:encoded><![CDATA[<p>After a quarterback&#x27;s first 40 throws, a model might put his true completion rate between 58% and 68%, and as a 95% <a href="https://en.wikipedia.org/wiki/Credible_interval">credible interval</a> that means you are 95% sure his true rate is in there. The confidence interval from the same data can look identical on paper, yet it answers a different question: if you repeated the procedure many times, about 95% of the intervals it produced would contain the true value.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Publication Bias - Daily Learning</title>
+      <link>https://www.scribbr.com/research-bias/publication-bias/</link>
+      <guid isPermaLink="false">3459fc60-f395-4852-af61-190bbc2c2ea2</guid>
+      <pubDate>Thu, 12 Nov 2026 15:28:13 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Publication bias, as Scribbr defined it in October 2022, is what happens when exciting, positive results get published while null or boring ones stay unpublished in a drawer, the file-drawer problem. Imagine 20 labs test a useless betting system and, by chance, one finds a “significant” edge, and only that study gets published, so readers see a system that works.</description>
+      <content:encoded><![CDATA[<p><a href="https://www.scribbr.com/research-bias/publication-bias/">Publication bias</a>, as Scribbr defined it in October 2022, is what happens when exciting, positive results get published while null or boring ones stay unpublished in a drawer, the file-drawer problem. Imagine 20 labs test a useless betting system and, by chance, one finds a “significant” edge, and only that study gets published, so readers see a system that works.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: The Kelly Criterion — Daily Learning</title>
+      <link>https://xg.football/blog/kelly-criterion-betting</link>
+      <guid isPermaLink="false">041a1744-37d9-4073-8ead-c357620a7ca0</guid>
+      <pubDate>Wed, 11 Nov 2026 15:28:59 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>The Kelly criterion sizes a bet from your edge and the odds, so a 55% chance at even money calls for 10% of your bankroll. Because that 55% is only an estimate, half-Kelly keeps about 75% of the growth while roughly halving the swings.</description>
+      <content:encoded><![CDATA[<p>The <a href="https://xg.football/blog/kelly-criterion-betting">Kelly criterion</a> sizes a bet from your edge and the odds, so a 55% chance at even money calls for 10% of your bankroll. Because that 55% is only an estimate, half-Kelly keeps about 75% of the growth while roughly halving the swings.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: The Prosecutor&#x27;s Fallacy — Daily Learning</title>
+      <link>https://www.cebm.ox.ac.uk/news/views/the-prosecutors-fallacy</link>
+      <guid isPermaLink="false">a3327685-4622-4398-b366-7572b7105535</guid>
+      <pubDate>Tue, 10 Nov 2026 15:28:33 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>The prosecutor&#x27;s fallacy is confusing the chance of seeing this evidence if someone were innocent with the chance they are innocent given that evidence. A 1-in-a-million DNA match sounds like near-certain guilt, but in a city of 10 million you would expect about 10 innocent matches by chance alone.</description>
+      <content:encoded><![CDATA[<p>The prosecutor&#x27;s fallacy is <a href="https://www.cebm.ox.ac.uk/news/views/the-prosecutors-fallacy">confusing the chance of seeing this evidence if someone were innocent</a> with the chance they are innocent given that evidence. A 1-in-a-million DNA match sounds like near-certain guilt, but in a city of 10 million you would expect about 10 innocent matches by chance alone.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: The Law of Large Numbers — Daily Learning</title>
+      <link>https://www.mathwords.com/l/law_of_large_numbers.htm</link>
+      <guid isPermaLink="false">cd6b4a42-2af9-4f51-aab2-424c4653b3f3</guid>
+      <pubDate>Mon, 09 Nov 2026 15:28:56 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>The more times you repeat something, the closer your observed average drifts toward its true long-run average. A bettor with a true 55% win rate might win only 4 of their first 10 bets, yet over 1,000 bets that rate tends to sit close to 55%, which is why casinos and sharp bettors trust volume over single outcomes.</description>
+      <content:encoded><![CDATA[<p>The more times you repeat something, the closer your <a href="https://www.mathwords.com/l/law_of_large_numbers.htm">observed average drifts toward its true long-run average</a>. A bettor with a true 55% win rate might win only 4 of their first 10 bets, yet over 1,000 bets that rate tends to sit close to 55%, which is why casinos and sharp bettors trust volume over single outcomes.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Benford&#x27;s Law — Daily Learning</title>
+      <link>https://www.mathsisfun.com/numbers/benfords-law.html</link>
+      <guid isPermaLink="false">8f8ed0d8-d9d4-4ec5-b5a1-e89443f72f80</guid>
+      <pubDate>Fri, 06 Nov 2026 15:30:01 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>In many real-world datasets, 1 is the leading digit about 30% of the time and 9 only about 5%, far from the roughly 11% each you would expect if digits were random. That uneven falloff is a tripwire for made-up numbers.</description>
+      <content:encoded><![CDATA[<p>In many real-world datasets, <a href="https://www.mathsisfun.com/numbers/benfords-law.html">1 is the leading digit about 30% of the time and 9 only about 5%</a>, far from the roughly 11% each you would expect if digits were random. That uneven falloff is a tripwire for made-up numbers.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Overfitting and the Bias–Variance Tradeoff — Daily Learning</title>
+      <link>https://telnyx.com/learn-ai/bias-variance-tradeoff</link>
+      <guid isPermaLink="false">5512966d-e021-4066-8b7f-d82f34747151</guid>
+      <pubDate>Thu, 05 Nov 2026 15:28:23 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Say a betting model tuned to every quirk of the last 100 games looks unbeatable on those games, yet predicts the next 20 worse than a simpler model. That gap is the bias–variance tradeoff, the balance between a model too stiff to catch real patterns and one too jumpy to ignore noise, judged on unseen data rather than zero error on the past.</description>
+      <content:encoded><![CDATA[<p>Say a betting model tuned to every quirk of the last 100 games looks unbeatable on those games, yet predicts the next 20 worse than a simpler model. That gap is the <a href="https://telnyx.com/learn-ai/bias-variance-tradeoff">bias–variance tradeoff</a>, the balance between a model too stiff to catch real patterns and one too jumpy to ignore noise, judged on unseen data rather than zero error on the past.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: The Central Limit Theorem — Daily Learning</title>
+      <link>https://stats.libretexts.org/Bookshelves/Introductory_Statistics/Introductory_Statistics_2e_(OpenStax</link>
+      <guid isPermaLink="false">279a557a-f762-4773-8fbe-f7fa3e34559c</guid>
+      <pubDate>Wed, 04 Nov 2026 15:28:48 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>No matter how weird or skewed the underlying data looks, the average of many independent samples tends to settle into a bell-shaped pattern/07%3ATheCentralLimitTheorem/7.02%3ATheCentralLimitTheoremforSampleMeans(Averages)) around the true mean. A single die roll is flat, but the average of 100 rolls lands near 3.5.</description>
+      <content:encoded><![CDATA[<p>No matter how weird or skewed the underlying data looks, the average of many independent samples tends to settle into a <a href="https://stats.libretexts.org/Bookshelves/Introductory_Statistics/Introductory_Statistics_2e_(OpenStax">bell-shaped pattern</a>/07%3A_The_Central_Limit_Theorem/7.02%3A_The_Central_Limit_Theorem_for_Sample_Means_(Averages)) around the true mean. A single die roll is flat, but the average of 100 rolls lands near 3.5.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Shrinkage — Daily Learning</title>
+      <link>http://haines-lab.com/post/how-to-estimate-a-mean-and-what-it-means-for-science/</link>
+      <guid isPermaLink="false">3fded769-7aa5-44a9-8f60-6e887baafacb</guid>
+      <pubDate>Tue, 03 Nov 2026 15:26:34 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>When you estimate many things at once, the wildest results are usually part luck, so shrinkage pulls each estimate partway toward the group average, and the noisier or smaller the sample, the stronger the pull. Say a quarterback completes 80% of his passes in his first two games, with a league average of, say, 65%: rather than betting on 80%, you would bet nearer 70%, which is the James–Stein…</description>
+      <content:encoded><![CDATA[<p>When you estimate many things at once, the wildest results are usually part luck, so shrinkage pulls each estimate partway toward the group average, and the noisier or smaller the sample, the stronger the pull. Say a quarterback completes 80% of his passes in his first two games, with a league average of, say, 65%: rather than betting on 80%, you would bet nearer 70%, which is the <a href="http://haines-lab.com/post/how-to-estimate-a-mean-and-what-it-means-for-science/">James–Stein idea</a>, a deliberately biased guess that usually lands closer to the truth over a full season.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Conjugate Priors — Daily Learning</title>
+      <link>https://textbook.prob140.org/notebooks-md/21_01_Updating_and_Prediction.html</link>
+      <guid isPermaLink="false">ab671566-59c3-4803-b6cf-15f06fb7a2b8</guid>
+      <pubDate>Mon, 02 Nov 2026 15:26:23 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>A conjugate prior is chosen so that, after new data arrive, the posterior stays in the same family as the prior, turning updating into simple arithmetic instead of messy integration. Start with a Beta(2, 2) prior for a coin&#x27;s heads probability, roughly as if you had already seen about 2 heads and 2 tails worth of evidence, then observe 7 heads and 3 tails and just add the counts to get Beta(9,…</description>
+      <content:encoded><![CDATA[<p>A <a href="https://textbook.prob140.org/notebooks-md/21_01_Updating_and_Prediction.html">conjugate prior</a> is chosen so that, after new data arrive, the posterior stays in the same family as the prior, turning updating into simple arithmetic instead of messy integration. Start with a Beta(2, 2) prior for a coin&#x27;s heads probability, roughly as if you had already seen about 2 heads and 2 tails worth of evidence, then observe 7 heads and 3 tails and just add the counts to get Beta(9, 5), a result that can become the next prior for a win-rate or conversion-rate estimate in sports betting or A/B testing.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Cross-validation — Daily Learning</title>
+      <link>https://codelabsacademy.com/en/blog/cross-validation-techniques-ml-models-2026/</link>
+      <guid isPermaLink="false">5af3ecda-fab4-4caf-a466-5b2dd19c3760</guid>
+      <pubDate>Sun, 01 Nov 2026 15:26:39 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Cross-validation is the habit of testing a model on data it has not seen before it earns trust. Five groups, four for training and one held out in turn, expose overfitting before real money or real decisions are on the line.</description>
+      <content:encoded><![CDATA[<p><a href="https://codelabsacademy.com/en/blog/cross-validation-techniques-ml-models-2026/">Cross-validation</a> is the habit of testing a model on data it has not seen before it earns trust. Five groups, four for training and one held out in turn, expose overfitting before real money or real decisions are on the line.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Statistical Power — Daily Learning</title>
+      <link>https://www.statology.org/why-understanding-statistical-power-is-crucial-for-researchers/</link>
+      <guid isPermaLink="false">eaf85081-1a00-4707-a537-46fd7f6a56ab</guid>
+      <pubDate>Sat, 31 Oct 2026 14:27:50 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Statistical power is the chance a test actually catches a real effect when one is there. A genuine betting edge takes around 1,600 bets before its typical range stops including zero.</description>
+      <content:encoded><![CDATA[<p>Statistical power is the chance a test actually <a href="https://www.statology.org/why-understanding-statistical-power-is-crucial-for-researchers/">catches a real effect</a> when one is there. A <a href="https://betamigos.io/blog/variance-sample-size-how-many-bets">genuine betting edge</a> takes around 1,600 bets before its typical range stops including zero.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Collider Bias — Daily Learning</title>
+      <link>https://catalogofbias.org/biases/collider-bias/?fbclid=IwAR3EivaDMa3XcPPLPloKbSJwWnw5TURR8SsjccaDfHyY6Ct730gvfKGuWkM</link>
+      <guid isPermaLink="false">b6e75ac6-8db8-44d2-9ecf-bf14e0afd302</guid>
+      <pubDate>Fri, 30 Oct 2026 14:27:37 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>A collider is something two separate things can both cause, like admission to a hospital. Among hospital patients, two unrelated conditions can look negatively related, because admission required having at least one of them.</description>
+      <content:encoded><![CDATA[<p>A <a href="https://catalogofbias.org/biases/collider-bias/?fbclid=IwAR3EivaDMa3XcPPLPloKbSJwWnw5TURR8SsjccaDfHyY6Ct730gvfKGuWkM">collider</a> is something two separate things can both cause, like admission to a hospital. Among hospital patients, two unrelated conditions can look negatively related, because admission required having at least one of them.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: The Winner&#x27;s Curse — Daily Learning</title>
+      <link>https://www.investopedia.com/terms/w/winnerscurse.asp</link>
+      <guid isPermaLink="false">7f8b656a-b305-489c-96ee-2817565184da</guid>
+      <pubDate>Thu, 29 Oct 2026 14:29:03 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Winning an auction can be bad news: when everyone is guessing at one true value, the winner is usually the bidder whose guess ran highest. So shade your estimate back toward the average, and treat winning as a reason to be suspicious.</description>
+      <content:encoded><![CDATA[<p>Winning an auction can be bad news: when everyone is guessing at one true value, <a href="https://www.investopedia.com/terms/w/winnerscurse.asp">the winner is usually the bidder whose guess ran highest</a>. So shade your estimate back toward the average, and treat winning as a reason to be suspicious.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Bootstrapping — Daily Learning</title>
+      <link>https://researchalyze.com/what-is-bootstrapping-definition-types-and-when-to-use-it/</link>
+      <guid isPermaLink="false">cfe7289a-64dd-4d60-a218-6edd1a560ede</guid>
+      <pubDate>Wed, 28 Oct 2026 14:26:40 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>The sample you have stands in for the population you cannot see, so resampling from it mimics drawing fresh samples from that population. Draw new samples of the same size with replacement, recompute the estimate each time, and read the spread of those values as how uncertain the estimate is.</description>
+      <content:encoded><![CDATA[<p>The sample you have stands in for the population you cannot see, so <a href="https://researchalyze.com/what-is-bootstrapping-definition-types-and-when-to-use-it/">resampling from it</a> mimics drawing fresh samples from that population. Draw new samples of the same size with replacement, recompute the estimate each time, and read the spread of those values as how uncertain the estimate is.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The winners you see aren&#x27;t the whole story</title>
+      <link>https://www.britannica.com/science/survivorship-bias</link>
+      <guid isPermaLink="false">dda2d605-dfac-4049-8a1f-6e0526010166</guid>
+      <pubDate>Tue, 27 Oct 2026 14:26:42 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Survivorship bias, defined by Britannica on April 13, 2023, happens when you look only at the winners who made it through some filter and forget everyone who was filtered out, so success looks far more common and more repeatable than it really is. Imagine 1,000 people each flip a coin 10 times: by pure chance, about one of them will land all heads, and if you interview only that supposed genius…</description>
+      <content:encoded><![CDATA[<p><a href="https://www.britannica.com/science/survivorship-bias">Survivorship bias</a>, defined by Britannica on April 13, 2023, happens when you look only at the winners who made it through some filter and forget everyone who was filtered out, so success looks far more common and more repeatable than it really is. Imagine 1,000 people each flip a coin 10 times: by pure chance, about one of them will land all heads, and if you interview only that supposed genius and study their technique, you will find a brilliant system that does not exist. The same trap shows up in poker when you study only the players still at the table, and in betting when tipsters quietly delete their losing picks. Trusting a success story takes checking what the invisible graveyard of failures looked like, who was filtered out, and whether they used the same methods.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Hierarchical Models (Partial Pooling) — Daily Learning</title>
+      <link>https://predictivesciencelab.github.io/advanced-scientific-machine-learning/inverse/hbayes/01_basics.html</link>
+      <guid isPermaLink="false">40cd9cd9-618e-4743-93a0-0ebac23cbe03</guid>
+      <pubDate>Mon, 26 Oct 2026 14:32:56 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Partial pooling estimates related groups together, borrowing strength across them instead of treating each group alone or lumping them all into one number. Take quarterbacks: a rookie who completed 16 of 20 passes for 80% should not automatically rank above a veteran at 68% on 400 passes, because the rookie&#x27;s small sample gets pulled more toward the league average.</description>
+      <content:encoded><![CDATA[<p><a href="https://predictivesciencelab.github.io/advanced-scientific-machine-learning/inverse/hbayes/01_basics.html">Partial pooling</a> estimates related groups together, borrowing strength across them instead of treating each group alone or lumping them all into one number. Take quarterbacks: a rookie who completed 16 of 20 passes for 80% should not automatically rank above a veteran at 68% on 400 passes, because the rookie&#x27;s small sample gets pulled more toward the league average.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Expected Value of Information — Daily Learning</title>
+      <link>https://www.pearson.com/channels/brnt-86nivnrdaa/learn/textbook/16-decision-analysis/165-the-value-of-information</link>
+      <guid isPermaLink="false">f617e003-4a92-45f1-972e-e8ebce11ad2d</guid>
+      <pubDate>Sun, 25 Oct 2026 14:26:20 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Before you decide, new information is worth only as much as it improves the outcome you can expect. Take a $100 bet you put at 55% to win, with $190 back if it lands, for an expected value of about +$4.50: a $10 scouting report that would reveal the true win chance might be worth just $2 if it would change your bet only rarely, so do not pay $10 for $2 of value.</description>
+      <content:encoded><![CDATA[<p>Before you decide, new information is worth only as much as it <a href="https://www.pearson.com/channels/brnt-86nivnrdaa/learn/textbook/16-decision-analysis/165-the-value-of-information">improves the outcome you can expect</a>. Take a $100 bet you put at 55% to win, with $190 back if it lands, for an expected value of about +$4.50: a $10 scouting report that would reveal the true win chance might be worth just $2 if it would change your bet only rarely, so do not pay $10 for $2 of value.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Likelihood Ratios — Daily Learning</title>
+      <link>https://www.bohrium.com/en/sciencepedia/feynman/keyword/likelihood_ratio_forensics</link>
+      <guid isPermaLink="false">d749c552-b1ff-4685-b1fa-63acfe106758</guid>
+      <pubDate>Sat, 24 Oct 2026 14:26:02 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>A likelihood ratio compares how likely the same evidence is under one hypothesis than under a rival one. It is the multiplier that turns prior odds into posterior odds.</description>
+      <content:encoded><![CDATA[<p>A <a href="https://www.bohrium.com/en/sciencepedia/feynman/keyword/likelihood_ratio_forensics">likelihood ratio</a> compares how likely the same evidence is under one hypothesis than under a rival one. It is the multiplier that turns prior odds into posterior odds.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Calibration — Daily Learning</title>
+      <link>https://techstartups.com/2026/02/11/probability-calibration-explained-using-reliability-diagrams-and-real-platforms/</link>
+      <guid isPermaLink="false">6f303c0f-36fd-4aee-88f1-5c99797aea2e</guid>
+      <pubDate>Fri, 23 Oct 2026 14:33:55 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>A forecast is calibrated, as a February 2026 explainer defines it, when its numbers tell the truth about themselves: call enough events 70%, and about 70% of them should happen. Say a model prices the Browns at a 30% chance to cover the spread across 100 bets, and they actually cover 48: badly miscalibrated, which is why being right on average matters more than being confident.</description>
+      <content:encoded><![CDATA[<p>A forecast is <a href="https://techstartups.com/2026/02/11/probability-calibration-explained-using-reliability-diagrams-and-real-platforms/">calibrated</a>, as a February 2026 explainer defines it, when its numbers tell the truth about themselves: call enough events 70%, and about 70% of them should happen. Say a model prices the Browns at a 30% chance to cover the spread across 100 bets, and they actually cover 48: badly miscalibrated, which is why being right on average matters more than being confident.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>MCMC samples the posterior you cannot calculate</title>
+      <link>https://UO-Biostats.github.io/UO_ABS/CLASS_MATERIALS/Lectures/Week_06_Posterior_sampling.slides.html</link>
+      <guid isPermaLink="false">15eb0b90-5f12-46d1-84a8-2e4196be473f</guid>
+      <pubDate>Thu, 22 Oct 2026 14:31:02 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>When a Bayesian posterior is too tangled to calculate directly, Markov Chain Monte Carlo learns it by sampling instead of solving it: a chain wanders through possible parameter values and spends more time where the posterior is high, so the values it visits build up a picture of the full distribution. In a sports-betting model for a team&#x27;s true win probability, that might mean 10,000 samples…</description>
+      <content:encoded><![CDATA[<p>When a Bayesian posterior is too tangled to calculate directly, Markov Chain Monte Carlo learns it by <a href="https://UO-Biostats.github.io/UO_ABS/CLASS_MATERIALS/Lectures/Week_06_Posterior_sampling.slides.html">sampling instead of solving it</a>: a chain wanders through possible parameter values and spends more time where the posterior is high, so the values it visits build up a picture of the full distribution. In a sports-betting model for a team&#x27;s true win probability, that might mean 10,000 samples centered near 0.58 with 90% of them between 0.51 and 0.65, a best guess with honest uncertainty for judging an edge, but only if the chain has mixed well and converged.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>A credible interval says what you think 95% means</title>
+      <link>http://jakevdp.github.io/blog/2014/06/12/frequentism-and-bayesianism-3-confidence-credibility/</link>
+      <guid isPermaLink="false">042919f0-36f2-49f4-a3eb-4666c07cb560</guid>
+      <pubDate>Wed, 21 Oct 2026 14:30:23 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Writing in June 2014, Jake VanderPlas explained that a 95% confidence interval is about the procedure: repeat it many times and about 95% of such intervals would capture the truth, while this one interval either contains it or does not. A 95% credible interval makes the direct claim most people intend, that given the data and the prior there is a 95% probability the truth lies inside, so a poker…</description>
+      <content:encoded><![CDATA[<p>Writing in June 2014, <a href="http://jakevdp.github.io/blog/2014/06/12/frequentism-and-bayesianism-3-confidence-credibility/">Jake VanderPlas</a> explained that a 95% confidence interval is about the procedure: repeat it many times and about 95% of such intervals would capture the truth, while this one interval either contains it or does not. A 95% credible interval makes the direct claim most people intend, that given the data and the prior there is a 95% probability the truth lies inside, so a poker tracker reporting a win rate of 5 big blinds per 100 hands with a credible interval of 1 to 9 really does mean a 95% chance the player&#x27;s real edge is in 1 to 9.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Testing 20 ideas lifts false alarms to 64%</title>
+      <link>https://statisticsbyjim.com/basics/statistical-problems-larger-samples-wont-fix/</link>
+      <guid isPermaLink="false">d244f872-af26-46b9-9adc-b48dbbf9e1cb</guid>
+      <pubDate>Tue, 20 Oct 2026 14:31:16 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Test one hypothesis at the usual 5% level and you accept a 1-in-20 chance of a false alarm when nothing is really there. Test 20 independent ideas at once (20 player props, 20 poker tendencies, 20 features in a dataset), and the chance that at least one looks significant by pure luck jumps to about 64%, not 5%. That is why p-hacking happens: keep slicing the same data enough ways and something…</description>
+      <content:encoded><![CDATA[<p>Test one hypothesis at the usual 5% level and you accept a <a href="https://statisticsbyjim.com/basics/statistical-problems-larger-samples-wont-fix/">1-in-20 chance of a false alarm</a> when nothing is really there. Test 20 independent ideas at once (20 player props, 20 poker tendencies, 20 features in a dataset), and the chance that <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4840791/">at least one looks significant by pure luck</a> jumps to about 64%, not 5%. That is why p-hacking happens: keep slicing the same data enough ways and something will inevitably light up. The fix is to adjust for how many looks you took, for example with a Bonferroni correction, or to pre-register what you actually plan to test before you start.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Calibration — Daily Learning</title>
+      <link>https://letsdatascience.com/blog/probability-calibration-why-high-accuracy-doesn-t-mean-you-can-trust-your-model</link>
+      <guid isPermaLink="false">5761f127-15e7-45ec-a494-8d2858a97e7d</guid>
+      <pubDate>Sun, 18 Oct 2026 14:29:18 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>A forecaster is well-calibrated when things it calls 70% likely actually happen about 70% of the time and things it calls 30% likely happen about 30% of the time, which is why accuracy alone is not enough if your confidence is wrong. If 100 sports bets you rate at 70% to win produce only 55 wins, you are overconfident by 15 points and any bankroll math built on that 70% will mislead you, while a…</description>
+      <content:encoded><![CDATA[<p>A forecaster is well-calibrated when things it calls 70% likely actually happen about 70% of the time and things it calls 30% likely happen about 30% of the time, which is why accuracy alone is not enough if your confidence is wrong. If 100 sports bets you rate at 70% to win produce only 55 wins, you are overconfident by 15 points and any bankroll math built on that 70% will mislead you, while a poker player or <a href="https://letsdatascience.com/blog/probability-calibration-why-high-accuracy-doesn-t-mean-you-can-trust-your-model">calibrated model</a> whose probabilities match reality can trust its numbers to size bets, compare options, and spot a real edge.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Daily Learning — Saturday, October 17, 2026</title>
+      <link>https://iep.utm.edu/qualia/</link>
+      <guid isPermaLink="false">84393d86-24f0-4169-ae02-68ce79c6b7a7</guid>
+      <pubDate>Sat, 17 Oct 2026 14:33:52 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Word of the Day — qualia (KWAH-lee-uh), noun, plural, singular quale: qualia are the subjective, qualitative properties of conscious experience, what something feels like from the inside, such as the redness of red, the sharpness of pain, or the taste of coffee, as distinct from the physical processes that produce it; the example that fixes it runs, &quot;Two people can agree a chili is 50,000…</description>
+      <content:encoded><![CDATA[<p>Word of the Day — qualia (KWAH-lee-uh), noun, plural, singular quale: <a href="https://iep.utm.edu/qualia/">qualia</a> are the subjective, qualitative properties of conscious experience, what something feels like from the inside, such as the redness of red, the sharpness of pain, or the taste of coffee, as distinct from the physical processes that produce it; the example that fixes it runs, &quot;Two people can agree a chili is 50,000 Scoville units, but their qualia — how that burn actually feels — may never be directly comparable.&quot;; Big Idea — the Fermi Paradox, named for physicist Enrico Fermi, who asked in 1950 at Los Alamos, &quot;Where is everybody?&quot;, starts with a Milky Way about 100,000 light-years across and many stars billions of years older than the Sun, so even travel at one-hundredth the speed of light, which a <a href="http://newspaceeconomy.ca/2025/06/30/a-guide-to-the-fermi-paradox/">guide to the paradox dated June 30, 2025</a> says could explore the galaxy in about 10 million years, should have made older civilizations or their probes noticeable, yet we see no convincing evidence, and answers range from the hopeful, life is common but quiet or distant, to Robin Hanson&#x27;s Great Filter, the idea that at least one step from non-living matter to a long-lived space-faring civilization is exceptionally difficult, with that filter either behind us or ahead of us, which raises the closing question of what we should do differently if the silence is because almost everyone fails? Advanced Statistics Bite — Bayes factors: a Bayes factor measures how much the data shift the odds between two hypotheses, separate from your prior belief, and in a <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12123088/">2025 review of Bayesian and frequentist testing</a>, a Bayes factor of 10 for Hypothesis A over B means the observed data are 10 times more likely under A than under B; roughly, 1-3 is weak, 3-10 is moderate, and 10 or more is strong; before a week of games you rate two forecasting models as equally likely at 1:1 prior odds, the week&#x27;s results are 10 times more likely under Model A, and your posterior odds become 10:1 in favor of A, strong but not proof, with the next week able to move it again, because a Bayes factor updates odds rather than replacing the prior.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Daily Learning: Friday, October 16, 2026</title>
+      <link>https://www.merriam-webster.com/word-of-the-day/aleatory-2021-07-09?pronunciation&amp;lang=en_us&amp;dir=a&amp;file=aleato02</link>
+      <guid isPermaLink="false">ddfc9488-ed90-4307-b4d2-e78f830bce2a</guid>
+      <pubDate>Fri, 16 Oct 2026 15:25:30 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Word of the day is aleatory (uh-LEE-uh-tor-ee), dependent on chance, luck, or an unpredictable outcome, as Merriam-Webster&#x27;s Word of the Day entry of July 9, 2021 puts it, and poker fits because a perfect decision can still lose; the big idea is the Boltzmann Brain, where, as a Philosophies paper published March 20, 2025 lays out, a lone conscious brain with false memories of a life that never…</description>
+      <content:encoded><![CDATA[<p>Word of the day is aleatory (uh-LEE-uh-tor-ee), dependent on chance, luck, or an unpredictable outcome, as <a href="https://www.merriam-webster.com/word-of-the-day/aleatory-2021-07-09?pronunciation&amp;lang=en_us&amp;dir=a&amp;file=aleato02">Merriam-Webster&#x27;s Word of the Day entry of July 9, 2021</a> puts it, and poker fits because a perfect decision can still lose; the big idea is the Boltzmann Brain, where, as a <a href="https://mdpi-res.com/d_attachment/philosophies/philosophies-10-00034/article_deploy/philosophies-10-00034-v2.pdf?version=1742980418">Philosophies paper published March 20, 2025</a> lays out, a lone conscious brain with false memories of a life that never existed is a far likelier fluctuation than an entire low-entropy universe like ours, which leaves the question of whether your whole history happened or you are a one-second fluke who just thinks it did. The statistics bite is base rate neglect, ignoring how rare something is when you read a test or signal: for a condition affecting 1 in 1,000 people with a 99% accurate test, <a href="https://www.scientificamerican.com/article/the-false-positive-paradox-explains-why-you-misjudge-risk/">Scientific American&#x27;s worked example of March 17, 2026</a> scales to about 99 true positives against 999 false positives in 100,000 people, so a positive is right only about 99 out of 1,098 times, roughly 9%, not 99%, and the rarer the thing you are hunting, a winning betting edge or a rare disease, the more a strong-looking signal is probably just noise.</p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>
