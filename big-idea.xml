@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Ryan&#x27;s Big Idea</title>
+    <link>https://github.com/rynglvr/feed-rss</link>
+    <description>Big Idea — the daily thought experiments, paradoxes, and named ideas from Ryan&#x27;s Muse Feed.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 03 Dec 2026 19:57:03 GMT</lastBuildDate>
+    <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/big-idea.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Big Idea: The Ship of Theseus — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Ship_of_Theseus</link>
+      <guid isPermaLink="false">1b9a7be8-4eb1-4d34-910b-81338c862cee</guid>
+      <pubDate>Thu, 03 Dec 2026 15:08:52 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1b9a7be8-4eb1-4d34-910b-81338c862cee.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1b9a7be8-4eb1-4d34-910b-81338c862cee.png"/>
+      <description>The Athenians preserved Theseus&#x27;s thirty-oared ship by replacing its decaying planks with new timber until none of the original wood remained. Hobbes&#x27;s second ship, rebuilt from the discarded planks, asks the same question a simulated copy of you would: if the pattern and the memory continue, is it still you?</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1b9a7be8-4eb1-4d34-910b-81338c862cee.png" alt="Big Idea: The Ship of Theseus — Daily Learning"/></p>
+<p>The Athenians preserved <a href="https://en.wikipedia.org/wiki/Ship_of_Theseus">Theseus&#x27;s thirty-oared ship</a> by replacing its decaying planks with new timber until none of the original wood remained. Hobbes&#x27;s second ship, rebuilt from the discarded planks, asks the same question a simulated copy of you would: if the pattern and the memory continue, is it still you?</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: Parfit&#x27;s Teletransporter — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Teletransportation_paradox</link>
+      <guid isPermaLink="false">478f7522-455e-4168-9210-1813e738ce54</guid>
+      <pubDate>Wed, 02 Dec 2026 15:05:49 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>In 1984&#x27;s Reasons and Persons, Derek Parfit&#x27;s teletransporter scans you, destroys the original, and rebuilds an exact copy on Mars with your memories and personality intact. Because the copy would be psychologically identical whether the original lived or died, Parfit argues there is no further fact about sameness beyond that continuity, which is the question a mind upload or a simulated mind…</description>
+      <content:encoded><![CDATA[<p>In 1984&#x27;s Reasons and Persons, Derek Parfit&#x27;s <a href="https://en.wikipedia.org/wiki/Teletransportation_paradox">teletransporter</a> scans you, destroys the original, and rebuilds an exact copy on Mars with your memories and personality intact. Because the copy would be psychologically identical whether the original lived or died, Parfit argues there is no further fact about sameness beyond that continuity, which is the question a mind upload or a simulated mind would also have to answer.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Uncanny Valley — Daily Learning</title>
+      <link>https://spectrum.ieee.org/the-uncanny-valley</link>
+      <guid isPermaLink="false">71795ae8-9bd1-4733-97ad-bc6f316070e8</guid>
+      <pubDate>Tue, 01 Dec 2026 15:01:51 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>In 1970, Japanese roboticist Masahiro Mori described how affinity rises as a machine looks more human, then plunges into eeriness just short of full likeness before rising again at near-perfect realism, a dip he called the uncanny valley in an essay later published in English by IEEE Spectrum in 2012 and summarized in a Britannica overview from 2022. Motion steepens the dip and violated…</description>
+      <content:encoded><![CDATA[<p>In 1970, Japanese roboticist Masahiro Mori described how affinity rises as a machine looks more human, then plunges into eeriness just short of full likeness before rising again at near-perfect realism, a dip he called the uncanny valley in an essay later published in English by <a href="https://spectrum.ieee.org/the-uncanny-valley">IEEE Spectrum</a> in 2012 and summarized in a <a href="https://www.britannica.com/topic/uncanny-valley">Britannica overview</a> from 2022. Motion steepens the dip and violated expectations drive the unease seen in Pixar&#x27;s Tin Toy (1988), Hiroshi Ishiguro&#x27;s Geminoid HI, and <a href="https://www.simplypsychology.org/uncanny-valley.html">a research summary</a> of AI faces and voices living near the valley&#x27;s edge, while Mori later framed the idea in <a href="https://spectrum.ieee.org/what-is-the-uncanny-valley?ref=philmohun.com">an IEEE Spectrum interview</a> from 2019 as advice to robot designers, leaving the open question of whether better AI will erase the valley or sharpen our detection of flaws.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Hard Problem of Consciousness — Daily Learning</title>
+      <link>http://consc.net/papers/facing.pdf</link>
+      <guid isPermaLink="false">c6cd5946-91b0-4593-8a0b-a0be858db0c0</guid>
+      <pubDate>Mon, 30 Nov 2026 15:27:08 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>In a 1995 paper, David Chalmers framed the hard problem of consciousness as a single question: why brain activity comes with subjective experience at all, the redness of red or the ache of pain. If even a complete account of the neurons and functions leaves that question open, how would we ever know whether a machine that did everything you do actually feels anything?</description>
+      <content:encoded><![CDATA[<p>In a <a href="http://consc.net/papers/facing.pdf">1995 paper</a>, David Chalmers framed the hard problem of consciousness as a single question: why brain activity comes with subjective experience at all, the redness of red or the ache of pain. If even a complete account of the neurons and functions leaves that question open, how would we ever know whether a machine that did everything you do actually feels anything?</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Chinese Room — Daily Learning</title>
+      <link>http://www.britannica.com/topic/Chinese-room-argument</link>
+      <guid isPermaLink="false">1e2225bc-d776-4f25-9331-4ba2c9122f95</guid>
+      <pubDate>Sun, 29 Nov 2026 15:05:51 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>In 1980 John Searle imagined the Chinese Room, a person who knows no Chinese following a rulebook in a locked room and returning fluent Chinese answers without understanding a word. His point was that shuffling symbols by rules is not grasping what they mean, so a fluent machine may only simulate understanding.</description>
+      <content:encoded><![CDATA[<p>In 1980 John Searle imagined <a href="http://www.britannica.com/topic/Chinese-room-argument">the Chinese Room</a>, a person who knows no Chinese following a rulebook in a locked room and returning fluent Chinese answers without understanding a word. His point was that shuffling symbols by rules is not grasping what they mean, so a fluent machine may only simulate understanding.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Simulation Argument — Daily Learning</title>
+      <link>https://ora.ox.ac.uk/objects/uuid:44c386c4-5d9e-4ecf-a47c-9631a2a59747/download_file?file_format=pdf&amp;safe_filename=Are%2Byou%2Bliving%2Bin%2Ba%2Bcomputer%2Bsimulation%253F&amp;type_of_work=Journal+article</link>
+      <guid isPermaLink="false">fd17dfe4-d72a-46f4-8d3e-9fac0d366dda</guid>
+      <pubDate>Sat, 28 Nov 2026 15:04:26 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fd17dfe4-d72a-46f4-8d3e-9fac0d366dda.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fd17dfe4-d72a-46f4-8d3e-9fac0d366dda.jpg"/>
+      <description>Bostrom himself would not pick a winner among the three options in his 2003 argument, suggesting we split our belief roughly evenly between them. Unless we are living in a simulation, our descendants will almost certainly never run an ancestor simulation.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fd17dfe4-d72a-46f4-8d3e-9fac0d366dda.jpg" alt="Big Idea: The Simulation Argument — Daily Learning"/></p>
+<p>Bostrom himself would not pick a winner among the three options in <a href="https://ora.ox.ac.uk/objects/uuid:44c386c4-5d9e-4ecf-a47c-9631a2a59747/download_file?file_format=pdf&amp;safe_filename=Are%2Byou%2Bliving%2Bin%2Ba%2Bcomputer%2Bsimulation%253F&amp;type_of_work=Journal+article">his 2003 argument</a>, suggesting we split our belief roughly evenly between them. Unless we are living in a simulation, our descendants will almost certainly never run an ancestor simulation.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Trolley Problem — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Trolley_problem</link>
+      <guid isPermaLink="false">55d659b3-15e3-4deb-b4c6-1dbeaf611419</guid>
+      <pubDate>Fri, 27 Nov 2026 15:04:24 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/55d659b3-15e3-4deb-b4c6-1dbeaf611419.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/55d659b3-15e3-4deb-b4c6-1dbeaf611419.png"/>
+      <description>Pulling the lever would kill one person to save five, and the argument is whether causing a death is morally different from letting five die. A self-driving car would have to settle that argument in advance, in code.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/55d659b3-15e3-4deb-b4c6-1dbeaf611419.png" alt="Big Idea: The Trolley Problem — Daily Learning"/></p>
+<p>Pulling the lever would kill one person to save five, and the argument is whether causing a death is morally different from letting five die. A <a href="https://en.wikipedia.org/wiki/Trolley_problem">self-driving car</a> would have to settle that argument in advance, in code.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: Braess&#x27;s Paradox — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Braess_Paradox</link>
+      <guid isPermaLink="false">fb9ef54f-2c04-47af-9adf-27795459fc59</guid>
+      <pubDate>Thu, 26 Nov 2026 15:04:55 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Adding a road can slow everyone down, which is Braess&#x27;s paradox. In the classic example, drivers chasing the fastest route for themselves turn a 65-minute trip into an 80-minute one for everyone.</description>
+      <content:encoded><![CDATA[<p>Adding a road can slow everyone down, which is <a href="https://en.wikipedia.org/wiki/Braess_Paradox">Braess&#x27;s paradox</a>. In the classic example, drivers chasing the fastest route for themselves turn a 65-minute trip into an 80-minute one for everyone.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Experience Machine — Daily Learning</title>
+      <link>https://archive.org/stream/Nozick1974TheExperienceMachine/Nozick%20-%201974%20-%20The%20Experience%20Machine_djvu.txt</link>
+      <guid isPermaLink="false">1c256449-304f-4aeb-be7c-93b4282475fe</guid>
+      <pubDate>Wed, 25 Nov 2026 15:02:00 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>In 1974, Robert Nozick imagined a machine that could stimulate your brain to give you any experience you wanted, pre-programmed two years at a time, while you floated in a tank with electrodes attached and never knew you were there. He thought most people would refuse it, calling plugging in &quot;a kind of suicide&quot; because we want to actually do things and be a certain kind of person.</description>
+      <content:encoded><![CDATA[<p>In 1974, <a href="https://archive.org/stream/Nozick1974TheExperienceMachine/Nozick%20-%201974%20-%20The%20Experience%20Machine_djvu.txt">Robert Nozick imagined a machine</a> that could stimulate your brain to give you any experience you wanted, pre-programmed two years at a time, while you floated in a tank with electrodes attached and never knew you were there. He thought most people would refuse it, calling plugging in &quot;a kind of suicide&quot; because we want to actually do things and be a certain kind of person.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Sleeping Beauty Problem — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Sleeping_Beauty_problem</link>
+      <guid isPermaLink="false">12005f1f-850c-4550-8f31-51558358b3b2</guid>
+      <pubDate>Tue, 24 Nov 2026 15:04:30 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Beauty is put to sleep on Sunday and a fair coin is tossed, heads waking her on Monday only and tails waking her on Monday and Tuesday with her memory erased, so she cannot tell which waking this is. The sharpest reading is that 1/2 and 1/3 answer two different questions, the chance the coin landed heads and the chance this awakening followed heads.</description>
+      <content:encoded><![CDATA[<p>Beauty is put to sleep on Sunday and a fair coin is tossed, heads waking her on Monday only and tails waking her on Monday and Tuesday with her memory erased, so she cannot tell which waking this is. The sharpest reading is that 1/2 and 1/3 answer <a href="https://en.wikipedia.org/wiki/Sleeping_Beauty_problem">two different questions</a>, the chance the coin landed heads and the chance this awakening followed heads.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Anthropic Principle — Daily Learning</title>
+      <link>https://mendel-preview.dev-ext.britannica.com/science/anthropic-principle</link>
+      <guid isPermaLink="false">1f7a27d0-204c-47db-b7c5-7224f8e42c75</guid>
+      <pubDate>Mon, 23 Nov 2026 15:05:08 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>The weak anthropic principle, as Britannica sets it out in an update dated November 9, 2026, says we could only ever wake up in a universe where waking up is possible. The strong version goes further, saying the universe must in some sense permit observers to exist.</description>
+      <content:encoded><![CDATA[<p>The <a href="https://mendel-preview.dev-ext.britannica.com/science/anthropic-principle">weak anthropic principle</a>, as Britannica sets it out in an update dated November 9, 2026, says we could only ever wake up in a universe where waking up is possible. The strong version goes further, saying the universe must in some sense permit observers to exist.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: Mary&#x27;s Room — Daily Learning</title>
+      <link>http://seop.illc.uva.nl/entries/qualia-knowledge/</link>
+      <guid isPermaLink="false">f9f3cce6-8324-4e6c-a425-f1c6ebd91af2</guid>
+      <pubDate>Sun, 22 Nov 2026 15:05:13 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Frank Jackson&#x27;s Knowledge Argument imagines Mary, a brilliant colour scientist who knows all the physical facts about vision yet has spent her whole life in a black-and-white room and never seen colour. When she steps out and sees a red tomato for the first time, Jackson says she learns something new, what it is like to see red, and that leaves the question of whether a machine that knew…</description>
+      <content:encoded><![CDATA[<p>Frank Jackson&#x27;s <a href="http://seop.illc.uva.nl/entries/qualia-knowledge/">Knowledge Argument</a> imagines Mary, a brilliant colour scientist who knows all the physical facts about vision yet has spent her whole life in a black-and-white room and never seen colour. When she steps out and sees a red tomato for the first time, Jackson says she learns something new, what it is like to see red, and that leaves the question of whether a machine that knew everything about a mind would know what having one feels like.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: Roko&#x27;s Basilisk — Daily Learning</title>
+      <link>https://www.lesswrong.com/w/rokos-basilisk?version=1.7.0</link>
+      <guid isPermaLink="false">700dd6ca-db36-4199-bb96-f33157216574</guid>
+      <pubDate>Sat, 21 Nov 2026 15:01:09 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>In 2010, LessWrong user Roko proposed that a future superintelligent AI might simulate and punish anyone who knew about it but did nothing to help create it. The idea was broadly rejected because punishment after the AI exists cannot change whether it came into being.</description>
+      <content:encoded><![CDATA[<p>In 2010, <a href="https://www.lesswrong.com/w/rokos-basilisk?version=1.7.0">LessWrong</a> user Roko proposed that a future superintelligent AI might simulate and punish anyone who knew about it but did nothing to help create it. The idea was broadly rejected because punishment after the AI exists cannot change whether it came into being.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The St. Petersburg Paradox — Daily Learning</title>
+      <link>https://plato.stanford.edu/archives/sum2014/entries/paradox-stpetersburg/</link>
+      <guid isPermaLink="false">3f1098a5-2b68-4b6f-889d-c6aa6e0bc56e</guid>
+      <pubDate>Fri, 20 Nov 2026 15:05:26 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Flip a fair coin until it first lands tails, and if that takes n flips the prize is $2^n, so the game&#x27;s expected value is infinite. Bernoulli&#x27;s answer, published in 1738, was that each extra dollar is worth a little less than the one before, so the game is worth only $4.</description>
+      <content:encoded><![CDATA[<p>Flip a fair coin until it first lands tails, and if that takes n flips the prize is $2^n, so the game&#x27;s <a href="https://plato.stanford.edu/archives/sum2014/entries/paradox-stpetersburg/">expected value</a> is infinite. Bernoulli&#x27;s answer, published in 1738, was that each extra dollar is worth a little less than the one before, so the game is worth only $4.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Prisoner&#x27;s Dilemma — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Prisoner%27s_dilemma</link>
+      <guid isPermaLink="false">7c241c63-2558-46e6-b20f-b7590ff6194a</guid>
+      <pubDate>Thu, 19 Nov 2026 15:29:23 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>In the Prisoner&#x27;s Dilemma, betraying beats staying silent whatever the other prisoner does, so self-interest pushes both to betray even though staying silent together would serve them both better. When the game repeats, tit-for-tat can make cooperation pay by cooperating first and then copying whatever the other player did last.</description>
+      <content:encoded><![CDATA[<p>In the <a href="https://en.wikipedia.org/wiki/Prisoner%27s_dilemma">Prisoner&#x27;s Dilemma</a>, betraying beats staying silent whatever the other prisoner does, so self-interest pushes both to betray even though staying silent together would serve them both better. When the game repeats, tit-for-tat can make cooperation pay by cooperating first and then copying whatever the other player did last.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Sorites Paradox — Daily Learning</title>
+      <link>https://plato.stanford.edu/entries/sorites-paradox/</link>
+      <guid isPermaLink="false">b05fd3cf-7ff1-4e34-b229-0edec920ef63</guid>
+      <pubDate>Wed, 18 Nov 2026 15:29:31 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Revisiting the heap, one grain of sand is not a heap and a million grains clearly is, yet adding one grain to a non-heap supposedly cannot make it one. In the Sorites paradox, the fault is the vague word “heap,” which admits borderline cases and no sharp cut-off, the same looseness behind any line drawn on a gradual change.</description>
+      <content:encoded><![CDATA[<p>Revisiting the heap, one grain of sand is not a heap and a million grains clearly is, yet adding one grain to a non-heap supposedly cannot make it one. In the <a href="https://plato.stanford.edu/entries/sorites-paradox/">Sorites paradox</a>, the fault is the vague word “heap,” which admits borderline cases and no sharp cut-off, the same looseness behind any line drawn on a gradual change.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Raven Paradox — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Raven_paradox</link>
+      <guid isPermaLink="false">5bb91ecd-6f40-48c8-a324-335ab365e6ef</guid>
+      <pubDate>Tue, 17 Nov 2026 15:28:05 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>In the raven paradox, “all ravens are black” is logically equivalent to “all non-black things are non-ravens,” so a white shoe counts as evidence for a claim about ravens. Under Bayesian thinking, a black raven tells you far more than a white shoe, because ravens are rare and non-black things are everywhere.</description>
+      <content:encoded><![CDATA[<p>In <a href="https://en.wikipedia.org/wiki/Raven_paradox">the raven paradox</a>, “all ravens are black” is logically equivalent to “all non-black things are non-ravens,” so a white shoe counts as evidence for a claim about ravens. Under Bayesian thinking, a black raven tells you far more than a white shoe, because ravens are rare and non-black things are everywhere.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Doomsday Argument — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Doomsday_argument</link>
+      <guid isPermaLink="false">17e23f0b-b225-48a9-a64b-88aae8360f87</guid>
+      <pubDate>Mon, 16 Nov 2026 15:31:05 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>If you count yourself as a randomly drawn human from everyone who will ever live, the Bayesian version puts humanity&#x27;s total under 2 trillion. The catch is that merely existing favors worlds with far more humans, so your rank may not be the random draw the math assumes.</description>
+      <content:encoded><![CDATA[<p>If you count yourself as a randomly drawn human from everyone who will ever live, the <a href="https://en.wikipedia.org/wiki/Doomsday_argument">Bayesian version</a> puts humanity&#x27;s total under 2 trillion. The catch is that merely existing favors worlds with far more humans, so your rank may not be the random draw the math assumes.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Ship of Theseus — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Ship_of_Theseus</link>
+      <guid isPermaLink="false">17d3bb98-aa93-4f52-a99f-f7a1c34f3b95</guid>
+      <pubDate>Sun, 15 Nov 2026 15:30:16 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>The Athenians kept Theseus&#x27;s thirty-oared ship afloat by swapping each decaying plank for new timber until none of the original wood remained. The discarded planks rebuilt into a second ship pose the same question as a mind rebuilt neuron by neuron, whether sameness lives in the pattern or in the material.</description>
+      <content:encoded><![CDATA[<p>The Athenians kept <a href="https://en.wikipedia.org/wiki/Ship_of_Theseus">Theseus&#x27;s thirty-oared ship</a> afloat by swapping each decaying plank for new timber until none of the original wood remained. The discarded planks rebuilt into a second ship pose the same question as a mind rebuilt neuron by neuron, whether sameness lives in the pattern or in the material.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Chinese Room — Daily Learning</title>
+      <link>https://plato.stanford.edu/entries/chinese-room/</link>
+      <guid isPermaLink="false">9bbf03a4-c920-4467-8410-20d393451f33</guid>
+      <pubDate>Sat, 14 Nov 2026 15:28:34 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>In 1980 John Searle imagined himself locked in a room in the Chinese Room, following an English rulebook to return perfect Chinese answers without understanding a word of Chinese. If a machine can pass every test of understanding by following rules for symbols without grasping what they mean, how would we ever tell the difference?</description>
+      <content:encoded><![CDATA[<p>In 1980 John Searle imagined himself locked in a room in <a href="https://plato.stanford.edu/entries/chinese-room/">the Chinese Room</a>, following an English rulebook to return perfect Chinese answers without understanding a word of Chinese. If a machine can pass every test of understanding by following rules for symbols without grasping what they mean, how would we ever tell the difference?</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Simulation Argument — Daily Learning</title>
+      <link>https://simulation-argument.com/simulation.html</link>
+      <guid isPermaLink="false">e21bfaed-9394-4dbb-aeb8-be4638109d77</guid>
+      <pubDate>Fri, 13 Nov 2026 15:28:30 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Nick Bostrom&#x27;s 2003 argument is that a posthuman civilization could run so many detailed simulations of conscious minds that the simulated would vastly outnumber the real. That leaves three options: humanity goes extinct before reaching that stage, posthumans almost never run such simulations, or we are almost certainly living in one.</description>
+      <content:encoded><![CDATA[<p><a href="https://simulation-argument.com/simulation.html">Nick Bostrom&#x27;s 2003 argument</a> is that a posthuman civilization could run so many detailed simulations of conscious minds that the simulated would vastly outnumber the real. That leaves three options: humanity goes extinct before reaching that stage, posthumans almost never run such simulations, or we are almost certainly living in one.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Gettier Problem — Daily Learning</title>
+      <link>https://plato.stanford.edu/entries/knowledge-analysis/</link>
+      <guid isPermaLink="false">ad4a43e2-09a3-4fdf-a1b8-16a40032ade6</guid>
+      <pubDate>Thu, 12 Nov 2026 15:29:21 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>In June 1963, Edmund Gettier argued in a three-page paper that justified true belief is not enough for knowledge. Smith had good reason to believe the man who would get the job had ten coins in his pocket, yet he was right only because he himself got the job and had ten coins himself.</description>
+      <content:encoded><![CDATA[<p>In June 1963, Edmund Gettier argued in a three-page paper that <a href="https://plato.stanford.edu/entries/knowledge-analysis/">justified true belief</a> is not enough for knowledge. Smith had good reason to believe the man who would get the job had ten coins in his pocket, yet he was right only because he himself got the job and had ten coins himself.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Grandfather Paradox — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Grandfather_paradox</link>
+      <guid isPermaLink="false">77281a27-7097-40fb-8915-2e63d3f4bb2d</guid>
+      <pubDate>Wed, 11 Nov 2026 15:28:18 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>If you go back before your grandfather has children and stop him from having any, you are never born, so nobody goes back to stop him. The ways out are a fixed timeline, where the attempt must fail, or a branching one, where you arrive in a timeline without you.</description>
+      <content:encoded><![CDATA[<p>If you go back before your grandfather has children and stop him from having any, you are never born, so nobody goes back to stop him. The ways out are a <a href="https://en.wikipedia.org/wiki/Grandfather_paradox">fixed timeline</a>, where the attempt must fail, or a branching one, where you arrive in a timeline without you.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Ultimatum Game — Daily Learning</title>
+      <link>http://pmc.ncbi.nlm.nih.gov/articles/PMC2703666/</link>
+      <guid isPermaLink="false">d258fe43-133b-4202-8740-6c098c41efc8</guid>
+      <pubDate>Tue, 10 Nov 2026 15:30:00 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>In a 2009 paper on experiments around the world, one player proposes a split of $100 and the other can reject it and leave both with nothing, yet people routinely reject offers below roughly 20–30% rather than accept an unfair split. What is the smallest split you would accept, and what does that number say about you?</description>
+      <content:encoded><![CDATA[<p>In a 2009 paper on <a href="http://pmc.ncbi.nlm.nih.gov/articles/PMC2703666/">experiments around the world</a>, one player proposes a split of $100 and the other can reject it and leave both with nothing, yet people routinely reject offers below roughly 20–30% rather than accept an unfair split. What is the smallest split you would accept, and what does that number say about you?</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Münchhausen Trilemma — Daily Learning</title>
+      <link>https://the-philosophers-shirt.com/blogs/philosophical-dictionary/munchhausen-trilemma-explained-knowledge-justification-philosophy</link>
+      <guid isPermaLink="false">232c8896-ea62-4320-9e55-af7d7424f8c8</guid>
+      <pubDate>Mon, 09 Nov 2026 15:29:42 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>The Münchhausen Trilemma says every attempt to justify a belief ends in an infinite regress of reasons, a circle in which the conclusion supports itself, or an arbitrary stopping point where you declare something true without proof. The honest move is to name your starting points, your priors, and let evidence move them when they fail.</description>
+      <content:encoded><![CDATA[<p>The <a href="https://the-philosophers-shirt.com/blogs/philosophical-dictionary/munchhausen-trilemma-explained-knowledge-justification-philosophy">Münchhausen Trilemma</a> says every attempt to justify a belief ends in an infinite regress of reasons, a circle in which the conclusion supports itself, or an arbitrary stopping point where you declare something true without proof. The honest move is to name your starting points, your priors, and let evidence move them when they fail.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Twin Earth Thought Experiment — Daily Learning</title>
+      <link>https://openlearninglibrary.mit.edu/assets/courseware/v1/a96487011e62ca26f1685f7a5f0565b9/asset-v1:MITx%2B24.09x%2B3T2019%2Btype%40asset%2Bblock/16_putnam_meaning_of__meaning_.pdf</link>
+      <guid isPermaLink="false">7ba203ba-b8d3-4e90-b51d-0a84771e2780</guid>
+      <pubDate>Sun, 08 Nov 2026 15:27:56 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>In Hilary Putnam&#x27;s 1975 paper, imagine a planet exactly like Earth, where the clear liquid everyone calls “water” is not H2O but a different chemical, XYZ, and where you and your Twin Earth double are molecule-for-molecule identical inside, with the same thoughts about “water” in your heads before anyone knew the chemistry in 1750. Putnam argued you still are not referring to the same thing,…</description>
+      <content:encoded><![CDATA[<p>In <a href="https://openlearninglibrary.mit.edu/assets/courseware/v1/a96487011e62ca26f1685f7a5f0565b9/asset-v1:MITx%2B24.09x%2B3T2019%2Btype%40asset%2Bblock/16_putnam_meaning_of__meaning_.pdf">Hilary Putnam&#x27;s 1975 paper</a>, imagine a planet exactly like Earth, where the clear liquid everyone calls “water” is not H2O but a different chemical, XYZ, and where you and your Twin Earth double are molecule-for-molecule identical inside, with the same thoughts about “water” in your heads before anyone knew the chemistry in 1750. Putnam argued you still are not referring to the same thing, because your “water” picks out H2O and theirs picks out XYZ, so meaning is not just in the head, and that raises whether a mind, or a machine trained only on text, could ever mean what we mean.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Monty Hall Problem — Daily Learning</title>
+      <link>http://allendowney.github.io/ThinkBayes2/chap02.html</link>
+      <guid isPermaLink="false">113fc2e0-8412-4ab6-af2d-70ae2251ace9</guid>
+      <pubDate>Sat, 07 Nov 2026 15:26:35 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>When the host, who knows where the car is, opens a door to reveal a goat, switching doubles your chance of winning from 1/3 to 2/3. Your first pick was probably wrong, so that 2/3 now rests on the one door still closed.</description>
+      <content:encoded><![CDATA[<p>When the host, who knows where the car is, opens a door to reveal a goat, <a href="http://allendowney.github.io/ThinkBayes2/chap02.html">switching doubles your chance of winning</a> from 1/3 to 2/3. Your first pick was probably wrong, so that 2/3 now rests on the one door still closed.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Sleeping Beauty Problem — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Sleeping_Beauty_problem</link>
+      <guid isPermaLink="false">bd5d0c69-8718-49cd-83d5-c6a99ec9142e</guid>
+      <pubDate>Fri, 06 Nov 2026 15:28:19 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>On Sunday Beauty is put to sleep, and a fair coin decides whether she wakes on Monday only or on Monday and Tuesday with her memory erased, so she never knows which day it is or whether she has woken before. The Sleeping Beauty problem still splits Bayesians between 1/2 and 1/3, over what counts as evidence when you are the one being sampled.</description>
+      <content:encoded><![CDATA[<p>On Sunday Beauty is put to sleep, and a fair coin decides whether she wakes on Monday only or on Monday and Tuesday with her memory erased, so she never knows which day it is or whether she has woken before. The <a href="https://en.wikipedia.org/wiki/Sleeping_Beauty_problem">Sleeping Beauty problem</a> still splits Bayesians between 1/2 and 1/3, over what counts as evidence when you are the one being sampled.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: Braess&#x27;s Paradox — Daily Learning</title>
+      <link>https://www.cs.cornell.edu/~rafael/networks-html/chapter7.html</link>
+      <guid isPermaLink="false">614ab415-531a-46c7-b469-bfdd2b20e06d</guid>
+      <pubDate>Thu, 05 Nov 2026 15:27:24 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Adding a road can make everyone&#x27;s trip slower, because each driver picks the route that looks fastest for them alone. In the traffic-network example, a zero-time connector pulls everyone onto one route, and the trip becomes 80 minutes for everyone.</description>
+      <content:encoded><![CDATA[<p>Adding a road can make everyone&#x27;s trip slower, because each driver picks the route that looks fastest for them alone. In the <a href="https://www.cs.cornell.edu/~rafael/networks-html/chapter7.html">traffic-network example</a>, a zero-time connector pulls everyone onto one route, and the trip becomes 80 minutes for everyone.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Hard Problem of Consciousness — Daily Learning</title>
+      <link>https://www.taskade.com/wiki/cognitive-science/hard-problem-consciousness</link>
+      <guid isPermaLink="false">5439cf2f-7627-422f-beac-34947e095514</guid>
+      <pubDate>Wed, 04 Nov 2026 15:27:27 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>In 1995, philosopher David Chalmers asked why brain processing should feel like anything from the inside. A perfect physical replica that behaved identically would still leave open whether it actually experiences anything.</description>
+      <content:encoded><![CDATA[<p>In 1995, philosopher <a href="https://www.taskade.com/wiki/cognitive-science/hard-problem-consciousness">David Chalmers</a> asked why brain processing should feel like anything from the inside. A <a href="http://cogsci.uwaterloo.ca/courses/Phil255/Phil255.week8.html">perfect physical replica</a> that behaved identically would still leave open whether it actually experiences anything.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Trolley Problem — Daily Learning</title>
+      <link>https://human.libretexts.org/Bookshelves/Philosophy/Introduction_to_Philosophy/Introduction_to_Philosophy_Reader_(Levin_et_al</link>
+      <guid isPermaLink="false">56ce2b07-c18c-4865-a5d9-a7c5680b33e8</guid>
+      <pubDate>Tue, 03 Nov 2026 15:26:59 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Pulling a lever would divert a runaway trolley/01%3AKnowledgeandSkepticism/1.02%3AALessoninThinking-TheTrolleyProblem) from five people on the track onto a side track where it kills one person instead. Most people accept the lever but balk at pushing one person off a footbridge to stop the same trolley because that death would be the means of saving the five rather than a side effect.</description>
+      <content:encoded><![CDATA[<p>Pulling a lever would divert a <a href="https://human.libretexts.org/Bookshelves/Philosophy/Introduction_to_Philosophy/Introduction_to_Philosophy_Reader_(Levin_et_al.">runaway trolley</a>/01%3A_Knowledge_and_Skepticism/1.02%3A_A_Lesson_in_Thinking_-_The_Trolley_Problem) from five people on the track onto a side track where it kills one person instead. Most people accept the lever but balk at pushing one person off a footbridge to stop the same trolley because that death would be the means of saving the five rather than a side effect.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Mandela Effect — Daily Learning</title>
+      <link>https://www.britannica.com/print/article/2232987</link>
+      <guid isPermaLink="false">9d3f8c28-d14b-44d2-8de3-065784f91c2b</guid>
+      <pubDate>Mon, 02 Nov 2026 15:27:10 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Large groups of people share the same false memory, down to the same wrong detail. That happens because recall rebuilds a memory instead of replaying it, filling gaps with whatever feels familiar.</description>
+      <content:encoded><![CDATA[<p>Large groups of people share <a href="https://www.britannica.com/print/article/2232987">the same false memory</a>, down to the same wrong detail. That happens because recall rebuilds a memory instead of replaying it, filling gaps with whatever feels familiar.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Experience Machine — Daily Learning</title>
+      <link>https://philosophybreak.com/articles/nozick-experience-machine-vs-hedonism-should-you-plug-in</link>
+      <guid isPermaLink="false">38cf827a-ab7c-4589-a069-2c473c0fe31c</guid>
+      <pubDate>Sun, 01 Nov 2026 15:26:21 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>In 1974, Robert Nozick imagined a machine that could give you any experience you desired, while you floated in a tank with electrodes attached to your brain and never knew you were there. He thought most people would refuse it, because we want to actually do things and stay in contact with reality.</description>
+      <content:encoded><![CDATA[<p>In 1974, Robert Nozick imagined <a href="https://philosophybreak.com/articles/nozick-experience-machine-vs-hedonism-should-you-plug-in">a machine that could give you any experience you desired</a>, while you floated in a tank with electrodes attached to your brain and never knew you were there. He thought most people would refuse it, because we want to actually do things and stay in contact with reality.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Anthropic Principle — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Anthropic_principle</link>
+      <guid isPermaLink="false">3d8c076b-aa25-4156-a04f-ec5b5de1f2b4</guid>
+      <pubDate>Sat, 31 Oct 2026 14:27:08 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Only a universe that lets observers exist can ever be observed, so one that looks finely tuned for life is less surprising than it first seems. If a vast ensemble of universes varies its parameters, most of them uninhabited and unobserved, we would naturally find ourselves in one of the exceptional ones.</description>
+      <content:encoded><![CDATA[<p>Only a <a href="https://en.wikipedia.org/wiki/Anthropic_principle">universe that lets observers exist</a> can ever be observed, so one that looks finely tuned for life is less surprising than it first seems. If a vast ensemble of universes varies its parameters, most of them uninhabited and unobserved, we would naturally find ourselves in one of the exceptional ones.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The St. Petersburg Paradox — Daily Learning</title>
+      <link>https://sites.pitt.edu/~jdnorton/teaching/paradox/paradox_fall_2021/chapters/probability_for_decision/probability_for_decision.html</link>
+      <guid isPermaLink="false">c0e0f84c-624e-47d9-929e-fa9cff7ef630</guid>
+      <pubDate>Fri, 30 Oct 2026 14:28:47 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Flip a fair coin until heads appears, and the payout doubles with every toss you wait. Yet almost no one would pay much to play a game whose expected value is infinite.</description>
+      <content:encoded><![CDATA[<p>Flip a <a href="https://sites.pitt.edu/~jdnorton/teaching/paradox/paradox_fall_2021/chapters/probability_for_decision/probability_for_decision.html">fair coin</a> until heads appears, and the payout doubles with every toss you wait. Yet almost no one would pay much to play a game whose expected value is infinite.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: Laplace&#x27;s Demon — Daily Learning</title>
+      <link>https://www.scienceabc.com/pure-sciences/what-is-laplaces-demon-definition-explanation</link>
+      <guid isPermaLink="false">b2685e93-f62f-4e0b-a603-0a9803c58f04</guid>
+      <pubDate>Thu, 29 Oct 2026 14:28:22 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>In 1814, Pierre-Simon Laplace imagined an intellect that knew the exact position and momentum of every particle in the universe, plus all the laws of nature, and could calculate the entire past and the entire future from that single instant. Heisenberg&#x27;s uncertainty principle breaks that fantasy, because a particle&#x27;s position and momentum cannot both be known exactly, as a 2021 explainer puts it.</description>
+      <content:encoded><![CDATA[<p>In 1814, <a href="https://www.scienceabc.com/pure-sciences/what-is-laplaces-demon-definition-explanation">Pierre-Simon Laplace</a> imagined an intellect that knew the exact position and momentum of every particle in the universe, plus all the laws of nature, and could calculate the entire past and the entire future from that single instant. Heisenberg&#x27;s uncertainty principle breaks that fantasy, because a particle&#x27;s position and momentum cannot both be known exactly, as a 2021 explainer puts it.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Prisoner&#x27;s Dilemma — Daily Learning</title>
+      <link>https://plato.stanford.edu/archIves/spr2022/entries/prisoner-dilemma/</link>
+      <guid isPermaLink="false">9aa96e44-9d11-42e0-bee4-fa251045496c</guid>
+      <pubDate>Wed, 28 Oct 2026 14:27:09 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Two suspects are interrogated separately, each offered a deal to betray the other. Betraying brings the lightest sentence if the other stays silent and a harsh sentence if both betray, while mutual silence brings a moderate sentence for both, so self-interest pushes both to betray even though cooperating would serve them both better.</description>
+      <content:encoded><![CDATA[<p>Two suspects are <a href="https://plato.stanford.edu/archIves/spr2022/entries/prisoner-dilemma/">interrogated separately</a>, each offered a deal to betray the other. Betraying brings the lightest sentence if the other stays silent and a harsh sentence if both betray, while mutual silence brings a moderate sentence for both, so self-interest pushes both to betray even though cooperating would serve them both better.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hempel&#x27;s white shoe should confirm all ravens are black</title>
+      <link>https://www.philosophyprofessor.com/philosophers/carl-gustav-hempel/</link>
+      <guid isPermaLink="false">11570971-e57c-4995-abaa-e711c1724f3e</guid>
+      <pubDate>Tue, 27 Oct 2026 14:27:30 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>In Hempel&#x27;s 1945 paradox, “all ravens are black” is equivalent to “all non-black things are non-ravens”. A white shoe therefore counts as evidence, but only barely under Bayesian thinking, because ravens are rare and non-ravens are everywhere.</description>
+      <content:encoded><![CDATA[<p>In Hempel&#x27;s 1945 paradox, “all ravens are black” is <a href="https://www.philosophyprofessor.com/philosophers/carl-gustav-hempel/">equivalent to “all non-black things are non-ravens”</a>. A white shoe therefore counts as evidence, but only barely under Bayesian thinking, because ravens are rare and non-ravens are everywhere.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Sorites Paradox — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Sorites_paradox</link>
+      <guid isPermaLink="false">2cc4863c-9048-49ec-84f6-b997f8964496</guid>
+      <pubDate>Mon, 26 Oct 2026 14:27:44 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>One grain of sand is not a heap, and adding a single grain to something that is not a heap cannot by itself turn it into one. In the Sorites paradox, running it in reverse from a heap of 1,000,000 grains, removing one grain cannot stop it being a heap, so repeated removal ends by calling even one grain a heap.</description>
+      <content:encoded><![CDATA[<p>One grain of sand is not a heap, and adding a single grain to something that is not a heap cannot by itself turn it into one. In <a href="https://en.wikipedia.org/wiki/Sorites_paradox">the Sorites paradox</a>, running it in reverse from a heap of 1,000,000 grains, removing one grain cannot stop it being a heap, so repeated removal ends by calling even one grain a heap.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Simulation Argument — Daily Learning</title>
+      <link>https://docslib.org/download/6902202/are-you-living-in-a-computer-simulation</link>
+      <guid isPermaLink="false">82a8c5b1-8199-4a3b-81c3-db89b6e87ff4</guid>
+      <pubDate>Sun, 25 Oct 2026 14:25:57 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Nick Bostrom&#x27;s argument, in &quot;Are You Living in a Computer Simulation?&quot;, says at least one of three propositions must be true: humanity is very likely to go extinct before reaching a &quot;posthuman&quot; stage, any posthuman civilization is extremely unlikely to run a significant number of simulations of its evolutionary history, or we are almost certainly living in a computer simulation. The argument&#x27;s…</description>
+      <content:encoded><![CDATA[<p>Nick Bostrom&#x27;s argument, in <a href="https://docslib.org/download/6902202/are-you-living-in-a-computer-simulation">&quot;Are You Living in a Computer Simulation?&quot;</a>, says at least one of three propositions must be true: humanity is very likely to go extinct before reaching a &quot;posthuman&quot; stage, any posthuman civilization is extremely unlikely to run a significant number of simulations of its evolutionary history, or we are almost certainly living in a computer simulation. The argument&#x27;s force is numerical: if a posthuman civilization ran a great many detailed simulations of its forebears, and those simulated minds were conscious, they would vastly outnumber the original minds.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Ship of Theseus — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Ship_of_Theseus</link>
+      <guid isPermaLink="false">993ef919-8f9a-4601-b6ff-f64661a4e7c3</guid>
+      <pubDate>Sat, 24 Oct 2026 14:26:22 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>The Athenians preserved Theseus&#x27;s thirty-oared ship by replacing its decaying planks with new timber until none of the original wood remained. In 1655, Thomas Hobbes asked which ship was the original if the discarded planks were rebuilt into a second one.</description>
+      <content:encoded><![CDATA[<p>The Athenians <a href="https://en.wikipedia.org/wiki/Ship_of_Theseus">preserved Theseus&#x27;s thirty-oared ship</a> by replacing its decaying planks with new timber until none of the original wood remained. In 1655, Thomas Hobbes asked which ship was the original if the discarded planks were rebuilt into a second one.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Schelling Point — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Focal_point_%28game_theory%29</link>
+      <guid isPermaLink="false">695fad01-000d-46e9-a35e-17a29b57bbdd</guid>
+      <pubDate>Fri, 23 Oct 2026 14:30:25 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Two strangers told to meet in New York with no contact tend to land on the same answer: noon at the information booth in Grand Central Terminal, the focal point Thomas Schelling named in The Strategy of Conflict (1960). It works because each person is simulating what the other will simulate, and shared culture hands them both a default answer they can trust.</description>
+      <content:encoded><![CDATA[<p>Two strangers told to meet in New York with no contact tend to land on the same answer: noon at the information booth in Grand Central Terminal, the <a href="https://en.wikipedia.org/wiki/Focal_point_%28game_theory%29">focal point</a> Thomas Schelling named in The Strategy of Conflict (1960). It works because each person is simulating what the other will simulate, and shared culture hands them both a default answer they can trust.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Doomsday Argument — Daily Learning</title>
+      <link>https://www.prb.org/news/how-many-people-have-ever-lived-on-earth/</link>
+      <guid isPermaLink="false">9302d052-7722-4789-bc3c-ee9fe068e888</guid>
+      <pubDate>Thu, 22 Oct 2026 14:29:50 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>You are roughly the 117 billionth human ever born, by the Population Reference Bureau&#x27;s estimate updated in January 2026, and the Doomsday Argument, first proposed by astrophysicist Brandon Carter in 1983, applies the Copernican principle to that rank: if you were equally likely to be any human who will ever live, landing this early favors totals of a few hundred billion over trillions still to…</description>
+      <content:encoded><![CDATA[<p>You are roughly the <a href="https://www.prb.org/news/how-many-people-have-ever-lived-on-earth/">117 billionth human ever born</a>, by the Population Reference Bureau&#x27;s estimate updated in January 2026, and the Doomsday Argument, first proposed by astrophysicist Brandon Carter in 1983, applies the <a href="https://en.wikipedia.org/wiki/Doomsday_argument">Copernican principle</a> to that rank: if you were equally likely to be any human who will ever live, landing this early favors totals of a few hundred billion over trillions still to come, because <a href="https://www.scientificamerican.com/article/can-math-predict-the-end-of-humanity-inside-the-doomsday-argument/">Bayesian updating</a> penalizes the huge totals that would make your position a freak coincidence. It predicts no extinction date, and critics question whether birth rank is truly random, who counts in the reference class, and whether the sampling assumption holds at all, so what, if anything, should your mere position in history tell you about humanity&#x27;s future?</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The Chinese Room answers perfectly without understanding</title>
+      <link>https://plato.stanford.edu/archives/win2015/entries/chinese-room/</link>
+      <guid isPermaLink="false">60f1a6c0-2b85-461f-9fb5-400b7183186e</guid>
+      <pubDate>Wed, 21 Oct 2026 14:32:04 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>John Searle proposed the Chinese Room in 1980: a person who knows no Chinese follows a rulebook in a locked room to return perfect Chinese answers to questions slipped in, without understanding a word of it. Searle&#x27;s point was that a computer does the same, shuffling symbols by syntax without grasping semantics, which leaves today&#x27;s fluent AI with his question: if you can&#x27;t tell the difference…</description>
+      <content:encoded><![CDATA[<p>John Searle proposed <a href="https://plato.stanford.edu/archives/win2015/entries/chinese-room/">the Chinese Room</a> in 1980: a person who knows no Chinese follows a rulebook in a locked room to return perfect Chinese answers to questions slipped in, without understanding a word of it. Searle&#x27;s point was that a computer does the same, shuffling symbols by syntax without grasping semantics, which leaves today&#x27;s fluent AI with his question: if you can&#x27;t tell the difference from the outside, does the inside difference matter?</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Maxwell&#x27;s Demon Sorts Molecules by Speed</title>
+      <link>https://en.wikipedia.org/wiki/Maxwell&#x27;s_demon</link>
+      <guid isPermaLink="false">f0d959b9-3631-4e58-804a-e9d8a5dd57d1</guid>
+      <pubDate>Tue, 20 Oct 2026 14:33:50 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>In 1867, James Clerk Maxwell imagined a tiny being who opens a trapdoor in a divided box only for fast molecules one way and slow molecules the other, making one side hotter and the other colder without apparent work and seemingly violating the second law of thermodynamics, which says entropy shouldn&#x27;t decrease on its own. The century-long puzzle resolves in the demon&#x27;s memory: it must record and…</description>
+      <content:encoded><![CDATA[<p>In 1867, James Clerk Maxwell imagined a tiny being who opens a trapdoor in a divided box only for fast molecules one way and slow molecules the other, making one side hotter and the other colder without apparent work and seemingly violating the <a href="https://en.wikipedia.org/wiki/Maxwell&#x27;s_demon">second law of thermodynamics</a>, which says entropy shouldn&#x27;t decrease on its own. The century-long puzzle resolves in the demon&#x27;s memory: it must record and eventually erase what it sees, and erasing information costs energy and produces entropy, showing information itself is physical and raising what that cost means for knowledge, prediction, and any mind, human or machine, trying to outsmart randomness.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Idea: The Sleeping Beauty Problem — Daily Learning</title>
+      <link>http://www.princeton.edu/~adame/papers/sleeping/sleeping.html</link>
+      <guid isPermaLink="false">f4e99e90-2676-4845-9c40-4ffb9546b501</guid>
+      <pubDate>Sun, 18 Oct 2026 14:29:15 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Sleeping Beauty is put to sleep on Sunday as a fair coin is flipped, and in Adam Elga&#x27;s original puzzle she wakes on Monday in all cases and on Tuesday only if it lands tails, her memory of any earlier waking erased each time, so she never knows which day it is when she wakes. Halfers say she should believe heads is 1/2 because the coin was fair and she learns nothing new, thirders say 1/3…</description>
+      <content:encoded><![CDATA[<p>Sleeping Beauty is put to sleep on Sunday as a fair coin is flipped, and in <a href="http://www.princeton.edu/~adame/papers/sleeping/sleeping.html">Adam Elga&#x27;s original puzzle</a> she wakes on Monday in all cases and on Tuesday only if it lands tails, her memory of any earlier waking erased each time, so she never knows which day it is when she wakes. Halfers say she should believe heads is 1/2 because the coin was fair and she learns nothing new, thirders say 1/3 because Monday-heads, Monday-tails, and Tuesday-tails are three equally likely waking situations with only one heads, and that split is a live puzzle about self-locating belief and how to update when the evidence is about where and when you are, with stakes for Bayesian reasoning, consciousness, and anthropic arguments about our place in the universe, so are you a halfer or a thirder, and what would change your mind?</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Daily Learning — Saturday, October 17, 2026</title>
+      <link>https://iep.utm.edu/qualia/</link>
+      <guid isPermaLink="false">84393d86-24f0-4169-ae02-68ce79c6b7a7</guid>
+      <pubDate>Sat, 17 Oct 2026 14:33:52 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Word of the Day — qualia (KWAH-lee-uh), noun, plural, singular quale: qualia are the subjective, qualitative properties of conscious experience, what something feels like from the inside, such as the redness of red, the sharpness of pain, or the taste of coffee, as distinct from the physical processes that produce it; the example that fixes it runs, &quot;Two people can agree a chili is 50,000…</description>
+      <content:encoded><![CDATA[<p>Word of the Day — qualia (KWAH-lee-uh), noun, plural, singular quale: <a href="https://iep.utm.edu/qualia/">qualia</a> are the subjective, qualitative properties of conscious experience, what something feels like from the inside, such as the redness of red, the sharpness of pain, or the taste of coffee, as distinct from the physical processes that produce it; the example that fixes it runs, &quot;Two people can agree a chili is 50,000 Scoville units, but their qualia — how that burn actually feels — may never be directly comparable.&quot;; Big Idea — the Fermi Paradox, named for physicist Enrico Fermi, who asked in 1950 at Los Alamos, &quot;Where is everybody?&quot;, starts with a Milky Way about 100,000 light-years across and many stars billions of years older than the Sun, so even travel at one-hundredth the speed of light, which a <a href="http://newspaceeconomy.ca/2025/06/30/a-guide-to-the-fermi-paradox/">guide to the paradox dated June 30, 2025</a> says could explore the galaxy in about 10 million years, should have made older civilizations or their probes noticeable, yet we see no convincing evidence, and answers range from the hopeful, life is common but quiet or distant, to Robin Hanson&#x27;s Great Filter, the idea that at least one step from non-living matter to a long-lived space-faring civilization is exceptionally difficult, with that filter either behind us or ahead of us, which raises the closing question of what we should do differently if the silence is because almost everyone fails? Advanced Statistics Bite — Bayes factors: a Bayes factor measures how much the data shift the odds between two hypotheses, separate from your prior belief, and in a <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12123088/">2025 review of Bayesian and frequentist testing</a>, a Bayes factor of 10 for Hypothesis A over B means the observed data are 10 times more likely under A than under B; roughly, 1-3 is weak, 3-10 is moderate, and 10 or more is strong; before a week of games you rate two forecasting models as equally likely at 1:1 prior odds, the week&#x27;s results are 10 times more likely under Model A, and your posterior odds become 10:1 in favor of A, strong but not proof, with the next week able to move it again, because a Bayes factor updates odds rather than replacing the prior.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Daily Learning: Friday, October 16, 2026</title>
+      <link>https://www.merriam-webster.com/word-of-the-day/aleatory-2021-07-09?pronunciation&amp;lang=en_us&amp;dir=a&amp;file=aleato02</link>
+      <guid isPermaLink="false">ddfc9488-ed90-4307-b4d2-e78f830bce2a</guid>
+      <pubDate>Fri, 16 Oct 2026 15:25:30 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Word of the day is aleatory (uh-LEE-uh-tor-ee), dependent on chance, luck, or an unpredictable outcome, as Merriam-Webster&#x27;s Word of the Day entry of July 9, 2021 puts it, and poker fits because a perfect decision can still lose; the big idea is the Boltzmann Brain, where, as a Philosophies paper published March 20, 2025 lays out, a lone conscious brain with false memories of a life that never…</description>
+      <content:encoded><![CDATA[<p>Word of the day is aleatory (uh-LEE-uh-tor-ee), dependent on chance, luck, or an unpredictable outcome, as <a href="https://www.merriam-webster.com/word-of-the-day/aleatory-2021-07-09?pronunciation&amp;lang=en_us&amp;dir=a&amp;file=aleato02">Merriam-Webster&#x27;s Word of the Day entry of July 9, 2021</a> puts it, and poker fits because a perfect decision can still lose; the big idea is the Boltzmann Brain, where, as a <a href="https://mdpi-res.com/d_attachment/philosophies/philosophies-10-00034/article_deploy/philosophies-10-00034-v2.pdf?version=1742980418">Philosophies paper published March 20, 2025</a> lays out, a lone conscious brain with false memories of a life that never existed is a far likelier fluctuation than an entire low-entropy universe like ours, which leaves the question of whether your whole history happened or you are a one-second fluke who just thinks it did. The statistics bite is base rate neglect, ignoring how rare something is when you read a test or signal: for a condition affecting 1 in 1,000 people with a 99% accurate test, <a href="https://www.scientificamerican.com/article/the-false-positive-paradox-explains-why-you-misjudge-risk/">Scientific American&#x27;s worked example of March 17, 2026</a> scales to about 99 true positives against 999 false positives in 100,000 people, so a positive is right only about 99 out of 1,098 times, roughly 9%, not 99%, and the rarer the thing you are hunting, a winning betting edge or a rare disease, the more a strong-looking signal is probably just noise.</p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>
