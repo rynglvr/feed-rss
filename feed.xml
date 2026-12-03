@@ -5,8 +5,89 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 23:57:54 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:00:43 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Earth&#x27;s closest known black hole is 650 light-years away</title>
+      <link>https://www.sciencealert.com/most-detailed-map-of-the-milky-way-ever-made-reveals-earths-closest-known-black-hole</link>
+      <guid isPermaLink="false">9c61afc2-2c1c-4df4-bc90-bee46e6aa799</guid>
+      <pubDate>Thu, 03 Dec 2026 15:33:03 GMT</pubDate>
+      <category>Astronomy</category>
+      <description>ESA released Gaia&#x27;s fourth data release on December 2, comprising 1.5 trillion observations. Gaia BH21 is also the first confirmed dormant black hole orbiting a white dwarf.</description>
+      <content:encoded><![CDATA[<p>ESA released <a href="https://www.sciencealert.com/most-detailed-map-of-the-milky-way-ever-made-reveals-earths-closest-known-black-hole">Gaia&#x27;s fourth data release</a> on December 2, comprising 1.5 trillion observations. Gaia BH21 is also the first confirmed dormant black hole orbiting a white dwarf.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tables Turned — The Code</title>
+      <link>https://codenewsletter.ai/p/google-s-new-model-undercuts-rival-flagship-voice-models-by-3x</link>
+      <guid isPermaLink="false">382983a0-d07b-4d03-8e21-87e4ebedf469</guid>
+      <pubDate>Thu, 03 Dec 2026 15:12:15 GMT</pubDate>
+      <category>Tech news</category>
+      <description>From The Code (Dec 3, 2026), Tables Turned: Perplexity&#x27;s CEO says a two-week AI agent attack stole nothing. His team found the attacker&#x27;s server open, then shared how the agent worked so others can prepare (1.3M views).</description>
+      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/google-s-new-model-undercuts-rival-flagship-voice-models-by-3x">The Code (Dec 3, 2026)</a>, <a href="https://archive.codenewsletter.ai/2128185898470908147">Tables Turned</a>: Perplexity&#x27;s CEO says a two-week AI agent attack stole nothing. His team found the attacker&#x27;s server open, then shared how the agent worked so others can prepare (1.3M views).</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Mistral&#x27;s Crashtral predicts crash damage in seconds</title>
+      <link>https://www.semafor.com</link>
+      <guid isPermaLink="false">26391c80-28c9-4e17-a9da-cd7c40fdafb6</guid>
+      <pubDate>Thu, 03 Dec 2026 15:10:25 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/26391c80-28c9-4e17-a9da-cd7c40fdafb6.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/26391c80-28c9-4e17-a9da-cd7c40fdafb6.jpg"/>
+      <description>Mistral unveiled Crashtral, a physics model pre-trained on 40,000 crash simulations to predict how a car&#x27;s structure deforms in a frontal collision. It makes that prediction in seconds, where conventional finite-element analysis often takes several hours.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/26391c80-28c9-4e17-a9da-cd7c40fdafb6.jpg" alt="Mistral&#x27;s Crashtral predicts crash damage in seconds"/></p>
+<p><a href="https://www.semafor.com">Mistral unveiled Crashtral</a>, a physics model pre-trained on 40,000 crash simulations to predict how a car&#x27;s structure deforms in a frontal collision. It makes that prediction in seconds, where conventional finite-element analysis often takes several hours.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How Anthropic and OpenAI could make the AI race safer — The Code</title>
+      <link>https://codenewsletter.ai/p/google-s-new-model-undercuts-rival-flagship-voice-models-by-3x</link>
+      <guid isPermaLink="false">03d67911-30fb-4a9c-a2a2-1716ca78e50c</guid>
+      <pubDate>Thu, 03 Dec 2026 15:09:30 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/03d67911-30fb-4a9c-a2a2-1716ca78e50c.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/03d67911-30fb-4a9c-a2a2-1716ca78e50c.jpg"/>
+      <description>From The Code (Dec 3, 2026), How Anthropic and OpenAI could make the AI race safer: Podcast host Dwarkesh Patel spends 24 minutes on one rule: release every new model publicly before using it internally to build a better one. Patel&#x27;s version would bar a model from building its successor until it has been publicly deployed for at least 90 days.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/03d67911-30fb-4a9c-a2a2-1716ca78e50c.jpg" alt="How Anthropic and OpenAI could make the AI race safer — The Code"/></p>
+<p>From <a href="https://codenewsletter.ai/p/google-s-new-model-undercuts-rival-flagship-voice-models-by-3x">The Code (Dec 3, 2026)</a>, <a href="https://archive.codenewsletter.ai/2128219050711134683">How Anthropic and OpenAI could make the AI race safer</a>: Podcast host Dwarkesh Patel spends 24 minutes on one rule: release every new model publicly before using it internally to build a better one. Patel&#x27;s version would bar a model from building its successor until it has been publicly deployed for at least 90 days.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hacking Factory — The Code</title>
+      <link>https://codenewsletter.ai/p/google-s-new-model-undercuts-rival-flagship-voice-models-by-3x</link>
+      <guid isPermaLink="false">3fa04b6c-0807-46c1-803c-284a1d93d4fa</guid>
+      <pubDate>Thu, 03 Dec 2026 15:06:28 GMT</pubDate>
+      <category>Tech news</category>
+      <description>From The Code (Dec 3, 2026) Hacking Factory: This security engineer says his agents earned him $409K in bug bounties. Now he has shared 5 harness lessons that you can apply to any agent setup (2.8K bookmarks).</description>
+      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/google-s-new-model-undercuts-rival-flagship-voice-models-by-3x">The Code (Dec 3, 2026)</a><br/><a href="https://archive.codenewsletter.ai/2128133236719292480">Hacking Factory</a>: This security engineer says his agents earned him $409K in bug bounties. Now he has shared 5 harness lessons that you can apply to any agent setup (2.8K bookmarks).</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Method Security raises $140M Series B</title>
+      <link>https://www.wsj.com/cio-journal/cyber-startup-method-raises-140-million-to-secure-critical-services-3cdc71ed</link>
+      <guid isPermaLink="false">ea502ab6-15b9-4122-a6c4-2510cd6d9744</guid>
+      <pubDate>Thu, 03 Dec 2026 15:05:11 GMT</pubDate>
+      <category>Tech news</category>
+      <description>Thrive Capital and Elad Gil led the round. Its forward-deployed engineers embed with customers to secure critical institutions with AI.</description>
+      <content:encoded><![CDATA[<p><a href="https://www.wsj.com/cio-journal/cyber-startup-method-raises-140-million-to-secure-critical-services-3cdc71ed">Thrive Capital and Elad Gil led the round</a>. Its forward-deployed engineers embed with customers to secure critical institutions with AI.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ford puts hands-free BlueCruise in its $28,350 Fathom</title>
+      <link>https://www.theverge.com</link>
+      <guid isPermaLink="false">2f5613de-c2d1-4206-a5fb-a071d0c90f4f</guid>
+      <pubDate>Thu, 03 Dec 2026 15:03:03 GMT</pubDate>
+      <category>Tech news</category>
+      <description>The $28,350 Fathom will debut Ford&#x27;s second-generation BlueCruise, which can navigate from a highway on-ramp to an off-ramp under the driver&#x27;s watchful eye. Latitude AI built it in-house, so the hardware comes standard on every Fathom.</description>
+      <content:encoded><![CDATA[<p>The $28,350 Fathom will debut Ford&#x27;s <a href="https://www.theverge.com">second-generation BlueCruise</a>, which can navigate from a highway on-ramp to an off-ramp under the driver&#x27;s watchful eye. Latitude AI built it in-house, so the hardware comes standard on every Fathom.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>First reviews call Dune: Part Three a monumental epic</title>
+      <link>https://www.mensxp.com/entertainment/hollywood/187082-dune-3-first-reviews-reactions-timothee-chalamet-deni-villeneuve-zendaya.html</link>
+      <guid isPermaLink="false">60df7585-2678-41c1-bb73-1efc452a0306</guid>
+      <pubDate>Thu, 03 Dec 2026 10:35:06 GMT</pubDate>
+      <category>Sci-fi movies</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/60df7585-2678-41c1-bb73-1efc452a0306.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/60df7585-2678-41c1-bb73-1efc452a0306.jpg"/>
+      <description>At the December 2 world premiere, critics praised Dune: Part Three for its scale and performances. It opens in theatres on December 18, 2026.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/60df7585-2678-41c1-bb73-1efc452a0306.jpg" alt="First reviews call Dune: Part Three a monumental epic"/></p>
+<p>At the December 2 world premiere, critics praised <a href="https://www.mensxp.com/entertainment/hollywood/187082-dune-3-first-reviews-reactions-timothee-chalamet-deni-villeneuve-zendaya.html">Dune: Part Three</a> for its scale and performances. It opens in theatres on December 18, 2026.</p>]]></content:encoded>
+    </item>
     <item>
       <title>SETI flags 25 radio signals of interest</title>
       <link>https://believepod.com/ufo-paranormal-news-1-december-2026/</link>
@@ -1263,111 +1344,6 @@
       <description>Teams of Gemini 4 agents improved well-known quantum algorithms for fusion, chemistry and drug design, proving each result with the Lean theorem prover. The fusion circuit cut its computing cost 11.8×.</description>
       <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/bac90b41-5803-47fd-be8d-fb53a0df7be1.webp" alt="Gemini agents find faster quantum algorithms, verified in Lean"/></p>
 <p>Teams of Gemini 4 agents <a href="https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/">improved well-known quantum algorithms for fusion, chemistry and drug design</a>, proving each result with the Lean theorem prover. The fusion circuit cut its computing cost 11.8×.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Werwulf&#x27;s first clip meets the wolf</title>
-      <link>https://www.dreadcentral.com/news/598768/werwulf-first-clip-aaron-taylor-johnson/</link>
-      <guid isPermaLink="false">9de06c75-6143-4a36-af64-df367ffb1c96</guid>
-      <pubDate>Wed, 25 Nov 2026 23:34:15 GMT</pubDate>
-      <category>Horror movies</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9de06c75-6143-4a36-af64-df367ffb1c96.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9de06c75-6143-4a36-af64-df367ffb1c96.png"/>
-      <description>In the first standalone clip, released November 24, Aaron Taylor-Johnson tracks a wolf through the woods with a hunting party, then hesitates when he finally sees it. Tickets are on sale for Werwulf&#x27;s December 25, 2026 theatrical release.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9de06c75-6143-4a36-af64-df367ffb1c96.png" alt="Werwulf&#x27;s first clip meets the wolf"/></p>
-<p>In the <a href="https://www.dreadcentral.com/news/598768/werwulf-first-clip-aaron-taylor-johnson/">first standalone clip</a>, released November 24, Aaron Taylor-Johnson tracks a wolf through the woods with a hunting party, then hesitates when he finally sees it. Tickets are on sale for Werwulf&#x27;s December 25, 2026 theatrical release.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Pentagon discussed DPA leverage to reinstate Huang</title>
-      <link>https://www.techmeme.com/261125/p39#a261125p39</link>
-      <guid isPermaLink="false">6a9cd433-6dfb-4528-9184-83196da08859</guid>
-      <pubDate>Wed, 25 Nov 2026 23:05:07 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/6a9cd433-6dfb-4528-9184-83196da08859.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/6a9cd433-6dfb-4528-9184-83196da08859.jpg"/>
-      <description>Pentagon officials including Defense Secretary Pete Hegseth reportedly discussed using the Defense Production Act as leverage to pressure Nvidia&#x27;s board into reinstating Jensen Huang, according to the Washington Post via Techmeme. The board had already unanimously reinstated Huang as president and CEO on Monday, November 23.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/6a9cd433-6dfb-4528-9184-83196da08859.jpg" alt="Pentagon discussed DPA leverage to reinstate Huang"/></p>
-<p>Pentagon officials including Defense Secretary Pete Hegseth reportedly discussed using the Defense Production Act as leverage to pressure Nvidia&#x27;s board into reinstating Jensen Huang, according to <a href="https://www.techmeme.com/261125/p39#a261125p39">the Washington Post via Techmeme</a>. The board had already unanimously reinstated Huang as president and CEO on Monday, November 23.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>FCC clears 1M-satellite data centers in space</title>
-      <link>https://www.techmeme.com/261125/p27#a261125p27</link>
-      <guid isPermaLink="false">c50d2f3a-d524-4f1e-9b84-94bfc6b4b8fd</guid>
-      <pubDate>Wed, 25 Nov 2026 23:00:36 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c50d2f3a-d524-4f1e-9b84-94bfc6b4b8fd.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c50d2f3a-d524-4f1e-9b84-94bfc6b4b8fd.jpg"/>
-      <description>The FCC has authorized SpaceX to deploy its Starmind constellation of 1 million satellites to serve as data centers in space. The first operational satellite is not due until November 2033.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c50d2f3a-d524-4f1e-9b84-94bfc6b4b8fd.jpg" alt="FCC clears 1M-satellite data centers in space"/></p>
-<p>The FCC has <a href="https://www.techmeme.com/261125/p27#a261125p27">authorized SpaceX to deploy its Starmind constellation</a> of 1 million satellites to serve as data centers in space. The first operational satellite is not due until November 2033.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>NY bans AI chatbot toys for five years from February</title>
-      <link>https://www.techmeme.com/261125/p37#a261125p37</link>
-      <guid isPermaLink="false">0587d3da-bd1c-4c4f-94aa-d5786ebbdd84</guid>
-      <pubDate>Wed, 25 Nov 2026 23:00:26 GMT</pubDate>
-      <category>Tech news</category>
-      <description>On November 24, Governor Kathy Hochul signed a five-year ban on AI chatbot toys in New York. Governor Gavin Newsom signed California&#x27;s four-year ban in September.</description>
-      <content:encoded><![CDATA[<p>On November 24, Governor Kathy Hochul signed a <a href="https://www.techmeme.com/261125/p37#a261125p37">five-year ban on AI chatbot toys</a> in New York. Governor Gavin Newsom signed California&#x27;s four-year ban in September.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Nvidia to pay $290M to settle crypto-mining disclosure suit</title>
-      <link>https://www.techmeme.com/261125/p36#a261125p36</link>
-      <guid isPermaLink="false">28980daf-d0e9-4295-8ca8-6c8bbbc05036</guid>
-      <pubDate>Wed, 25 Nov 2026 23:00:26 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/28980daf-d0e9-4295-8ca8-6c8bbbc05036.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/28980daf-d0e9-4295-8ca8-6c8bbbc05036.jpg"/>
-      <description>Plaintiffs alleged Nvidia misled shareholders about how much of its gaming GPU revenue was actually driven by volatile cryptocurrency mining demand in 2017–2018, rather than gaming. The proposed $290 million settlement still requires a judge&#x27;s approval, with a preliminary-approval hearing scheduled for February 4, 2027.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/28980daf-d0e9-4295-8ca8-6c8bbbc05036.jpg" alt="Nvidia to pay $290M to settle crypto-mining disclosure suit"/></p>
-<p>Plaintiffs alleged Nvidia misled shareholders about how much of its gaming GPU revenue was actually driven by volatile cryptocurrency mining demand in 2017–2018, rather than gaming. The <a href="https://www.techmeme.com/261125/p36#a261125p36">proposed $290 million settlement</a> still requires a judge&#x27;s approval, with a preliminary-approval hearing scheduled for February 4, 2027.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>US chip curbs stall billions in data center loans</title>
-      <link>https://www.techmeme.com/261125/p38#a261125p38</link>
-      <guid isPermaLink="false">fdef35f4-79b0-43d4-beb4-1044724e2135</guid>
-      <pubDate>Wed, 25 Nov 2026 23:00:03 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fdef35f4-79b0-43d4-beb4-1044724e2135.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fdef35f4-79b0-43d4-beb4-1044724e2135.jpg"/>
-      <description>Lenders have hit the brakes on billions of dollars in data-centre loans tied to ByteDance, Alibaba and Tencent, delaying an upsized $6.6 billion loan sought by Bain Capital&#x27;s Bridge Data Centres. It follows a US announcement last week that companies in Singapore, Malaysia, Indonesia, Thailand and Brazil will need a US government license to buy advanced AI chips.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fdef35f4-79b0-43d4-beb4-1044724e2135.jpg" alt="US chip curbs stall billions in data center loans"/></p>
-<p><a href="https://www.techmeme.com/261125/p38#a261125p38">Lenders have hit the brakes on billions of dollars in data-centre loans tied to ByteDance, Alibaba and Tencent</a>, delaying an upsized $6.6 billion loan sought by Bain Capital&#x27;s Bridge Data Centres. It follows a US announcement last week that companies in Singapore, Malaysia, Indonesia, Thailand and Brazil will need a US government license to buy advanced AI chips.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Quantum network entangles 123 qubits stored in atoms&#x27; positions</title>
-      <link>https://phys.org/news/2026-11-quantum-network-entangles-qubits-atoms.html</link>
-      <guid isPermaLink="false">53e8f767-310d-4b1a-ab17-b8a59aff5b10</guid>
-      <pubDate>Wed, 25 Nov 2026 22:35:34 GMT</pubDate>
-      <category>Quantum</category>
-      <description>The team built an orbit-qubit processor from ultracold rubidium atoms trapped in an optical lattice, with each qubit encoded in an atom&#x27;s position across two neighboring traps. The reported average fidelity in a tested region was about 95%.</description>
-      <content:encoded><![CDATA[<p>The team built an <a href="https://phys.org/news/2026-11-quantum-network-entangles-qubits-atoms.html">orbit-qubit processor</a> from ultracold rubidium atoms trapped in an optical lattice, with each qubit encoded in an atom&#x27;s position across two neighboring traps. The reported average fidelity in a tested region was about 95%.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Stranger Things 5 opens with 4 hours 31 minutes</title>
-      <link>https://dhanuksoftwares.com/blog/stranger-things-5-volume-1-how-long-episodes-runtime-guide/</link>
-      <guid isPermaLink="false">9c82d8e5-0443-48c0-9815-5afe3263ee30</guid>
-      <pubDate>Wed, 25 Nov 2026 15:32:52 GMT</pubDate>
-      <category>Entertainment</category>
-      <description>Volume 1 arrives Thursday, November 26 at 8pm ET on Netflix with the first four episodes. The final season then rolls out in three holiday drops ending December 31.</description>
-      <content:encoded><![CDATA[<p><a href="https://dhanuksoftwares.com/blog/stranger-things-5-volume-1-how-long-episodes-runtime-guide/">Volume 1</a> arrives Thursday, November 26 at 8pm ET on Netflix with the first four episodes. The final season then rolls out in three holiday drops ending December 31.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Behind Closed Doors — The Code</title>
-      <link>https://codenewsletter.ai/p/former-xai-engineers-let-your-agents-travel-back-in-time</link>
-      <guid isPermaLink="false">79ef7aa5-92b6-4070-9c47-dc361377d78d</guid>
-      <pubDate>Wed, 25 Nov 2026 15:06:12 GMT</pubDate>
-      <category>Coding</category>
-      <description>From The Code (November 25, 2026), Behind Closed Doors: An Axios scoop citing two dozen insiders reveals why OpenAI and Anthropic may soon stop releasing models publicly (1.1M views). Many employees believe the internal, unreleased models are becoming too powerful to safely release.</description>
-      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/former-xai-engineers-let-your-agents-travel-back-in-time">The Code (November 25, 2026)</a>, Behind Closed Doors: An Axios scoop citing two dozen insiders reveals why OpenAI and Anthropic may soon <a href="https://archive.codenewsletter.ai/2125194635534369145">stop releasing models</a> publicly (1.1M views). Many employees believe the internal, unreleased models are becoming too powerful to safely release.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Trump to Lead Dec. 4 Groundbreaking for TSMC Phoenix Expansion</title>
-      <link>https://www.techmeme.com/261125/p23#a261125p23</link>
-      <guid isPermaLink="false">bd988282-8bf0-4bf0-a1a1-ee72f258676d</guid>
-      <pubDate>Wed, 25 Nov 2026 15:05:07 GMT</pubDate>
-      <category>Tech news</category>
-      <description>The groundbreaking is set for December 4 in Phoenix, with Trump headlining the ceremony. It puts the White House at the center of the push to onshore advanced semiconductor manufacturing.</description>
-      <content:encoded><![CDATA[<p>The <a href="https://www.techmeme.com/261125/p23#a261125p23">groundbreaking</a> is set for December 4 in Phoenix, with Trump headlining the ceremony. It puts the White House at the center of the push to onshore advanced semiconductor manufacturing.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
