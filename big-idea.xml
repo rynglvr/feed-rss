@@ -5,7 +5,7 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Big Idea — the daily thought experiments, paradoxes, and named ideas from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 16:01:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:58:49 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/big-idea.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Big Idea: The Sorites Paradox — Daily Learning</title>
@@ -82,11 +82,8 @@
       <guid isPermaLink="false">55d659b3-15e3-4deb-b4c6-1dbeaf611419</guid>
       <pubDate>Fri, 27 Nov 2026 15:04:24 GMT</pubDate>
       <category>Daily Learning</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/55d659b3-15e3-4deb-b4c6-1dbeaf611419.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/55d659b3-15e3-4deb-b4c6-1dbeaf611419.png"/>
       <description>Pulling the lever would kill one person to save five, and the argument is whether causing a death is morally different from letting five die. A self-driving car would have to settle that argument in advance, in code.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/55d659b3-15e3-4deb-b4c6-1dbeaf611419.png" alt="Big Idea: The Trolley Problem — Daily Learning"/></p>
-<p>Pulling the lever would kill one person to save five, and the argument is whether causing a death is morally different from letting five die. A <a href="https://en.wikipedia.org/wiki/Trolley_problem">self-driving car</a> would have to settle that argument in advance, in code.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Pulling the lever would kill one person to save five, and the argument is whether causing a death is morally different from letting five die. A <a href="https://en.wikipedia.org/wiki/Trolley_problem">self-driving car</a> would have to settle that argument in advance, in code.</p>]]></content:encoded>
     </item>
     <item>
       <title>Big Idea: Braess&#x27;s Paradox — Daily Learning</title>
