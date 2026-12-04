@@ -5,8 +5,20 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 23:57:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:01:05 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Statistics: Calibration — Daily Learning</title>
+      <link>https://r-statistics.co/Calibrating-Predicted-Probabilities.html</link>
+      <guid isPermaLink="false">c083808a-34f1-4033-a63b-e539cd290b33</guid>
+      <pubDate>Fri, 04 Dec 2026 15:03:20 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c083808a-34f1-4033-a63b-e539cd290b33.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c083808a-34f1-4033-a63b-e539cd290b33.png"/>
+      <description>A forecast is well-calibrated when its stated probabilities match how often things actually happen: if a weather app says 70% chance of rain on 100 days, it should rain on about 70 of them, and rain on only 40 means the forecast was overconfident. Say a bettor calls themselves “80% sure”: they should win about 8 times out of 10, and winning only 5 means the confidence was miscalibrated and the…</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c083808a-34f1-4033-a63b-e539cd290b33.png" alt="Statistics: Calibration — Daily Learning"/></p>
+<p>A forecast is <a href="https://r-statistics.co/Calibrating-Predicted-Probabilities.html">well-calibrated</a> when its stated probabilities match how often things actually happen: if a weather app says 70% chance of rain on 100 days, it should rain on about 70 of them, and rain on only 40 means the forecast was overconfident. Say a bettor calls themselves “80% sure”: they should win about 8 times out of 10, and winning only 5 means the confidence was <a href="https://ethancolesports.com/articles/brier-score-log-loss-betting/">miscalibrated</a> and the bankroll pays for it.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Statistics: Expected Value of Information — Daily Learning</title>
       <link>https://www.cs.ubc.ca/~poole/aibook/2e/html2e/ArtInt2e.Ch9.S4.html</link>
