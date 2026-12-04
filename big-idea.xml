@@ -5,8 +5,17 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Big Idea — the daily thought experiments, paradoxes, and named ideas from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 23:57:57 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:01:05 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/big-idea.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Big Idea: The Sorites Paradox — Daily Learning</title>
+      <link>https://plato.stanford.edu/archIves/fall1997/entries/sorites-paradox/</link>
+      <guid isPermaLink="false">407cc833-a0f3-4678-ae7a-bc4154879099</guid>
+      <pubDate>Fri, 04 Dec 2026 15:24:46 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>One grain of sand is not a heap and a million grains clearly is, yet adding a single grain never seems to be the step that makes it one. The Stanford Encyclopedia entry first published in 1997 traces the Sorites paradox to Eubulides of Miletus in the 4th century BCE.</description>
+      <content:encoded><![CDATA[<p>One grain of sand is not a heap and a million grains clearly is, yet adding a single grain never seems to be the step that makes it one. The Stanford Encyclopedia entry first published in 1997 traces the <a href="https://plato.stanford.edu/archIves/fall1997/entries/sorites-paradox/">Sorites paradox</a> to Eubulides of Miletus in the 4th century BCE.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Big Idea: The Ship of Theseus — Daily Learning</title>
       <link>https://en.wikipedia.org/wiki/Ship_of_Theseus</link>
