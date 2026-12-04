@@ -5,8 +5,152 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 23:57:57 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:01:05 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>A test that could show gravity is quantum</title>
+      <link>https://phys.org/news/2026-12-gravity-flipped-quantum-realm.html</link>
+      <guid isPermaLink="false">d54d295a-b45f-4da3-8e70-ef8030d10f60</guid>
+      <pubDate>Fri, 04 Dec 2026 15:32:28 GMT</pubDate>
+      <category>Quantum mechanics</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d54d295a-b45f-4da3-8e70-ef8030d10f60.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d54d295a-b45f-4da3-8e70-ef8030d10f60.jpg"/>
+      <description>A December 1 paper in Physical Review A says a source mass in spatial superposition could push a probe particle away, but only in runs kept by postselection. Averaged over all outcomes, gravity stays attractive.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d54d295a-b45f-4da3-8e70-ef8030d10f60.jpg" alt="A test that could show gravity is quantum"/></p>
+<p><a href="https://phys.org/news/2026-12-gravity-flipped-quantum-realm.html">A December 1 paper in Physical Review A</a> says a source mass in spatial superposition could push a probe particle away, but only in runs kept by postselection. Averaged over all outcomes, gravity stays attractive.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Weekly Music Update — December 4, 2026</title>
+      <link>https://music.apple.com/us/album/out-of-my-mind-single/6833936896?uo=4</link>
+      <guid isPermaLink="false">175d3af0-9c8f-41f8-b545-9fd5c87729d8</guid>
+      <pubDate>Fri, 04 Dec 2026 15:15:39 GMT</pubDate>
+      <category>Music</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/175d3af0-9c8f-41f8-b545-9fd5c87729d8.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/175d3af0-9c8f-41f8-b545-9fd5c87729d8.jpg"/>
+      <description>Kanye West released OUT OF MY MIND as a single on November 27, 2026. Apple Music lists it as a one-song single.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/175d3af0-9c8f-41f8-b545-9fd5c87729d8.jpg" alt="Weekly Music Update — December 4, 2026"/></p>
+<p>Kanye West released <a href="https://music.apple.com/us/album/out-of-my-mind-single/6833936896?uo=4">OUT OF MY MIND</a> as a single on November 27, 2026. Apple Music lists it as a one-song single.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Google to stop trusting ECDSA P-256 CA keys in Chrome on March 15, 2027</title>
+      <link>https://www.techmeme.com/261204/p15#a261204p15</link>
+      <guid isPermaLink="false">d155f1e0-f0b1-4b73-a4d5-02b529a4ca8b</guid>
+      <pubDate>Fri, 04 Dec 2026 15:12:38 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d155f1e0-f0b1-4b73-a4d5-02b529a4ca8b.webp" type="image/webp" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d155f1e0-f0b1-4b73-a4d5-02b529a4ca8b.webp"/>
+      <description>Websites whose certificates chain to a P-256 CA will need a new certificate to stay trusted by default in Chrome. Visitors to an affected site will then see a full-page interstitial in Chrome.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d155f1e0-f0b1-4b73-a4d5-02b529a4ca8b.webp" alt="Google to stop trusting ECDSA P-256 CA keys in Chrome on March 15, 2027"/></p>
+<p>Websites whose certificates chain to a P-256 CA <a href="https://www.techmeme.com/261204/p15#a261204p15">will need a new certificate</a> to stay trusted by default in Chrome. Visitors to an affected site will then see a full-page interstitial in Chrome.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Quantum Sprint — The Code</title>
+      <link>https://codenewsletter.ai/p/this-vision-model-beats-rivals-5x-its-size-in-airplane-mode</link>
+      <guid isPermaLink="false">c2c5b74b-60f3-4ecc-9114-31c2fda6a3c6</guid>
+      <pubDate>Fri, 04 Dec 2026 15:08:56 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c2c5b74b-60f3-4ecc-9114-31c2fda6a3c6.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c2c5b74b-60f3-4ecc-9114-31c2fda6a3c6.jpg"/>
+      <description>From The Code (Dec 4, 2026) Quantum Sprint: The NSA&#x27;s post-quantum advisory has one major company dropping other work. Coinbase&#x27;s CEO shared his internal memo, a rare look at how engineering teams reprioritize overnight (1.7K bookmarks).</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c2c5b74b-60f3-4ecc-9114-31c2fda6a3c6.jpg" alt="Quantum Sprint — The Code"/></p>
+<p>From <a href="https://codenewsletter.ai/p/this-vision-model-beats-rivals-5x-its-size-in-airplane-mode">The Code (Dec 4, 2026)</a><br/>Quantum Sprint: The NSA&#x27;s post-quantum advisory has one major company dropping other work. Coinbase&#x27;s CEO shared <a href="https://archive.codenewsletter.ai/2128548577576104301">his internal memo</a>, a rare look at how engineering teams reprioritize overnight (1.7K bookmarks).</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Senate Pitch — The Code</title>
+      <link>https://codenewsletter.ai/p/this-vision-model-beats-rivals-5x-its-size-in-airplane-mode</link>
+      <guid isPermaLink="false">c337a4b8-2b7e-4c28-9c73-3f493f0d70ec</guid>
+      <pubDate>Fri, 04 Dec 2026 15:08:36 GMT</pubDate>
+      <category>Tech news</category>
+      <description>From The Code (Dec 4, 2026), Senate Pitch: Nvidia CEO Jensen Huang testified before the U.S. Senate this week. He argued open models are the safest path for AI, flipping the usual closed-lab argument (8.1K likes).</description>
+      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/this-vision-model-beats-rivals-5x-its-size-in-airplane-mode">The Code (Dec 4, 2026)</a>, Senate Pitch: Nvidia CEO Jensen Huang testified before the U.S. Senate this week. He argued open models are the safest path for AI, flipping the usual <a href="https://archive.codenewsletter.ai/2128537340813467805">closed-lab argument</a> (8.1K likes).</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Being Against Handoverism — LessWrong</title>
+      <link>https://www.lesswrong.com/posts/2iqyaPQgH7CHXmf5Z/being-against-handoverism</link>
+      <guid isPermaLink="false">e35db98d-a6a2-49cb-b434-c632ed632737</guid>
+      <pubDate>Fri, 04 Dec 2026 15:08:10 GMT</pubDate>
+      <category>AI philosophy</category>
+      <description>In Zvi&#x27;s essay, handoverism is letting AIs take charge, for the right reasons. He concludes the only plan that is not handoverism is not building superintelligent AIs in the first place.</description>
+      <content:encoded><![CDATA[<p>In Zvi&#x27;s <a href="https://www.lesswrong.com/posts/2iqyaPQgH7CHXmf5Z/being-against-handoverism">essay</a>, handoverism is letting AIs take charge, for the right reasons. He concludes the only plan that is not handoverism is not building superintelligent AIs in the first place.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Real Americans On AI — Astral Codex Ten</title>
+      <link>https://www.astralcodexten.com/p/real-americans-on-ai</link>
+      <guid isPermaLink="false">73283713-89ba-48f6-ba6e-f125ee5ed3bd</guid>
+      <pubDate>Fri, 04 Dec 2026 15:03:40 GMT</pubDate>
+      <category>AI philosophy</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/73283713-89ba-48f6-ba6e-f125ee5ed3bd.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/73283713-89ba-48f6-ba6e-f125ee5ed3bd.jpg"/>
+      <description>Scott Alexander satirizes how every AI faction claims “Real Americans” hate the rest. His deeper point is that liberal society was deliberately designed to leave room to do unpopular things.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/73283713-89ba-48f6-ba6e-f125ee5ed3bd.jpg" alt="Real Americans On AI — Astral Codex Ten"/></p>
+<p>Scott Alexander <a href="https://www.astralcodexten.com/p/real-americans-on-ai">satirizes how every AI faction claims “Real Americans” hate the rest</a>. His deeper point is that liberal society was deliberately designed to leave room to do unpopular things.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Solidigm drops its $45B New York NAND fab plan</title>
+      <link>https://www.techmeme.com/261204/p14#a261204p14</link>
+      <guid isPermaLink="false">8d36459b-2cf7-4182-aafb-07e533103f09</guid>
+      <pubDate>Fri, 04 Dec 2026 15:02:53 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8d36459b-2cf7-4182-aafb-07e533103f09.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8d36459b-2cf7-4182-aafb-07e533103f09.jpg"/>
+      <description>Governor Kathy Hochul&#x27;s office confirmed that Solidigm, SK Hynix&#x27;s US subsidiary, has dropped its plan to build a NAND flash memory chip factory in upstate New York. Washington has held up the export licenses SK Hynix sought for equipment for its factory in Dalian, China.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8d36459b-2cf7-4182-aafb-07e533103f09.jpg" alt="Solidigm drops its $45B New York NAND fab plan"/></p>
+<p>Governor Kathy Hochul&#x27;s office confirmed that Solidigm, SK Hynix&#x27;s US subsidiary, has <a href="https://www.techmeme.com/261204/p14#a261204p14">dropped its plan</a> to build a NAND flash memory chip factory in upstate New York. Washington has held up the export licenses SK Hynix sought for equipment for its factory in Dalian, China.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>New chip rules stall AI data-center loans in Asia</title>
+      <link>https://www.techmeme.com/261204/p13#a261204p13</link>
+      <guid isPermaLink="false">651fa824-071a-4dd0-ac45-fa604d1f6219</guid>
+      <pubDate>Fri, 04 Dec 2026 15:02:09 GMT</pubDate>
+      <category>Tech news</category>
+      <description>Washington&#x27;s new chip export controls are stalling loan syndication for AI data centers in Asia, as banks wait on licences borrowers may not get. The rules took effect November 19 for certain advanced chips bound for Indonesia, Malaysia, Singapore, Thailand and Brazil.</description>
+      <content:encoded><![CDATA[<p>Washington&#x27;s <a href="https://www.techmeme.com/261204/p13#a261204p13">new chip export controls</a> are stalling loan syndication for AI data centers in Asia, as banks wait on licences borrowers may not get. The rules took effect November 19 for certain advanced chips bound for Indonesia, Malaysia, Singapore, Thailand and Brazil.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The &quot;Project Of Software&quot; Has Always Been Complete — Astral Codex Ten</title>
+      <link>https://www.astralcodexten.com/p/the-project-of-software-has-always</link>
+      <guid isPermaLink="false">d9eeb35b-0ce8-4f10-b130-8ac42243ea8c</guid>
+      <pubDate>Fri, 04 Dec 2026 15:02:03 GMT</pubDate>
+      <category>Thought-provoking ideas</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d9eeb35b-0ce8-4f10-b130-8ac42243ea8c.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d9eeb35b-0ce8-4f10-b130-8ac42243ea8c.jpg"/>
+      <description>Scott Alexander argues that vibe-coding&#x27;s real payoff is software built for one person, like his wife&#x27;s cooking app for her exact brand of ADHD. Genuinely new software only arrives when other technologies make it possible, and Facebook needed Web 2.0.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d9eeb35b-0ce8-4f10-b130-8ac42243ea8c.jpg" alt="The &quot;Project Of Software&quot; Has Always Been Complete — Astral Codex Ten"/></p>
+<p><a href="https://www.astralcodexten.com/p/the-project-of-software-has-always">Scott Alexander argues</a> that vibe-coding&#x27;s real payoff is software built for one person, like his wife&#x27;s cooking app for her exact brand of ADHD. Genuinely new software only arrives when other technologies make it possible, and Facebook needed Web 2.0.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Kang Wei had deeper MSS ties than Alice Huang, US officials say</title>
+      <link>https://www.techmeme.com/261204/p12#a261204p12</link>
+      <guid isPermaLink="false">fa42a61b-39e6-4079-b92b-8182b6347c83</guid>
+      <pubDate>Fri, 04 Dec 2026 15:01:29 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fa42a61b-39e6-4079-b92b-8182b6347c83.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fa42a61b-39e6-4079-b92b-8182b6347c83.jpg"/>
+      <description>1,000,000 people lost almost $2 billion in the Phicomm router scheme. Earlier this year, police in China detained Kang, according to three people familiar with the incident.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fa42a61b-39e6-4079-b92b-8182b6347c83.jpg" alt="Kang Wei had deeper MSS ties than Alice Huang, US officials say"/></p>
+<p>1,000,000 people lost almost $2 billion in the <a href="https://www.techmeme.com/261204/p12#a261204p12">Phicomm router scheme</a>. Earlier this year, police in China detained Kang, according to three people familiar with the incident.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>King Charles and AI leaders unveil Dumfries House Principles</title>
+      <link>https://www.techmeme.com/261204/p16#a261204p16</link>
+      <guid isPermaLink="false">8873b74d-1349-414b-a682-4b4b3cf60ee6</guid>
+      <pubDate>Fri, 04 Dec 2026 15:01:28 GMT</pubDate>
+      <category>Tech news</category>
+      <description>The 10 principles are voluntary guidance for responsible AI development. They were unveiled at Buckingham Palace on Friday, after talks at Dumfries House in September.</description>
+      <content:encoded><![CDATA[<p>The 10 principles are voluntary guidance for responsible AI development. They were <a href="https://www.techmeme.com/261204/p16#a261204p16">unveiled at Buckingham Palace on Friday</a>, after talks at Dumfries House in September.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>2 Chainz and Statik Selektah drop P.O.L.O. album</title>
+      <link>https://hip-hopvibe.com/audio/stream-2-chainz-playaz-only-live-once/</link>
+      <guid isPermaLink="false">716fff14-4660-486e-ae55-a9c57f92dae7</guid>
+      <pubDate>Fri, 04 Dec 2026 10:36:02 GMT</pubDate>
+      <category>Hip hop</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/716fff14-4660-486e-ae55-a9c57f92dae7.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/716fff14-4660-486e-ae55-a9c57f92dae7.png"/>
+      <description>Playaz Only Live Once is out today, an 18-track album with Statik Selektah producing every song. Mary J. Blige, T.I. and Erykah Badu lead a guest list that spans generations of R&amp;B and rap.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/716fff14-4660-486e-ae55-a9c57f92dae7.png" alt="2 Chainz and Statik Selektah drop P.O.L.O. album"/></p>
+<p><a href="https://hip-hopvibe.com/audio/stream-2-chainz-playaz-only-live-once/">Playaz Only Live Once</a> is out today, an 18-track album with Statik Selektah producing every song. Mary J. Blige, T.I. and Erykah Badu lead a guest list that spans generations of R&amp;B and rap.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Commander gets its own update on December 14</title>
       <link>https://mtginsider.com/mtg-commander-update-december-14-2026/</link>
@@ -1230,129 +1374,6 @@
       <description>Techmeme reports that Huawei chief Ren Zhengfei credits American restrictions with pushing China toward technological self-reliance. Its Ascend processors are China&#x27;s primary alternative to Nvidia&#x27;s advanced AI chips, but they are projected to lag Nvidia&#x27;s computing power for several years.</description>
       <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c18730e6-6238-4d5a-b161-08d2d8c3f065.jpg" alt="US curbs pushed Huawei toward self-reliance: Techmeme"/></p>
 <p><a href="https://www.techmeme.com/261127/p7#a261127p7">Techmeme</a> reports that Huawei chief Ren Zhengfei credits American restrictions with pushing China toward technological self-reliance. Its Ascend processors are China&#x27;s primary alternative to Nvidia&#x27;s advanced AI chips, but they are projected to lag Nvidia&#x27;s computing power for several years.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Restricted Blackwell rack installed at Shanghai data center</title>
-      <link>https://www.techmeme.com/261127/p6#a261127p6</link>
-      <guid isPermaLink="false">fa0bee7f-08a1-4f00-8747-95386229b1cd</guid>
-      <pubDate>Fri, 27 Nov 2026 15:02:27 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Chinese loan filings identified by serial number place a GB300 NVL72 rack at Shanghai&#x27;s Yangtze River Delta Project data center. The filings do not show how the rack reached China, and Bloomberg said it has no evidence that Megaspeed itself sent equipment to the site.</description>
-      <content:encoded><![CDATA[<p><a href="https://www.techmeme.com/261127/p6#a261127p6">Chinese loan filings</a> identified by serial number place a GB300 NVL72 rack at Shanghai&#x27;s Yangtze River Delta Project data center. The filings do not show how the rack reached China, and Bloomberg said it has no evidence that Megaspeed itself sent equipment to the site.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Freddie Gibbs teams with The Purist for Face Of Death</title>
-      <link>https://www.hotnewhiphop.com/1017149-hip-hop-albums-songs-dropping-tonight-november-27-2026</link>
-      <guid isPermaLink="false">3219efc5-ef2b-400c-af19-d2e8eff541fa</guid>
-      <pubDate>Fri, 27 Nov 2026 10:36:47 GMT</pubDate>
-      <category>Hip hop</category>
-      <description>Face Of Death is on tonight&#x27;s hip-hop drop list for November 27. Hip-hop is taking a backseat this Thanksgiving weekend after last Friday&#x27;s packed slate.</description>
-      <content:encoded><![CDATA[<p><a href="https://www.hotnewhiphop.com/1017149-hip-hop-albums-songs-dropping-tonight-november-27-2026">Face Of Death</a> is on tonight&#x27;s hip-hop drop list for November 27. Hip-hop is taking a backseat this Thanksgiving weekend after last Friday&#x27;s packed slate.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Unreviewed Stanford quantum-gravity preprint built with GPT-6 Astra</title>
-      <link>https://mlq.ai/news/stanford-physicist-proposes-a-quantum-gravity-theory-built-with-gpt-6-astra/</link>
-      <guid isPermaLink="false">8344bcb2-b5af-429a-8f6a-954a44786a58</guid>
-      <pubDate>Thu, 26 Nov 2026 23:33:18 GMT</pubDate>
-      <category>Quantum mechanics</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8344bcb2-b5af-429a-8f6a-954a44786a58.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8344bcb2-b5af-429a-8f6a-954a44786a58.jpg"/>
-      <description>Venkatesa Chandrasekaran of Stanford posted a preprint to arXiv on Nov 25 proposing a background-independent quantization of vacuum general relativity from intersecting null cones. Its acknowledgements say several calculations and proofs were developed through months of back-and-forth with OpenAI&#x27;s GPT-6 Astra, amounting to about 400 million tokens.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8344bcb2-b5af-429a-8f6a-954a44786a58.jpg" alt="Unreviewed Stanford quantum-gravity preprint built with GPT-6 Astra"/></p>
-<p>Venkatesa Chandrasekaran of Stanford <a href="https://mlq.ai/news/stanford-physicist-proposes-a-quantum-gravity-theory-built-with-gpt-6-astra/">posted a preprint to arXiv on Nov 25</a> proposing a background-independent quantization of vacuum general relativity from intersecting null cones. Its acknowledgements say several calculations and proofs were developed through months of back-and-forth with OpenAI&#x27;s GPT-6 Astra, amounting to about 400 million tokens.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>47 months for impersonating N3on with AI</title>
-      <link>https://www.techmeme.com/261126/p25#a261126p25</link>
-      <guid isPermaLink="false">504f9896-2517-466b-a6b8-c5b6f68ca02d</guid>
-      <pubDate>Thu, 26 Nov 2026 23:00:20 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/504f9896-2517-466b-a6b8-c5b6f68ca02d.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/504f9896-2517-466b-a6b8-c5b6f68ca02d.png"/>
-      <description>Judge Melissa Damian sentenced David Anthony Sanchez, 36, of Port St. Lucie, Florida, to 47 months in federal prison. He posed as Kick streamer N3on with fake accounts and an AI-generated voice recording, persuading a memecoin project&#x27;s organizers to send about $260,000 in cryptocurrency to accounts he controlled, as Techmeme reports.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/504f9896-2517-466b-a6b8-c5b6f68ca02d.png" alt="47 months for impersonating N3on with AI"/></p>
-<p>Judge Melissa Damian sentenced David Anthony Sanchez, 36, of Port St. Lucie, Florida, to 47 months in federal prison. He posed as Kick streamer N3on with fake accounts and an AI-generated voice recording, persuading a memecoin project&#x27;s organizers to send about $260,000 in cryptocurrency to accounts he controlled, as <a href="https://www.techmeme.com/261126/p25#a261126p25">Techmeme reports</a>.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Binance lifts withdrawal suspension after $6.3B hack</title>
-      <link>https://www.techmeme.com/261126/p24#a261126p24</link>
-      <guid isPermaLink="false">5503dd1c-f1e5-4188-98a5-e97f0bdcb5ad</guid>
-      <pubDate>Thu, 26 Nov 2026 23:00:19 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5503dd1c-f1e5-4188-98a5-e97f0bdcb5ad.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5503dd1c-f1e5-4188-98a5-e97f0bdcb5ad.jpg"/>
-      <description>Binance said Thursday its withdrawal recovery work is complete and it has fully lifted the suspension. A small number of networks remain temporarily paused for maintenance or planned upgrades, separate from the completed recovery work.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5503dd1c-f1e5-4188-98a5-e97f0bdcb5ad.jpg" alt="Binance lifts withdrawal suspension after $6.3B hack"/></p>
-<p>Binance said Thursday its withdrawal recovery work is complete and it has <a href="https://www.techmeme.com/261126/p24#a261126p24">fully lifted the suspension</a>. A small number of networks remain temporarily paused for maintenance or planned upgrades, separate from the completed recovery work.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>SAP weighs cutting at least 10,000 jobs in AI overhaul</title>
-      <link>https://www.techmeme.com/261126/p22#a261126p22</link>
-      <guid isPermaLink="false">51cce8d4-ed32-4089-9aea-0bd8b4c290f8</guid>
-      <pubDate>Thu, 26 Nov 2026 22:59:25 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/51cce8d4-ed32-4089-9aea-0bd8b4c290f8.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/51cce8d4-ed32-4089-9aea-0bd8b4c290f8.jpg"/>
-      <description>SAP is preparing a plan to reshape its software business for the AI era, with product and engineering and sales in particular focus. The total has not been finalized and might still change after labor negotiations.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/51cce8d4-ed32-4089-9aea-0bd8b4c290f8.jpg" alt="SAP weighs cutting at least 10,000 jobs in AI overhaul"/></p>
-<p>SAP is <a href="https://www.techmeme.com/261126/p22#a261126p22">preparing a plan</a> to reshape its software business for the AI era, with product and engineering and sales in particular focus. The total has not been finalized and might still change after labor negotiations.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Pentagon contractor drew blueprints for a Nevada UFO vault</title>
-      <link>https://foxnews.com/us/secret-pentagon-ufo-hunt-drew-blueprints-hidden-nevada-bunker-store-exotic-materials</link>
-      <guid isPermaLink="false">4cf26e89-8146-46d4-a41e-f3dfe3300ff7</guid>
-      <pubDate>Thu, 26 Nov 2026 22:36:17 GMT</pubDate>
-      <category>High strangeness</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4cf26e89-8146-46d4-a41e-f3dfe3300ff7.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4cf26e89-8146-46d4-a41e-f3dfe3300ff7.jpg"/>
-      <description>The declassified files show a Pentagon contractor drew up plans for a 5,000-square-foot vault beneath Nevada to hold recovered hardware and biological samples. The DIA later refused to lock the program behind top-secret rules.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4cf26e89-8146-46d4-a41e-f3dfe3300ff7.jpg" alt="Pentagon contractor drew blueprints for a Nevada UFO vault"/></p>
-<p><a href="https://foxnews.com/us/secret-pentagon-ufo-hunt-drew-blueprints-hidden-nevada-bunker-store-exotic-materials">The declassified files</a> show a Pentagon contractor drew up plans for a 5,000-square-foot vault beneath Nevada to hold recovered hardware and biological samples. The DIA later refused to lock the program behind top-secret rules.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Ye&#x27;s &quot;Out of My Mind&quot; drops Friday</title>
-      <link>https://hiphop.ninja/article/kanye-west-s-new-single-out-of-my-mind-is-listed-on-spotify-and-drops-tomorrow-1107</link>
-      <guid isPermaLink="false">105a2902-6a11-40a9-9d68-d18f8379e153</guid>
-      <pubDate>Thu, 26 Nov 2026 15:40:12 GMT</pubDate>
-      <category>Hip hop</category>
-      <description>Ye&#x27;s single &quot;Out of My Mind&quot; is listed on Spotify as a 1:46 one-track single releasing Fri November 27, 2026. It was first previewed at the Yeezy Season 01 runway show, with a jungle-flavoured snippet.</description>
-      <content:encoded><![CDATA[<p>Ye&#x27;s single <a href="https://hiphop.ninja/article/kanye-west-s-new-single-out-of-my-mind-is-listed-on-spotify-and-drops-tomorrow-1107">&quot;Out of My Mind&quot;</a> is listed on Spotify as a 1:46 one-track single releasing Fri November 27, 2026. It was first previewed at the Yeezy Season 01 runway show, with a jungle-flavoured snippet.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>The crypto bombshells no lab has shown</title>
-      <link>https://scottaaronson.blog/?p=10379</link>
-      <guid isPermaLink="false">7494fa2e-b577-44d1-a934-36465092b9e2</guid>
-      <pubDate>Thu, 26 Nov 2026 15:02:35 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Scott Aaronson says he is virtually certain, from multiple reliable sources, that AI labs are sitting on one or more bombshells that will break currently deployed cryptosystems. Until he sees details or hears directly from someone at a lab, he says he is much, much less confident about what those bombshells actually are.</description>
-      <content:encoded><![CDATA[<p><a href="https://scottaaronson.blog/?p=10379">Scott Aaronson</a> says he is virtually certain, from multiple reliable sources, that AI labs are sitting on one or more bombshells that will break currently deployed cryptosystems. Until he sees details or hears directly from someone at a lab, he says he is much, much less confident about what those bombshells actually are.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>How to migrate a production codebase with AI (by Anthropic) — The Code</title>
-      <link>https://codenewsletter.ai/p/karpathy-turns-us-public-data-into-a-civ-game</link>
-      <guid isPermaLink="false">da567abf-0f68-4024-8443-acfef1c99372</guid>
-      <pubDate>Thu, 26 Nov 2026 15:02:28 GMT</pubDate>
-      <category>Coding</category>
-      <description>From The Code (Nov 26, 2026), How to migrate a production codebase with AI (by Anthropic): Learn how the team used Claude to rewrite its Python API in Rust, build verification loops, and test against live traffic without downtime or pausing feature development. The migration cut CPU about 70% per request.</description>
-      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/karpathy-turns-us-public-data-into-a-civ-game">The Code (Nov 26, 2026)</a>, <a href="https://www.anthropic.com/research/migrating-api-to-rust">How to migrate a production codebase with AI (by Anthropic)</a>: Learn how the team used Claude to rewrite its Python API in Rust, build verification loops, and test against live traffic without downtime or pausing feature development. The migration cut CPU about 70% per request.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Texas resumes data-center permits for SpaceX&#x27;s $24B plant</title>
-      <link>https://www.ft.com/content/e0a1bf7a-7c28-4a20-8ca8-86dc7d5097b3</link>
-      <guid isPermaLink="false">c8d92e3b-6bf5-437b-a1b7-9a692a6c691b</guid>
-      <pubDate>Thu, 26 Nov 2026 15:02:14 GMT</pubDate>
-      <category>Tech news</category>
-      <description>On November 16, Texas resumed its normal data-center permit review. The first permit appears to have gone to SpaceX&#x27;s $24 billion gas-fired plant at Starbase, ahead of Gina Hinojosa taking office in January.</description>
-      <content:encoded><![CDATA[<p>On November 16, Texas <a href="https://www.ft.com/content/e0a1bf7a-7c28-4a20-8ca8-86dc7d5097b3">resumed its normal data-center permit review</a>. The first permit appears to have gone to SpaceX&#x27;s $24 billion gas-fired plant at Starbase, ahead of Gina Hinojosa taking office in January.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Musk doubles pledge: two SpaceX shares for every US child</title>
-      <link>https://www.bloomberg.com/news/articles/2026-11-26/musk-says-every-us-kid-to-get-two-spacex-shares-doubling-pledge</link>
-      <guid isPermaLink="false">f601e637-c92d-4867-aa94-3d0f53eac07a</guid>
-      <pubDate>Thu, 26 Nov 2026 15:01:54 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Elon Musk said on Wednesday that every child in America will receive two SpaceX shares, one from the company and one from him personally. The gift is worth roughly $18.4 billion in total.</description>
-      <content:encoded><![CDATA[<p>Elon Musk said on Wednesday that every child in America will receive <a href="https://www.bloomberg.com/news/articles/2026-11-26/musk-says-every-us-kid-to-get-two-spacex-shares-doubling-pledge">two SpaceX shares</a>, one from the company and one from him personally. The gift is worth roughly $18.4 billion in total.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
