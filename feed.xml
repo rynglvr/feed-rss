@@ -5,8 +5,80 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 16:01:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:58:49 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Room-temperature entanglement lasts about 100 times longer</title>
+      <link>https://www.physics.purdue.edu/news/2026/room-temperature-spooky-action-may-lead-to-more-efficient-quantum-sensors.html</link>
+      <guid isPermaLink="false">bfdc9b05-e2c6-4c11-bfb7-668b6cb6e023</guid>
+      <pubDate>Fri, 04 Dec 2026 23:41:39 GMT</pubDate>
+      <category>Quantum mechanics</category>
+      <description>Purdue researchers entangled a single electron spin with a single carbon-13 nuclear spin in hexagonal boron nitride at room temperature, forming maximally entangled Bell states. Dynamical decoupling stretched the electron-spin coherence from about 148 nanoseconds to 38 microseconds.</description>
+      <content:encoded><![CDATA[<p><a href="https://www.physics.purdue.edu/news/2026/room-temperature-spooky-action-may-lead-to-more-efficient-quantum-sensors.html">Purdue researchers</a> entangled a single electron spin with a single carbon-13 nuclear spin in hexagonal boron nitride at room temperature, forming maximally entangled Bell states. Dynamical decoupling stretched the electron-spin coherence from about 148 nanoseconds to 38 microseconds.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>TSMC&#x27;s Arizona total stays at $265 billion</title>
+      <link>https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html</link>
+      <guid isPermaLink="false">09b6fd0d-fb2d-422c-adf2-de783344f711</guid>
+      <pubDate>Fri, 04 Dec 2026 23:06:06 GMT</pubDate>
+      <category>Tech news</category>
+      <description>TSMC chief C.C. Wei announced another $100 billion for its Phoenix campus at Friday&#x27;s groundbreaking for the fifth phase. The Arizona Republic later reported the company said it was not adding to its July investment.</description>
+      <content:encoded><![CDATA[<p>TSMC chief C.C. Wei <a href="https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html">announced another $100 billion</a> for its Phoenix campus at Friday&#x27;s groundbreaking for the fifth phase. The Arizona Republic later reported the company said it was not adding to its July investment.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>YouTube cuts off subscription royalties for AI-made music — Techmeme</title>
+      <link>https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2</link>
+      <guid isPermaLink="false">2aef4c4f-2a74-4649-89f2-3456cf3f7a83</guid>
+      <pubDate>Fri, 04 Dec 2026 23:02:16 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2aef4c4f-2a74-4649-89f2-3456cf3f7a83.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2aef4c4f-2a74-4649-89f2-3456cf3f7a83.jpg"/>
+      <description>YouTube is cutting fully AI-generated tracks out of its subscription royalty pools, so that money goes to human artists instead. Human-assisted tracks stay eligible, as do traditional recordings.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2aef4c4f-2a74-4649-89f2-3456cf3f7a83.jpg" alt="YouTube cuts off subscription royalties for AI-made music — Techmeme"/></p>
+<p>YouTube is <a href="https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2">cutting fully AI-generated tracks out of its subscription royalty pools</a>, so that money goes to human artists instead. Human-assisted tracks stay eligible, as do traditional recordings.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Huang to testify behind closed doors Dec. 10</title>
+      <link>https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html</link>
+      <guid isPermaLink="false">d9133c7a-c920-4314-905b-182406490a47</guid>
+      <pubDate>Fri, 04 Dec 2026 23:02:03 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d9133c7a-c920-4314-905b-182406490a47.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d9133c7a-c920-4314-905b-182406490a47.jpg"/>
+      <description>The House Intelligence Committee said Nvidia CEO Jensen Huang will appear at a classified hearing on December 10. The session follows mounting questions over Nvidia chips that reached China despite US export restrictions.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d9133c7a-c920-4314-905b-182406490a47.jpg" alt="Huang to testify behind closed doors Dec. 10"/></p>
+<p>The House Intelligence Committee said Nvidia CEO Jensen Huang will appear at a <a href="https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html">classified hearing on December 10</a>. The session follows mounting questions over Nvidia chips that reached China despite US export restrictions.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Nvidia misses 10-Q deadline over &#x27;material weaknesses&#x27;</title>
+      <link>https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?st=WcNT8a</link>
+      <guid isPermaLink="false">47bec3e5-6686-4a9b-a637-f34b548f4f69</guid>
+      <pubDate>Fri, 04 Dec 2026 23:01:18 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/47bec3e5-6686-4a9b-a637-f34b548f4f69.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/47bec3e5-6686-4a9b-a637-f34b548f4f69.jpg"/>
+      <description>Colette Kress told investors on November 17 that Nvidia planned to file its quarterly report in the coming weeks. The company said it intends to file within the five-calendar-day extension, through December 9, 2026.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/47bec3e5-6686-4a9b-a637-f34b548f4f69.jpg" alt="Nvidia misses 10-Q deadline over &#x27;material weaknesses&#x27;"/></p>
+<p>Colette Kress told investors on November 17 that Nvidia planned to file its quarterly report in the coming weeks. <a href="https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?st=WcNT8a">The company said</a> it intends to file within the five-calendar-day extension, through December 9, 2026.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>China-linked hackers most likely used Artex in CIA, FBI intrusions</title>
+      <link>https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html?unlocked_article_code=1.VVE.F9A1.uDTis9Mj9gtK&amp;smid=url-share</link>
+      <guid isPermaLink="false">5985ab41-e4e7-45f1-9ceb-49ecb675f98e</guid>
+      <pubDate>Fri, 04 Dec 2026 22:59:35 GMT</pubDate>
+      <category>Tech news</category>
+      <description>U.S. officials cited by the New York Times believe China-affiliated hackers using the AI tool Artex are most likely responsible for recent intrusions into U.S. government systems, including at the CIA, the FBI, and the Agriculture Department. The FBI said some Artex intrusions moved from initial targeting to privileged access in under three hours.</description>
+      <content:encoded><![CDATA[<p>U.S. officials cited by <a href="https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html?unlocked_article_code=1.VVE.F9A1.uDTis9Mj9gtK&amp;smid=url-share">the New York Times</a> believe China-affiliated hackers using the AI tool Artex are most likely responsible for recent intrusions into U.S. government systems, including at the CIA, the FBI, and the Agriculture Department. The FBI said some Artex intrusions moved from initial targeting to privileged access in under three hours.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Lawmakers seek six UFO reports absent from Pentagon releases</title>
+      <link>https://thedarkives.org/news/story/lawmakers-seek-answers-over-six-ufo-reports-absent-from-pentagon-releases</link>
+      <guid isPermaLink="false">05e033bb-8dc0-482e-8643-ddba396179d1</guid>
+      <pubDate>Fri, 04 Dec 2026 22:35:53 GMT</pubDate>
+      <category>High strangeness</category>
+      <description>Five House members gave the Defense Intelligence Agency until today, December 4, to account for six UFO reports missing from the Pentagon&#x27;s public index. The DIA already refused four of them in July 2025, citing its policy against sharing &quot;unfinished intelligence.&quot;</description>
+      <content:encoded><![CDATA[<p>Five House members gave the <a href="https://thedarkives.org/news/story/lawmakers-seek-answers-over-six-ufo-reports-absent-from-pentagon-releases">Defense Intelligence Agency until today, December 4</a>, to account for six UFO reports missing from the Pentagon&#x27;s public index. The DIA already refused four of them in July 2025, citing its policy against sharing &quot;unfinished intelligence.&quot;</p>]]></content:encoded>
+    </item>
     <item>
       <title>A test that could show gravity is quantum</title>
       <link>https://phys.org/news/2026-12-gravity-flipped-quantum-realm.html</link>
@@ -1300,11 +1372,8 @@
       <guid isPermaLink="false">90a7dc9d-0100-4d2b-94ad-e140e299a2df</guid>
       <pubDate>Fri, 27 Nov 2026 15:10:52 GMT</pubDate>
       <category>Coding</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/90a7dc9d-0100-4d2b-94ad-e140e299a2df.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/90a7dc9d-0100-4d2b-94ad-e140e299a2df.jpg"/>
       <description>From The Code (Nov 27, 2026), Next Skill: A Cognition engineer says 2027&#x27;s most effective engineers will define outcomes instead of writing tasks. His 8 principles show what that work looks like (3K bookmarks).</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/90a7dc9d-0100-4d2b-94ad-e140e299a2df.jpg" alt="Next Skill — The Code"/></p>
-<p>From <a href="https://codenewsletter.ai/p/cloudflare-adds-no-cost-email-sending-and-search-for-agents">The Code (Nov 27, 2026)</a>, Next Skill: A Cognition engineer says 2027&#x27;s most effective engineers will define outcomes instead of writing tasks. His <a href="https://archive.codenewsletter.ai/2125675259366195662">8 principles</a> show what that work looks like (3K bookmarks).</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/cloudflare-adds-no-cost-email-sending-and-search-for-agents">The Code (Nov 27, 2026)</a>, Next Skill: A Cognition engineer says 2027&#x27;s most effective engineers will define outcomes instead of writing tasks. His <a href="https://archive.codenewsletter.ai/2125675259366195662">8 principles</a> show what that work looks like (3K bookmarks).</p>]]></content:encoded>
     </item>
     <item>
       <title>Self-Fulfilling Prophecy — The Code</title>
@@ -1312,68 +1381,8 @@
       <guid isPermaLink="false">1f71b3d8-7d28-4e7c-914f-dee46e52d114</guid>
       <pubDate>Fri, 27 Nov 2026 15:06:04 GMT</pubDate>
       <category>Coding</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1f71b3d8-7d28-4e7c-914f-dee46e52d114.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1f71b3d8-7d28-4e7c-914f-dee46e52d114.jpg"/>
       <description>From The Code (Nov 27, 2026), a former OpenAI researcher says Anthropic&#x27;s deep belief that AGI is inevitable may be the thing making it so. His argument has a name for it, hyperstition, a belief acted on until it helps make itself real.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1f71b3d8-7d28-4e7c-914f-dee46e52d114.jpg" alt="Self-Fulfilling Prophecy — The Code"/></p>
-<p>From <a href="https://codenewsletter.ai/p/cloudflare-adds-no-cost-email-sending-and-search-for-agents">The Code (Nov 27, 2026)</a>, a former OpenAI researcher says Anthropic&#x27;s deep belief that AGI is inevitable may be the thing making it so. His <a href="https://archive.codenewsletter.ai/2125307759327682581">argument has a name for it</a>, hyperstition, a belief acted on until it helps make itself real.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Kansas City said no to a 20-story data center tower</title>
-      <link>https://www.techmeme.com/261127/p3#a261127p3</link>
-      <guid isPermaLink="false">751948da-c2f1-4dc2-8725-5a6577af4e5d</guid>
-      <pubDate>Fri, 27 Nov 2026 15:05:41 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/751948da-c2f1-4dc2-8725-5a6577af4e5d.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/751948da-c2f1-4dc2-8725-5a6577af4e5d.jpg"/>
-      <description>Developers are pitching tower-style data centers where land is scarce, with vertical building often the only option in places like Taiwan. Kansas City&#x27;s council voted unanimously on November 12 to reject a 20-story downtown tower.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/751948da-c2f1-4dc2-8725-5a6577af4e5d.jpg" alt="Kansas City said no to a 20-story data center tower"/></p>
-<p>Developers are pitching tower-style data centers where land is scarce, with <a href="https://www.techmeme.com/261127/p3#a261127p3">vertical building often the only option in places like Taiwan</a>. Kansas City&#x27;s council voted unanimously on November 12 to reject a 20-story downtown tower.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>A Basic Case Against Differentially Accelerating Conceptual Reasoning</title>
-      <link>https://www.lesswrong.com/posts/2EQ2y3eGqm952tAZ6/a-basic-case-against-differentially-accelerating-conceptual-1</link>
-      <guid isPermaLink="false">93965b35-dc0b-4f30-b5c3-1ac50caedecf</guid>
-      <pubDate>Fri, 27 Nov 2026 15:05:38 GMT</pubDate>
-      <category>AI safety</category>
-      <description>Current AIs stay safe largely because they are weak at conceptual reasoning, williawa argues in a new LessWrong post. Speeding that ability up would bring coherently misaligned, scheming agents sooner, relative to their other capabilities.</description>
-      <content:encoded><![CDATA[<p>Current AIs stay safe largely because they are weak at conceptual reasoning, williawa argues in <a href="https://www.lesswrong.com/posts/2EQ2y3eGqm952tAZ6/a-basic-case-against-differentially-accelerating-conceptual-1">a new LessWrong post</a>. Speeding that ability up would bring coherently misaligned, scheming agents sooner, relative to their other capabilities.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Meituan swings to a $285.1M Q3 profit</title>
-      <link>https://www.techmeme.com/261127/p5#a261127p5</link>
-      <guid isPermaLink="false">803ea0a0-6dc0-4aaa-b8f9-62c9c9044662</guid>
-      <pubDate>Fri, 27 Nov 2026 15:05:00 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/803ea0a0-6dc0-4aaa-b8f9-62c9c9044662.webp" type="image/webp" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/803ea0a0-6dc0-4aaa-b8f9-62c9c9044662.webp"/>
-      <description>Meituan&#x27;s third-quarter revenue reached about $17.3 billion, above estimates. It was the company&#x27;s second consecutive profitable quarter.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/803ea0a0-6dc0-4aaa-b8f9-62c9c9044662.webp" alt="Meituan swings to a $285.1M Q3 profit"/></p>
-<p><a href="https://www.techmeme.com/261127/p5#a261127p5">Meituan&#x27;s third-quarter revenue</a> reached about $17.3 billion, above estimates. It was the company&#x27;s second consecutive profitable quarter.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Sources: Air Force discovered a breach of Cloud One</title>
-      <link>https://www.techmeme.com/261127/p4#a261127p4</link>
-      <guid isPermaLink="false">6fa2aa91-5765-4df5-b67c-8b5eb5f44114</guid>
-      <pubDate>Fri, 27 Nov 2026 15:04:50 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/6fa2aa91-5765-4df5-b67c-8b5eb5f44114.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/6fa2aa91-5765-4df5-b67c-8b5eb5f44114.jpg"/>
-      <description>Hackers breached the Air Force&#x27;s Cloud One, three people familiar with the matter told Reuters, and the intrusion surfaced within the past month or so during work to upgrade the system. The intruders exploited a software vulnerability to reach the control plane, which one source likened to a universal remote for checking aircraft status and the movement of spare parts.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/6fa2aa91-5765-4df5-b67c-8b5eb5f44114.jpg" alt="Sources: Air Force discovered a breach of Cloud One"/></p>
-<p>Hackers breached the Air Force&#x27;s <a href="https://www.techmeme.com/261127/p4#a261127p4">Cloud One</a>, three people familiar with the matter told Reuters, and the intrusion surfaced within the past month or so during work to upgrade the system. The intruders exploited a software vulnerability to reach the control plane, which one source likened to a universal remote for checking aircraft status and the movement of spare parts.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>US curbs pushed Huawei toward self-reliance: Techmeme</title>
-      <link>https://www.techmeme.com/261127/p7#a261127p7</link>
-      <guid isPermaLink="false">c18730e6-6238-4d5a-b161-08d2d8c3f065</guid>
-      <pubDate>Fri, 27 Nov 2026 15:03:15 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c18730e6-6238-4d5a-b161-08d2d8c3f065.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c18730e6-6238-4d5a-b161-08d2d8c3f065.jpg"/>
-      <description>Techmeme reports that Huawei chief Ren Zhengfei credits American restrictions with pushing China toward technological self-reliance. Its Ascend processors are China&#x27;s primary alternative to Nvidia&#x27;s advanced AI chips, but they are projected to lag Nvidia&#x27;s computing power for several years.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c18730e6-6238-4d5a-b161-08d2d8c3f065.jpg" alt="US curbs pushed Huawei toward self-reliance: Techmeme"/></p>
-<p><a href="https://www.techmeme.com/261127/p7#a261127p7">Techmeme</a> reports that Huawei chief Ren Zhengfei credits American restrictions with pushing China toward technological self-reliance. Its Ascend processors are China&#x27;s primary alternative to Nvidia&#x27;s advanced AI chips, but they are projected to lag Nvidia&#x27;s computing power for several years.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/cloudflare-adds-no-cost-email-sending-and-search-for-agents">The Code (Nov 27, 2026)</a>, a former OpenAI researcher says Anthropic&#x27;s deep belief that AGI is inevitable may be the thing making it so. His <a href="https://archive.codenewsletter.ai/2125307759327682581">argument has a name for it</a>, hyperstition, a belief acted on until it helps make itself real.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
