@@ -5,8 +5,20 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Big Idea — the daily thought experiments, paradoxes, and named ideas from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 23:58:49 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:59:54 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/big-idea.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Big Idea: The Doomsday Argument — Daily Learning</title>
+      <link>https://www.prb.org/news/how-many-people-have-ever-lived-on-earth/</link>
+      <guid isPermaLink="false">f264f4ae-bc46-45fe-a70c-07c04bd320e0</guid>
+      <pubDate>Sat, 05 Dec 2026 15:07:00 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f264f4ae-bc46-45fe-a70c-07c04bd320e0.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f264f4ae-bc46-45fe-a70c-07c04bd320e0.png"/>
+      <description>About 117 billion humans had ever been born by 2022, according to the Population Reference Bureau, and the Doomsday Argument reads your place in that count as a random draw from everyone who will ever live, which makes a total in the hundreds of billions far more plausible than trillions still to come. In Scientific American&#x27;s May 2026 account, the counter is the self-indication assumption, that…</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f264f4ae-bc46-45fe-a70c-07c04bd320e0.png" alt="Big Idea: The Doomsday Argument — Daily Learning"/></p>
+<p>About <a href="https://www.prb.org/news/how-many-people-have-ever-lived-on-earth/">117 billion humans had ever been born by 2022</a>, according to the Population Reference Bureau, and the <a href="https://en.wikipedia.org/wiki/Doomsday_argument">Doomsday Argument</a> reads your place in that count as a random draw from everyone who will ever live, which makes a total in the hundreds of billions far more plausible than trillions still to come. In <a href="https://www.scientificamerican.com/article/can-math-predict-the-end-of-humanity-inside-the-doomsday-argument/">Scientific American&#x27;s</a> May 2026 account, the counter is the self-indication assumption, that simply existing makes a universe with far more observers more likely, which can cancel the shift.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Big Idea: The Sorites Paradox — Daily Learning</title>
       <link>https://plato.stanford.edu/archIves/fall1997/entries/sorites-paradox/</link>
