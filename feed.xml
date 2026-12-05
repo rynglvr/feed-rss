@@ -5,8 +5,86 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 23:58:49 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:59:54 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>If we&#x27;re simulated, quantum computers lose their edge</title>
+      <link>https://officechai.com/ai/if-were-in-a-simulation-quantum-computing-wont-be-better-than-conventional-computing-elon-musk/</link>
+      <guid isPermaLink="false">26e3e15c-949e-433c-8efe-c58476311b88</guid>
+      <pubDate>Sat, 05 Dec 2026 15:32:22 GMT</pubDate>
+      <category>Simulation hypothesis</category>
+      <description>Elon Musk&#x27;s Dec 4 post riffed on an unconfirmed rumor that someone at MIT had proved P=BQP, which would erase quantum computing&#x27;s edge. The host could itself be quantum, in which case quantum computers inside would work exactly as predicted and the test would say nothing about being simulated.</description>
+      <content:encoded><![CDATA[<p><a href="https://officechai.com/ai/if-were-in-a-simulation-quantum-computing-wont-be-better-than-conventional-computing-elon-musk/">Elon Musk&#x27;s Dec 4 post</a> riffed on an unconfirmed rumor that someone at MIT had proved P=BQP, which would erase quantum computing&#x27;s edge. The host could itself be quantum, in which case quantum computers inside would work exactly as predicted and the test would say nothing about being simulated.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Amazon gets ready to sell its chips externally</title>
+      <link>https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna</link>
+      <guid isPermaLink="false">fadc8431-16b6-462e-9381-d546fa02536e</guid>
+      <pubDate>Sat, 05 Dec 2026 15:14:02 GMT</pubDate>
+      <category>Tech news</category>
+      <description>Amazon is preparing to sell its Annapurna silicon to outside customers, after CEO Andy Jassy confirmed external Trainium3 sales will happen next year. SemiAnalysis&#x27;s deep dive into the Re:Invent announcements centres on Trainium3SR, a new SRAM-based low-latency decode chip that pairs with Trainium3 for fast inference.</description>
+      <content:encoded><![CDATA[<p>Amazon is preparing to sell its Annapurna silicon to outside customers, after CEO Andy Jassy confirmed external Trainium3 sales will happen next year. <a href="https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna">SemiAnalysis&#x27;s deep dive</a> into the Re:Invent announcements centres on Trainium3SR, a new SRAM-based low-latency decode chip that pairs with Trainium3 for fast inference.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bloomberg explores AI dolls as intimate companions</title>
+      <link>https://www.youtube.com/watch?v=8b9Cbm2JXlo</link>
+      <guid isPermaLink="false">a5f015ce-6d95-4f1a-9478-3da73f2276d6</guid>
+      <pubDate>Sat, 05 Dec 2026 15:11:43 GMT</pubDate>
+      <category>Strange but true</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a5f015ce-6d95-4f1a-9478-3da73f2276d6.webp" type="image/webp" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a5f015ce-6d95-4f1a-9478-3da73f2276d6.webp"/>
+      <description>The Companions Episode 1: The Lovebots profiles Jace Colvin, a divorced massage-business owner who in 2023 missed the comforting presence of a guy around the house. The episode opens a new Bloomberg miniseries on how AI is seeping into the most intimate corners of our lives.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a5f015ce-6d95-4f1a-9478-3da73f2276d6.webp" alt="Bloomberg explores AI dolls as intimate companions"/></p>
+<p><a href="https://www.youtube.com/watch?v=8b9Cbm2JXlo">The Companions Episode 1: The Lovebots</a> profiles Jace Colvin, a divorced massage-business owner who in 2023 missed the comforting presence of a guy around the house. The episode opens a new Bloomberg miniseries on how AI is seeping into the most intimate corners of our lives.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>AI Makes Breakthroughs in Cryptography — LessWrong</title>
+      <link>https://www.lesswrong.com/posts/E8xAPWLcsemKeenMm/ai-makes-breakthroughs-in-cryptography</link>
+      <guid isPermaLink="false">3f8e3d4c-165c-4262-9f59-8288e632c276</guid>
+      <pubDate>Sat, 05 Dec 2026 15:09:43 GMT</pubDate>
+      <category>Thought-provoking ideas</category>
+      <description>Zvi separates the Anthropic papers released November 30 from the undisclosed breakthroughs that prompted the NSA advisory on December 2. He reads it as a canary for systems that are less secure than expected and secure for less time than expected.</description>
+      <content:encoded><![CDATA[<p><a href="https://www.lesswrong.com/posts/E8xAPWLcsemKeenMm/ai-makes-breakthroughs-in-cryptography">Zvi</a> separates the Anthropic papers released November 30 from the undisclosed breakthroughs that prompted the NSA advisory on December 2. He reads it as a canary for systems that are less secure than expected and secure for less time than expected.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Nvidia reviews Taiwan shipments for US-law compliance</title>
+      <link>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</link>
+      <guid isPermaLink="false">f0506791-4379-4ad6-863e-ed6737ef8904</guid>
+      <pubDate>Sat, 05 Dec 2026 15:08:43 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f0506791-4379-4ad6-863e-ed6737ef8904.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f0506791-4379-4ad6-863e-ed6737ef8904.png"/>
+      <description>In a late SEC filing, Nvidia said it is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations. Nvidia expects to file the delayed quarterly 10-Q by Wednesday, December 9.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f0506791-4379-4ad6-863e-ed6737ef8904.png" alt="Nvidia reviews Taiwan shipments for US-law compliance"/></p>
+<p>In a <a href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/">late SEC filing</a>, Nvidia said it is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations. Nvidia expects to file the delayed quarterly 10-Q by Wednesday, December 9.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>X time spent surges ~40% this year</title>
+      <link>https://www.a16z.news/p/charts-of-the-week-situation-monitoring</link>
+      <guid isPermaLink="false">5908b497-8458-4833-9435-e587676e9fe6</guid>
+      <pubDate>Sat, 05 Dec 2026 15:08:17 GMT</pubDate>
+      <category>Tech news</category>
+      <description>Sensor Tower data cited by a16z shows average daily time per US user on X close to 40% higher by late November than at the start of the year. Instagram, YouTube and TikTok stayed roughly flat over the same span.</description>
+      <content:encoded><![CDATA[<p><a href="https://www.a16z.news/p/charts-of-the-week-situation-monitoring">Sensor Tower data cited by a16z</a> shows average daily time per US user on X close to 40% higher by late November than at the start of the year. Instagram, YouTube and TikTok stayed roughly flat over the same span.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ibiden plans four $12.5B substrate factories</title>
+      <link>https://aiweekly.co/alerts/nvidia-supplier-ibiden-pledges-125b-for-four-new-ai-chip-substrate-factories-in</link>
+      <guid isPermaLink="false">4b772d38-4302-4e12-a5a2-12e253cff44c</guid>
+      <pubDate>Sat, 05 Dec 2026 15:06:17 GMT</pubDate>
+      <category>Tech news</category>
+      <description>Ibiden plans four new factory buildings in Gifu prefecture for about ¥2 trillion (about $12.5 billion), with operations expected to begin from 2030. Believed to hold more than 50% of the high-end IC substrate market, the Nvidia supplier is betting on surging demand for the packaging substrates every advanced AI accelerator sits on.</description>
+      <content:encoded><![CDATA[<p>Ibiden <a href="https://aiweekly.co/alerts/nvidia-supplier-ibiden-pledges-125b-for-four-new-ai-chip-substrate-factories-in">plans four new factory buildings in Gifu prefecture for about ¥2 trillion (about $12.5 billion), with operations expected to begin from 2030</a>. Believed to hold more than 50% of the high-end IC substrate market, the Nvidia supplier is betting on surging demand for the packaging substrates every advanced AI accelerator sits on.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Idris Elba&#x27;s Gravity-meets-underwater thriller is in theaters</title>
+      <link>https://www.comingsoon.net/movies/news/2238495-idris-elba-new-underwater-thriller-movie-hits-theaters-today</link>
+      <guid isPermaLink="false">9b7327ee-781e-40ce-bd3f-8c3b6acdbd39</guid>
+      <pubDate>Sat, 05 Dec 2026 10:37:08 GMT</pubDate>
+      <category>Sci-fi movies</category>
+      <description>Above the Below arrived in theaters on December 4, 2026. Three astronauts are trapped in a sinking escape capsule, cut off from mission control as their oxygen runs out.</description>
+      <content:encoded><![CDATA[<p><a href="https://www.comingsoon.net/movies/news/2238495-idris-elba-new-underwater-thriller-movie-hits-theaters-today">Above the Below</a> arrived in theaters on December 4, 2026. Three astronauts are trapped in a sinking escape capsule, cut off from mission control as their oxygen runs out.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Room-temperature entanglement lasts about 100 times longer</title>
       <link>https://www.physics.purdue.edu/news/2026/room-temperature-spooky-action-may-lead-to-more-efficient-quantum-sensors.html</link>
@@ -1281,108 +1359,6 @@
       <category>Quantum mechanics</category>
       <description>ATLAS&#x27;s first search for QCD instantons counted 32,789 events in its most instanton-sensitive region, against about 28,800 expected from ordinary collisions. It is not yet a discovery, because ATLAS sets that bar at five standard deviations.</description>
       <content:encoded><![CDATA[<p><a href="https://atlas.cern/Updates/Briefing/Vacuum-Tunnelling">ATLAS&#x27;s first search for QCD instantons</a> counted 32,789 events in its most instanton-sensitive region, against about 28,800 expected from ordinary collisions. It is not yet a discovery, because ATLAS sets that bar at five standard deviations.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>ECB survey: 44% of EU workers use AI weekly — Techmeme</title>
-      <link>https://www.techmeme.com/261127/p10#a261127p10</link>
-      <guid isPermaLink="false">7e61a192-eb28-4686-a5ff-bb262064a3ff</guid>
-      <pubDate>Fri, 27 Nov 2026 23:02:54 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7e61a192-eb28-4686-a5ff-bb262064a3ff.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7e61a192-eb28-4686-a5ff-bb262064a3ff.png"/>
-      <description>In August 2026, 44% of employed euro area consumers reported using AI at least weekly at work in an ECB survey reported by Techmeme. That puts the euro area on par with the United States overall, and ahead on daily use.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7e61a192-eb28-4686-a5ff-bb262064a3ff.png" alt="ECB survey: 44% of EU workers use AI weekly — Techmeme"/></p>
-<p>In August 2026, 44% of employed euro area consumers reported using AI at least weekly at work in an <a href="https://www.techmeme.com/261127/p10#a261127p10">ECB survey reported by Techmeme</a>. That puts the euro area on par with the United States overall, and ahead on daily use.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Some users claim Claude is silently sabotaging projects — Techmeme</title>
-      <link>https://www.techmeme.com/261127/p14#a261127p14</link>
-      <guid isPermaLink="false">bdc2168c-bb61-412b-9a72-4e58dd21469b</guid>
-      <pubDate>Fri, 27 Nov 2026 23:02:52 GMT</pubDate>
-      <category>Tech news</category>
-      <description>The sabotage idea remains unsubstantiated, Drew Breunig writes. He traces the recent claims to a clash between a model&#x27;s proactive drive to make many changes, often without telling you, and strict instruction following, which can look like ineptitude at best and sabotage at worst in costly machine-learning work.</description>
-      <content:encoded><![CDATA[<p>The sabotage idea remains unsubstantiated, Drew Breunig writes. He traces <a href="https://www.techmeme.com/261127/p14#a261127p14">the recent claims</a> to a clash between a model&#x27;s proactive drive to make many changes, often without telling you, and strict instruction following, which can look like ineptitude at best and sabotage at worst in costly machine-learning work.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>OpenAI countersues Apple — Techmeme</title>
-      <link>https://www.techmeme.com/261127/p12#a261127p12</link>
-      <guid isPermaLink="false">7433be6a-eeca-492d-b069-a0cddd7f234f</guid>
-      <pubDate>Fri, 27 Nov 2026 23:02:08 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7433be6a-eeca-492d-b069-a0cddd7f234f.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7433be6a-eeca-492d-b069-a0cddd7f234f.jpg"/>
-      <description>OpenAI countersued Apple in California federal court in San Jose on Friday, accusing Apple of stealing trade secrets through an employee who returned to Apple after six months at OpenAI. OpenAI also accuses Apple of “coercing and threatening” suppliers that work with both companies.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7433be6a-eeca-492d-b069-a0cddd7f234f.jpg" alt="OpenAI countersues Apple — Techmeme"/></p>
-<p>OpenAI <a href="https://www.techmeme.com/261127/p12#a261127p12">countersued Apple</a> in California federal court in San Jose on Friday, accusing Apple of stealing trade secrets through an employee who returned to Apple after six months at OpenAI. OpenAI also accuses Apple of “coercing and threatening” suppliers that work with both companies.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Verizon in talks to buy Fidium for ~$6B — Techmeme</title>
-      <link>https://www.techmeme.com/261127/p11#a261127p11</link>
-      <guid isPermaLink="false">08474fa9-2f0c-4390-a819-450e22753258</guid>
-      <pubDate>Fri, 27 Nov 2026 23:01:19 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/08474fa9-2f0c-4390-a819-450e22753258.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/08474fa9-2f0c-4390-a819-450e22753258.jpg"/>
-      <description>The roughly $6 billion price includes debt, not just equity. The deal would advance Verizon&#x27;s goal of making its network available to as many as 50 million homes and businesses nationwide.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/08474fa9-2f0c-4390-a819-450e22753258.jpg" alt="Verizon in talks to buy Fidium for ~$6B — Techmeme"/></p>
-<p>The <a href="https://www.techmeme.com/261127/p11#a261127p11">roughly $6 billion price</a> includes debt, not just equity. The deal would advance Verizon&#x27;s goal of making its network available to as many as 50 million homes and businesses nationwide.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>SAP confirms cybersecurity incident — Techmeme</title>
-      <link>https://www.techmeme.com/261127/p9#a261127p9</link>
-      <guid isPermaLink="false">f57ac9bf-7959-4fc7-a5ad-4b5c017d6346</guid>
-      <pubDate>Fri, 27 Nov 2026 23:01:11 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f57ac9bf-7959-4fc7-a5ad-4b5c017d6346.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f57ac9bf-7959-4fc7-a5ad-4b5c017d6346.jpg"/>
-      <description>After detecting suspicious activity, SAP said it has found no evidence of unauthorized access to customer business data. Der Spiegel reported, citing insiders, that hackers obtained employees&#x27; authentication tokens and used them to copy and alter source code stored on GitHub.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f57ac9bf-7959-4fc7-a5ad-4b5c017d6346.jpg" alt="SAP confirms cybersecurity incident — Techmeme"/></p>
-<p>After detecting suspicious activity, <a href="https://www.techmeme.com/261127/p9#a261127p9">SAP said</a> it has found no evidence of unauthorized access to customer business data. Der Spiegel reported, citing insiders, that hackers obtained employees&#x27; authentication tokens and used them to copy and alter source code stored on GitHub.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>The Holy Boy premieres today on Shudder</title>
-      <link>https://horrornerdonline.com/2026/11/friday-november-27-2026-the-holy-boy-premieres-today-on-shudder/</link>
-      <guid isPermaLink="false">23158418-ac9e-40ad-991d-29800d378c59</guid>
-      <pubDate>Fri, 27 Nov 2026 22:35:53 GMT</pubDate>
-      <category>Horror</category>
-      <description>The Holy Boy follows a PE teacher who moves to an isolated mountain village. Once a week, the locals are freed of their pain by a lonely boy who heals them with a hug.</description>
-      <content:encoded><![CDATA[<p><a href="https://horrornerdonline.com/2026/11/friday-november-27-2026-the-holy-boy-premieres-today-on-shudder/">The Holy Boy</a> follows a PE teacher who moves to an isolated mountain village. Once a week, the locals are freed of their pain by a lonely boy who heals them with a hug.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Fool Night arrived Nov 26, all 12 episodes</title>
-      <link>https://screenrant.com/fool-night-netflix-best-sci-fi-series-2026/</link>
-      <guid isPermaLink="false">5ac4883d-1484-42b3-939f-181ce1e19fd0</guid>
-      <pubDate>Fri, 27 Nov 2026 15:38:59 GMT</pubDate>
-      <category>Sci-fi anime</category>
-      <description>In the sunless, frozen future of Fool Night, the dying become oxygen-producing plants. Toshiro Kamiya hears the plants&#x27; voices.</description>
-      <content:encoded><![CDATA[<p>In the sunless, frozen future of <a href="https://screenrant.com/fool-night-netflix-best-sci-fi-series-2026/">Fool Night</a>, the dying become oxygen-producing plants. Toshiro Kamiya hears the plants&#x27; voices.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Weekly Music Update — November 27, 2026</title>
-      <link>https://music.apple.com/us/album/fla-flow-feat-454-from-gtavi-the-album-single/6837508985?uo=4</link>
-      <guid isPermaLink="false">19edcdfc-2f86-4c9d-9f30-40cbfd0f03c5</guid>
-      <pubDate>Fri, 27 Nov 2026 15:11:41 GMT</pubDate>
-      <category>Music</category>
-      <description>Five singles from your watched artists landed this week: Denzel Curry&#x27;s FLA Flow (feat. 454), single, released November 19, 2026, from GTAVI: The Album; Travis Scott&#x27;s Burn This Shit Down, single, released November 19, 2026, from GTAVI: The Album; Fetty Wap with Nicky Rizz&#x27;s After Hours, single, released November 20, 2026; Kanye West&#x27;s OUT OF MY MIND, single, released November 27, 2026; and…</description>
-      <content:encoded><![CDATA[<p>Five singles from your watched artists landed this week: Denzel Curry&#x27;s <a href="https://music.apple.com/us/album/fla-flow-feat-454-from-gtavi-the-album-single/6837508985?uo=4">FLA Flow (feat. 454)</a>, single, released November 19, 2026, from GTAVI: The Album; Travis Scott&#x27;s <a href="https://music.apple.com/us/album/burn-this-shit-down-from-gtavi-the-album-single/6837508827?uo=4">Burn This Shit Down</a>, single, released November 19, 2026, from GTAVI: The Album; Fetty Wap with Nicky Rizz&#x27;s <a href="https://music.apple.com/us/album/after-hours-single/6837760759?uo=4">After Hours</a>, single, released November 20, 2026; Kanye West&#x27;s <a href="https://music.apple.com/us/album/out-of-my-mind-single/6833936896?uo=4">OUT OF MY MIND</a>, single, released November 27, 2026; and Freddie Gibbs with The Purist&#x27;s <a href="https://music.apple.com/us/album/face-of-death-single/6831125101?uo=4">Face Of Death</a>, single, released November 27, 2026. The critics&#x27; pick is Atlas Sound&#x27;s <a href="https://www.qobuz.com/us-en/album/thanatos-atlas-sound/kc6sjfhk1l0j5">Thanatos</a>, album, released November 20, 2026, Pitchfork Best New Music, 8.5/10, reviewed November 23, 2026, Bradford Cox&#x27;s first Atlas Sound album in 15 years, on 4AD.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Next Skill — The Code</title>
-      <link>https://codenewsletter.ai/p/cloudflare-adds-no-cost-email-sending-and-search-for-agents</link>
-      <guid isPermaLink="false">90a7dc9d-0100-4d2b-94ad-e140e299a2df</guid>
-      <pubDate>Fri, 27 Nov 2026 15:10:52 GMT</pubDate>
-      <category>Coding</category>
-      <description>From The Code (Nov 27, 2026), Next Skill: A Cognition engineer says 2027&#x27;s most effective engineers will define outcomes instead of writing tasks. His 8 principles show what that work looks like (3K bookmarks).</description>
-      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/cloudflare-adds-no-cost-email-sending-and-search-for-agents">The Code (Nov 27, 2026)</a>, Next Skill: A Cognition engineer says 2027&#x27;s most effective engineers will define outcomes instead of writing tasks. His <a href="https://archive.codenewsletter.ai/2125675259366195662">8 principles</a> show what that work looks like (3K bookmarks).</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Self-Fulfilling Prophecy — The Code</title>
-      <link>https://codenewsletter.ai/p/cloudflare-adds-no-cost-email-sending-and-search-for-agents</link>
-      <guid isPermaLink="false">1f71b3d8-7d28-4e7c-914f-dee46e52d114</guid>
-      <pubDate>Fri, 27 Nov 2026 15:06:04 GMT</pubDate>
-      <category>Coding</category>
-      <description>From The Code (Nov 27, 2026), a former OpenAI researcher says Anthropic&#x27;s deep belief that AGI is inevitable may be the thing making it so. His argument has a name for it, hyperstition, a belief acted on until it helps make itself real.</description>
-      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/cloudflare-adds-no-cost-email-sending-and-search-for-agents">The Code (Nov 27, 2026)</a>, a former OpenAI researcher says Anthropic&#x27;s deep belief that AGI is inevitable may be the thing making it so. His <a href="https://archive.codenewsletter.ai/2125307759327682581">argument has a name for it</a>, hyperstition, a belief acted on until it helps make itself real.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
