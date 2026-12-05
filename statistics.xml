@@ -5,7 +5,7 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:59:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:57:52 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Statistics: Hierarchical Models — Daily Learning</title>
@@ -88,11 +88,8 @@
       <guid isPermaLink="false">ea67bf3d-9fcc-4baa-8a4a-83afb8e5f33f</guid>
       <pubDate>Sat, 28 Nov 2026 15:02:08 GMT</pubDate>
       <category>Daily Learning</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ea67bf3d-9fcc-4baa-8a4a-83afb8e5f33f.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ea67bf3d-9fcc-4baa-8a4a-83afb8e5f33f.png"/>
       <description>After 7 made free throws out of 10, a 95% credible interval of about 39% to 89% means there is a 95% probability the true percentage lies inside it, given your model and prior. A 95% confidence interval from the same shots runs about 40% to 89%, but it says only that repeating the procedure many times would catch the true value in about 95% of the intervals it produced.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ea67bf3d-9fcc-4baa-8a4a-83afb8e5f33f.png" alt="Statistics: Credible vs Confidence Intervals — Daily Learning"/></p>
-<p>After 7 made free throws out of 10, a 95% <a href="https://en.wikipedia.org/wiki/Credible_interval">credible interval</a> of about 39% to 89% means there is a 95% probability the true percentage lies inside it, given your model and prior. A 95% confidence interval from the same shots runs about 40% to 89%, but it says only that repeating the procedure many times would catch the true value in about 95% of the intervals it produced.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>After 7 made free throws out of 10, a 95% <a href="https://en.wikipedia.org/wiki/Credible_interval">credible interval</a> of about 39% to 89% means there is a 95% probability the true percentage lies inside it, given your model and prior. A 95% confidence interval from the same shots runs about 40% to 89%, but it says only that repeating the procedure many times would catch the true value in about 95% of the intervals it produced.</p>]]></content:encoded>
     </item>
     <item>
       <title>Statistics: The Monty Hall Problem — Daily Learning</title>
