@@ -5,7 +5,7 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Big Idea — the daily thought experiments, paradoxes, and named ideas from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:59:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:57:52 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/big-idea.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Big Idea: The Doomsday Argument — Daily Learning</title>
@@ -82,11 +82,8 @@
       <guid isPermaLink="false">fd17dfe4-d72a-46f4-8d3e-9fac0d366dda</guid>
       <pubDate>Sat, 28 Nov 2026 15:04:26 GMT</pubDate>
       <category>Daily Learning</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fd17dfe4-d72a-46f4-8d3e-9fac0d366dda.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fd17dfe4-d72a-46f4-8d3e-9fac0d366dda.jpg"/>
       <description>Bostrom himself would not pick a winner among the three options in his 2003 argument, suggesting we split our belief roughly evenly between them. Unless we are living in a simulation, our descendants will almost certainly never run an ancestor simulation.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fd17dfe4-d72a-46f4-8d3e-9fac0d366dda.jpg" alt="Big Idea: The Simulation Argument — Daily Learning"/></p>
-<p>Bostrom himself would not pick a winner among the three options in <a href="https://ora.ox.ac.uk/objects/uuid:44c386c4-5d9e-4ecf-a47c-9631a2a59747/download_file?file_format=pdf&amp;safe_filename=Are%2Byou%2Bliving%2Bin%2Ba%2Bcomputer%2Bsimulation%253F&amp;type_of_work=Journal+article">his 2003 argument</a>, suggesting we split our belief roughly evenly between them. Unless we are living in a simulation, our descendants will almost certainly never run an ancestor simulation.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Bostrom himself would not pick a winner among the three options in <a href="https://ora.ox.ac.uk/objects/uuid:44c386c4-5d9e-4ecf-a47c-9631a2a59747/download_file?file_format=pdf&amp;safe_filename=Are%2Byou%2Bliving%2Bin%2Ba%2Bcomputer%2Bsimulation%253F&amp;type_of_work=Journal+article">his 2003 argument</a>, suggesting we split our belief roughly evenly between them. Unless we are living in a simulation, our descendants will almost certainly never run an ancestor simulation.</p>]]></content:encoded>
     </item>
     <item>
       <title>Big Idea: The Trolley Problem — Daily Learning</title>
