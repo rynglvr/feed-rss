@@ -5,7 +5,7 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 16:00:44 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:57:56 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Statistics: Survivorship Bias — Daily Learning</title>
@@ -88,11 +88,8 @@
       <guid isPermaLink="false">5b584ca5-2dcb-4e00-a880-2eb8f3107b0d</guid>
       <pubDate>Sun, 29 Nov 2026 15:01:24 GMT</pubDate>
       <category>Daily Learning</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5b584ca5-2dcb-4e00-a880-2eb8f3107b0d.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5b584ca5-2dcb-4e00-a880-2eb8f3107b0d.png"/>
       <description>A likelihood ratio tells you how much more likely a clue is if one idea is true than if a rival idea is true. A tell that shows up twice as often when your opponent is bluffing than when they are strong has a likelihood ratio of 2, so starting at 1-to-9 against a bluff, it moves you to 2-to-9.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5b584ca5-2dcb-4e00-a880-2eb8f3107b0d.png" alt="Statistics: Likelihood Ratios — Daily Learning"/></p>
-<p>A <a href="http://clinicalbiostats.com/tutorials/actuarial-exam-p/interpreting-likelihood-ratios-as-evidence/">likelihood ratio</a> tells you how much more likely a clue is if one idea is true than if a rival idea is true. A tell that shows up twice as often when your opponent is bluffing than when they are strong has a likelihood ratio of 2, so starting at 1-to-9 against a bluff, it moves you to 2-to-9.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>A <a href="http://clinicalbiostats.com/tutorials/actuarial-exam-p/interpreting-likelihood-ratios-as-evidence/">likelihood ratio</a> tells you how much more likely a clue is if one idea is true than if a rival idea is true. A tell that shows up twice as often when your opponent is bluffing than when they are strong has a likelihood ratio of 2, so starting at 1-to-9 against a bluff, it moves you to 2-to-9.</p>]]></content:encoded>
     </item>
     <item>
       <title>Statistics: Credible vs Confidence Intervals — Daily Learning</title>
