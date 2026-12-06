@@ -5,8 +5,17 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Big Idea — the daily thought experiments, paradoxes, and named ideas from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 23:57:52 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:00:44 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/big-idea.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Big Idea: Hilbert&#x27;s Hotel — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Hilbert&#x27;s_paradox_of_the_Grand_Hotel</link>
+      <guid isPermaLink="false">1fbe8382-8a43-41c9-9d0d-511d51308c61</guid>
+      <pubDate>Sun, 06 Dec 2026 15:07:35 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Picture a hotel with rooms numbered 1, 2, 3, and on without end, every one occupied, yet infinitely many more guests fit when each guest moves to twice their room number, leaving every odd-numbered room free. It works only because there is no last room, so a proper part can be as large as the whole.</description>
+      <content:encoded><![CDATA[<p>Picture a <a href="https://en.wikipedia.org/wiki/Hilbert&#x27;s_paradox_of_the_Grand_Hotel">hotel with rooms numbered 1, 2, 3, and on without end</a>, every one occupied, yet infinitely many more guests fit when each guest moves to twice their room number, leaving every odd-numbered room free. It works only because there is no last room, so a proper part can be as large as the whole.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Big Idea: The Doomsday Argument — Daily Learning</title>
       <link>https://www.prb.org/news/how-many-people-have-ever-lived-on-earth/</link>
