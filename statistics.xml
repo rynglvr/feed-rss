@@ -5,8 +5,20 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 23:57:52 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:00:44 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Statistics: Survivorship Bias — Daily Learning</title>
+      <link>https://www.effortlessmath.com/blog/survivorship-bias/</link>
+      <guid isPermaLink="false">f5113770-9850-4c9a-87b4-1e2e6161de43</guid>
+      <pubDate>Sun, 06 Dec 2026 14:59:15 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f5113770-9850-4c9a-87b4-1e2e6161de43.webp" type="image/webp" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f5113770-9850-4c9a-87b4-1e2e6161de43.webp"/>
+      <description>In 1943 Abraham Wald saw that the bullet holes on bombers returning from missions marked where a plane could be hit and still come home, not where armor was most needed. The surviving data can be perfectly accurate and still point the wrong way, because the planes hit in the empty spots never came back to be counted.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f5113770-9850-4c9a-87b4-1e2e6161de43.webp" alt="Statistics: Survivorship Bias — Daily Learning"/></p>
+<p>In 1943 Abraham Wald saw that the bullet holes on <a href="https://www.effortlessmath.com/blog/survivorship-bias/">bombers returning from missions</a> marked where a plane could be hit and still come home, not where armor was most needed. The surviving data can be <a href="https://casrai.org/guides/survivorship-bias">perfectly accurate and still point the wrong way</a>, because the planes hit in the empty spots never came back to be counted.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Statistics: Hierarchical Models — Daily Learning</title>
       <link>https://casrai.org/guides/bayesian-hierarchical-models</link>
