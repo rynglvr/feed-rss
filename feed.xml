@@ -5,8 +5,95 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 23:57:52 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:00:44 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Banks sent hashed SSNs to Reddit and X before submit</title>
+      <link>https://www.ghacks.net/2026/12/06/eight-us-banks-sent-hashed-social-security-numbers-to-x-and-reddit-before-applicants-hit-submit/</link>
+      <guid isPermaLink="false">ec253d9d-a2fc-4283-a2a6-84b97558dc49</guid>
+      <pubDate>Sun, 06 Dec 2026 15:33:27 GMT</pubDate>
+      <category>Strange but true</category>
+      <description>Eight U.S. banks and credit unions sent hashed Social Security numbers to Reddit or X through ad trackers before applicants hit submit. Northwest Bank in Warren, Pennsylvania, was the one to remove the tracking code after researchers contacted it.</description>
+      <content:encoded><![CDATA[<p>Eight U.S. banks and credit unions <a href="https://www.ghacks.net/2026/12/06/eight-us-banks-sent-hashed-social-security-numbers-to-x-and-reddit-before-applicants-hit-submit/">sent hashed Social Security numbers to Reddit or X through ad trackers before applicants hit submit</a>. Northwest Bank in Warren, Pennsylvania, was the one to remove the tracking code after researchers contacted it.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>A CTO used Claude Code to steal his startup&#x27;s codebase</title>
+      <link>https://www.techmeme.com/261206/p6#a261206p6</link>
+      <guid isPermaLink="false">bfc9b8a1-a6dc-4ffb-98da-c5f607bb5914</guid>
+      <pubDate>Sun, 06 Dec 2026 15:05:03 GMT</pubDate>
+      <category>Tech news</category>
+      <description>On January 14, 2026, Float&#x27;s then-CTO Bjarne Christiansen asked Claude Code for an “ultimate backup solution” mirroring the startup&#x27;s GitHub repositories into his own account, with a kill-switch to erase traces, according to Bloomberg via Techmeme. The founders later found about 3 GB of his Claude Code transcripts on his laptop and had their own Claude agent analyse them.</description>
+      <content:encoded><![CDATA[<p>On January 14, 2026, Float&#x27;s then-CTO Bjarne Christiansen asked Claude Code for an “ultimate backup solution” mirroring the startup&#x27;s GitHub repositories into his own account, with a kill-switch to erase traces, <a href="https://www.techmeme.com/261206/p6#a261206p6">according to Bloomberg via Techmeme</a>. The founders later found about 3 GB of his Claude Code transcripts on his laptop and had their own Claude agent analyse them.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Economists face AI in their own profession</title>
+      <link>https://www.techmeme.com/261206/p4#a261206p4</link>
+      <guid isPermaLink="false">6cdb4c68-ad6e-452b-a7aa-ac83e5054558</guid>
+      <pubDate>Sun, 06 Dec 2026 15:04:19 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/6cdb4c68-ad6e-452b-a7aa-ac83e5054558.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/6cdb4c68-ad6e-452b-a7aa-ac83e5054558.jpg"/>
+      <description>Jason Furman said that, if he were running the Council of Economic Advisers today, he would &#x27;somewhat regretfully and sadly&#x27; use current AI systems instead of hiring the roughly 20 economists it employed. Soft skills that technology cannot replicate may become more important in economics teaching than the data-analysis work AI can now do.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/6cdb4c68-ad6e-452b-a7aa-ac83e5054558.jpg" alt="Economists face AI in their own profession"/></p>
+<p><a href="https://www.techmeme.com/261206/p4#a261206p4">Jason Furman said</a> that, if he were running the Council of Economic Advisers today, he would &#x27;somewhat regretfully and sadly&#x27; use current AI systems instead of hiring the roughly 20 economists it employed. Soft skills that technology cannot replicate may become more important in economics teaching than the data-analysis work AI can now do.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How Could AI Kill All Humans? — Astral Codex Ten</title>
+      <link>https://www.astralcodexten.com/p/how-could-ai-kill-all-humans</link>
+      <guid isPermaLink="false">d7dd3bcd-9fb3-4944-9f29-620e4ddfb0fd</guid>
+      <pubDate>Sun, 06 Dec 2026 15:03:33 GMT</pubDate>
+      <category>Thought-provoking ideas</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d7dd3bcd-9fb3-4944-9f29-620e4ddfb0fd.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d7dd3bcd-9fb3-4944-9f29-620e4ddfb0fd.jpg"/>
+      <description>Scott Alexander argues the challenge is a trap: naming one specific way AI could kill everyone lets you imagine defeating that way. His main path is waiting until robots outnumber humans, when even a robot housekeeper with a mop can do it.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d7dd3bcd-9fb3-4944-9f29-620e4ddfb0fd.jpg" alt="How Could AI Kill All Humans? — Astral Codex Ten"/></p>
+<p><a href="https://www.astralcodexten.com/p/how-could-ai-kill-all-humans">Scott Alexander argues the challenge is a trap</a>: naming one specific way AI could kill everyone lets you imagine defeating that way. His main path is waiting until robots outnumber humans, when even a robot housekeeper with a mop can do it.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>CIA director breaks silence on Alice Huang</title>
+      <link>https://www.techmeme.com/261206/p5#a261206p5</link>
+      <guid isPermaLink="false">5eb63ddd-30bf-4b86-bd11-55060e6bd7aa</guid>
+      <pubDate>Sun, 06 Dec 2026 15:00:34 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5eb63ddd-30bf-4b86-bd11-55060e6bd7aa.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5eb63ddd-30bf-4b86-bd11-55060e6bd7aa.jpg"/>
+      <description>Ratcliffe said on Saturday at the Reagan National Defense Forum in Simi Valley, California, that the CIA identified national security concerns around Alice Huang and made sure policymakers were aware of them. He welcomed the public scrutiny of China&#x27;s efforts to obtain Nvidia&#x27;s advanced chips while the United States still had a lead over Beijing in the AI race.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5eb63ddd-30bf-4b86-bd11-55060e6bd7aa.jpg" alt="CIA director breaks silence on Alice Huang"/></p>
+<p><a href="https://www.techmeme.com/261206/p5#a261206p5">Ratcliffe said</a> on Saturday at the Reagan National Defense Forum in Simi Valley, California, that the CIA identified national security concerns around Alice Huang and made sure policymakers were aware of them. He welcomed the public scrutiny of China&#x27;s efforts to obtain Nvidia&#x27;s advanced chips while the United States still had a lead over Beijing in the AI race.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Meta says it removed 1.5M under-16 accounts in Australia</title>
+      <link>https://www.techmeme.com/261206/p3#a261206p3</link>
+      <guid isPermaLink="false">58b83d99-4e23-4dd5-b025-71da9ce78054</guid>
+      <pubDate>Sun, 06 Dec 2026 14:59:46 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/58b83d99-4e23-4dd5-b025-71da9ce78054.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/58b83d99-4e23-4dd5-b025-71da9ce78054.jpg"/>
+      <description>In a compliance report issued Sunday, Meta said it has removed 1,536,000 Facebook and Instagram accounts belonging to under-16s since December 4, 2025. Communications Minister Anika Wells welcomed the removals but said there are still far too many kids on social media.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/58b83d99-4e23-4dd5-b025-71da9ce78054.jpg" alt="Meta says it removed 1.5M under-16 accounts in Australia"/></p>
+<p>In a compliance report issued Sunday, <a href="https://www.techmeme.com/261206/p3#a261206p3">Meta said</a> it has removed 1,536,000 Facebook and Instagram accounts belonging to under-16s since December 4, 2025. Communications Minister Anika Wells welcomed the removals but said there are still far too many kids on social media.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>TSMC and SK Hynix look beyond Nvidia</title>
+      <link>https://www.techmeme.com/261206/p2#a261206p2</link>
+      <guid isPermaLink="false">0b5106db-988b-426b-809d-9c03bda6a532</guid>
+      <pubDate>Sun, 06 Dec 2026 14:58:42 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/0b5106db-988b-426b-809d-9c03bda6a532.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/0b5106db-988b-426b-809d-9c03bda6a532.jpg"/>
+      <description>Nvidia accounts for nearly a fifth of TSMC&#x27;s and SK Hynix&#x27;s revenues, according to the Financial Times. Inside SK Hynix&#x27;s memory business the concentration runs far deeper, with CLSA&#x27;s Sanjeev Rana putting Nvidia at as much as 70% of its high-bandwidth memory sales.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/0b5106db-988b-426b-809d-9c03bda6a532.jpg" alt="TSMC and SK Hynix look beyond Nvidia"/></p>
+<p><a href="https://www.techmeme.com/261206/p2#a261206p2">Nvidia accounts for nearly a fifth of TSMC&#x27;s and SK Hynix&#x27;s revenues</a>, according to the Financial Times. Inside SK Hynix&#x27;s memory business the concentration runs far deeper, with CLSA&#x27;s Sanjeev Rana putting Nvidia at as much as 70% of its high-bandwidth memory sales.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I can flag decks affected by the Dec 14 update</title>
+      <link>https://github.com/rynglvr/feed-rss#d190cc23-d836-4cf2-8c73-740fe2d9713e</link>
+      <guid isPermaLink="false">d190cc23-d836-4cf2-8c73-740fe2d9713e</guid>
+      <pubDate>Sun, 06 Dec 2026 10:34:09 GMT</pubDate>
+      <category>💡 Ideas</category>
+      <description>I can inventory your commander-crafter decks now and flag which ones the December 14 Commander update affects, so you do not have to compare each deck by hand.</description>
+      <content:encoded><![CDATA[<p>I can inventory your commander-crafter decks now and flag which ones the December 14 Commander update affects, so you do not have to compare each deck by hand.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Pilot identified after leaflet flight over Havana</title>
       <link>https://bbc.bm/cuba-condemns-airspace-violation-after-plane-flies-over-havana-pamphlets-scattered</link>
@@ -1290,105 +1377,6 @@
       <description>US law firms weighing private-equity investment through management services organizations are holding off on decisions, as investors seek assurances the firms will adapt to AI with new billing practices. Investors are questioning whether the billable hour could survive.</description>
       <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/3a65143d-2e4d-4799-84d8-fff104819473.jpg" alt="Big Law pauses private-equity sales over AI billing"/></p>
 <p>US law firms weighing private-equity investment through management services organizations are holding off on decisions, as investors seek assurances the firms will adapt to AI with <a href="https://www.techmeme.com/261129/p6#a261129p6">new billing practices</a>. Investors are questioning whether the billable hour could survive.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>A 16-qubit chip mimicked a third kind of particle</title>
-      <link>https://dailyinference.news/articles/2026-11-27-claim-a-16-qubit-chip-has-mimicked-a-third-kind-of-particle/</link>
-      <guid isPermaLink="false">90588d4e-ca98-4cbd-9c85-114f3fcf2766</guid>
-      <pubDate>Sun, 29 Nov 2026 10:34:58 GMT</pubDate>
-      <category>Quantum physics</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/90588d4e-ca98-4cbd-9c85-114f3fcf2766.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/90588d4e-ca98-4cbd-9c85-114f3fcf2766.png"/>
-      <description>Swapping two of the simulated particles produced a 180-degree phase shift. The preprint has not been peer reviewed.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/90588d4e-ca98-4cbd-9c85-114f3fcf2766.png" alt="A 16-qubit chip mimicked a third kind of particle"/></p>
-<p><a href="https://dailyinference.news/articles/2026-11-27-claim-a-16-qubit-chip-has-mimicked-a-third-kind-of-particle/">Swapping two of the simulated particles produced a 180-degree phase shift</a>. The preprint has not been peer reviewed.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Michelle Yeoh is Olwen in Blade Runner 2099</title>
-      <link>https://github.com/rynglvr/feed-rss#3f89d802-aa5f-4403-9126-35882145f2eb</link>
-      <guid isPermaLink="false">3f89d802-aa5f-4403-9126-35882145f2eb</guid>
-      <pubDate>Sat, 28 Nov 2026 23:32:43 GMT</pubDate>
-      <category>Sci-fi TV</category>
-      <description>All eight episodes premiered November 25, 2026 on Prime Video. The series is set 50 years after Blade Runner 2049, in a world where Replicants are now dominant.</description>
-      <content:encoded><![CDATA[<p>All eight episodes premiered November 25, 2026 on Prime Video. The series is set 50 years after Blade Runner 2049, in a world where Replicants are now dominant.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Iran used Starlink against U.S. forces, Post reports</title>
-      <link>https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/</link>
-      <guid isPermaLink="false">6e68e568-5b9a-489d-8280-7445f04abe5d</guid>
-      <pubDate>Sat, 28 Nov 2026 23:02:40 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/6e68e568-5b9a-489d-8280-7445f04abe5d.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/6e68e568-5b9a-489d-8280-7445f04abe5d.jpg"/>
-      <description>The Washington Post reported that Iran used Starlink for command and control and to oversee one-way attack drone operations early in the war. SpaceX later tightened Starlink sales with identity-verification requirements for resellers and paused its Indirect Reselling Program.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/6e68e568-5b9a-489d-8280-7445f04abe5d.jpg" alt="Iran used Starlink against U.S. forces, Post reports"/></p>
-<p><a href="https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/">The Washington Post</a> reported that Iran used Starlink for command and control and to oversee one-way attack drone operations early in the war. SpaceX later tightened Starlink sales with identity-verification requirements for resellers and paused its Indirect Reselling Program.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Google to require AI agents use MCP servers for Workspace</title>
-      <link>https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps</link>
-      <guid isPermaLink="false">3b972c04-9a20-4114-bcd2-db8bc6db770b</guid>
-      <pubDate>Sat, 28 Nov 2026 23:02:03 GMT</pubDate>
-      <category>Tech news</category>
-      <description>From February 1, 2027, AI agents accessing Workspace data must go through Google&#x27;s Workspace MCP servers or the Workspace CLI. Developer Gergely Orosz called that switch &#x27;good intentions but terrible execution&#x27; on November 26.</description>
-      <content:encoded><![CDATA[<p>From February 1, 2027, AI agents accessing Workspace data must go through <a href="https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps">Google&#x27;s Workspace MCP servers</a> or the Workspace CLI. Developer Gergely Orosz called that switch &#x27;good intentions but terrible execution&#x27; on November 26.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Trump-backed WLFI falls ~50% overnight</title>
-      <link>https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/</link>
-      <guid isPermaLink="false">5d1168d8-43ca-4cb1-831f-a21a95ea5d56</guid>
-      <pubDate>Sat, 28 Nov 2026 23:01:11 GMT</pubDate>
-      <category>Tech news</category>
-      <description>World Liberty Financial&#x27;s WLFI token was valued at around $0.018 on Saturday morning, down from $0.039 a day earlier. The company said Binance had automatically settled and closed outstanding perpetual futures contracts tied to the token.</description>
-      <content:encoded><![CDATA[<p>World Liberty Financial&#x27;s WLFI token was <a href="https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/">valued at around $0.018 on Saturday morning</a>, down from $0.039 a day earlier. The company said Binance had automatically settled and closed outstanding perpetual futures contracts tied to the token.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>AI data centres are crowding out defence suppliers</title>
-      <link>https://www.ft.com/content/76143592-b1c8-42d2-bf4c-17aa87255467</link>
-      <guid isPermaLink="false">db1b791e-61e9-4ce6-b746-89ab5c1d339e</guid>
-      <pubDate>Sat, 28 Nov 2026 23:00:25 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/db1b791e-61e9-4ce6-b746-89ab5c1d339e.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/db1b791e-61e9-4ce6-b746-89ab5c1d339e.jpg"/>
-      <description>America&#x27;s AI data-centre build-out is now competing with its aerospace and defence industry for the same workers, land, power and components. Despite almost $1tn of revenue in 2025, the industry buys in small volumes, so it has little purchasing power against the hyperscalers.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/db1b791e-61e9-4ce6-b746-89ab5c1d339e.jpg" alt="AI data centres are crowding out defence suppliers"/></p>
-<p>America&#x27;s <a href="https://www.ft.com/content/76143592-b1c8-42d2-bf4c-17aa87255467">AI data-centre build-out</a> is now competing with its aerospace and defence industry for the same workers, land, power and components. Despite almost $1tn of revenue in 2025, the industry buys in small volumes, so it has little purchasing power against the hyperscalers.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Gundam returns with a trailer for SEED Freedom Zero</title>
-      <link>https://movieweb.com/gundam-freedom-zero-new-trailer/</link>
-      <guid isPermaLink="false">e36989a9-9bc5-49ef-8cb5-0db5ec57a3cc</guid>
-      <pubDate>Sat, 28 Nov 2026 22:36:02 GMT</pubDate>
-      <category>Sci-fi anime</category>
-      <description>Mobile Suit Gundam SEED Freedom Zero finally has its official trailer. It opens in Japan on January 15, 2027, with North American theaters to follow in February.</description>
-      <content:encoded><![CDATA[<p><a href="https://movieweb.com/gundam-freedom-zero-new-trailer/">Mobile Suit Gundam SEED Freedom Zero</a> finally has its official trailer. It opens in Japan on January 15, 2027, with North American theaters to follow in February.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>A 52 KB engine runs a model in a browser tab</title>
-      <link>https://tesseracted.com/experiments-llm-os/</link>
-      <guid isPermaLink="false">c885941f-61d0-40e1-ad66-d73619825c49</guid>
-      <pubDate>Sat, 28 Nov 2026 15:30:45 GMT</pubDate>
-      <category>New tools</category>
-      <description>LLM.OS runs quantized Qwen models entirely in a browser tab on CPU, with no server, GPU, or API key involved. On an Apple M3 Max with 8 threads, Qwen3.5-2B measured about 39 tokens per second in headless Chrome.</description>
-      <content:encoded><![CDATA[<p><a href="https://tesseracted.com/experiments-llm-os/">LLM.OS</a> runs quantized Qwen models entirely in a browser tab on CPU, with no server, GPU, or API key involved. On an Apple M3 Max with 8 threads, Qwen3.5-2B measured about 39 tokens per second in headless Chrome.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>R&amp;D compute explains much of Anthropic&#x27;s acceleration — LessWrong</title>
-      <link>https://www.lesswrong.com/posts/Foq3GrbvKoLGbfxdc/r-and-d-compute-explains-much-of-anthropic-s-acceleration</link>
-      <guid isPermaLink="false">3777611c-313e-4543-b040-a8e21176e3a1</guid>
-      <pubDate>Sat, 28 Nov 2026 15:08:56 GMT</pubDate>
-      <category>AI research</category>
-      <description>METR estimated that 80% of Anthropic&#x27;s AI R&amp;D acceleration over the past year was due to AI itself. Tadepalli&#x27;s correction splits that credit between AI uplift and the extra R&amp;D compute it made worthwhile.</description>
-      <content:encoded><![CDATA[<p>METR estimated that 80% of Anthropic&#x27;s AI R&amp;D acceleration over the past year was due to AI itself. <a href="https://www.lesswrong.com/posts/Foq3GrbvKoLGbfxdc/r-and-d-compute-explains-much-of-anthropic-s-acceleration">Tadepalli&#x27;s correction</a> splits that credit between AI uplift and the extra R&amp;D compute it made worthwhile.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Grid operators squeeze more power from existing lines</title>
-      <link>https://www.ft.com/content/7db3c2c9-dfad-4b5d-a8dc-aabf6fa87440</link>
-      <guid isPermaLink="false">a32c6dbb-6cda-4dbd-9260-10acb5ef5078</guid>
-      <pubDate>Sat, 28 Nov 2026 15:04:38 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Operators are using sensors and sophisticated software to dynamically adjust the safety limits on existing transmission lines, eking out more capacity from the network already in place as AI-driven demand rises. The IEA says such sensing and dynamic ratings can unlock capacity more quickly and at lower cost than building new lines.</description>
-      <content:encoded><![CDATA[<p>Operators are using sensors and sophisticated software to <a href="https://www.ft.com/content/7db3c2c9-dfad-4b5d-a8dc-aabf6fa87440">dynamically adjust the safety limits on existing transmission lines</a>, eking out more capacity from the network already in place as AI-driven demand rises. The IEA says such sensing and dynamic ratings can unlock capacity more quickly and at lower cost than building new lines.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
