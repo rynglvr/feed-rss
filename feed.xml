@@ -5,8 +5,74 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 16:00:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:58:00 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Largest object yet squeezed into a near-quantum state</title>
+      <link>https://physics.mit.edu/news/physicists-squeeze-the-largest-object-yet-into-a-quantum-state/</link>
+      <guid isPermaLink="false">efbae13e-7ae8-41bc-babe-3e00b8a97e4e</guid>
+      <pubDate>Mon, 07 Dec 2026 23:31:45 GMT</pubDate>
+      <category>Quantum mechanics</category>
+      <description>MIT physicists squeezed a 70-micrometer cantilever to within a few quanta of its quantum ground state. Scaling to larger masses comes next, to test whether gravity acts on quantum objects.</description>
+      <content:encoded><![CDATA[<p><a href="https://physics.mit.edu/news/physicists-squeeze-the-largest-object-yet-into-a-quantum-state/">MIT physicists</a> squeezed a 70-micrometer cantilever to within a few quanta of its quantum ground state. Scaling to larger masses comes next, to test whether gravity acts on quantum objects.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Teter says he told Huang &#x27;right away&#x27; about Megaspeed block</title>
+      <link>https://www.techmeme.com/261207/p59#a261207p59</link>
+      <guid isPermaLink="false">8d71d150-1b29-4edb-87d0-e34b88269b0f</guid>
+      <pubDate>Mon, 07 Dec 2026 23:01:23 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8d71d150-1b29-4edb-87d0-e34b88269b0f.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8d71d150-1b29-4edb-87d0-e34b88269b0f.jpg"/>
+      <description>Nvidia general counsel Tim Teter said he told CEO Jensen Huang “right away” about the October 2025 decision to block sales to Megaspeed, according to the 183-page transcript released Monday by two House committees. Huang had told the Senate Banking Committee he believed he was told “sometime later.”</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8d71d150-1b29-4edb-87d0-e34b88269b0f.jpg" alt="Teter says he told Huang &#x27;right away&#x27; about Megaspeed block"/></p>
+<p>Nvidia general counsel Tim Teter said he told CEO Jensen Huang “right away” about the October 2025 decision to block sales to Megaspeed, according to the <a href="https://www.techmeme.com/261207/p59#a261207p59">183-page transcript released Monday by two House committees</a>. Huang had told the Senate Banking Committee he believed he was told “sometime later.”</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>DoorDash breach exposes 273.9M email addresses</title>
+      <link>https://www.techmeme.com/261207/p51#a261207p51</link>
+      <guid isPermaLink="false">833220ae-ee75-4a19-972b-163767a6abc0</guid>
+      <pubDate>Mon, 07 Dec 2026 23:00:33 GMT</pubDate>
+      <category>Tech news</category>
+      <description>The DoorDash breach exposed 273.9 million unique email addresses, according to Have I Been Pwned, along with customer names, phone numbers, and drop-off locations. DoorDash says no passwords, payment-card information, or full bank-account information was accessed, so the exposure points mainly toward phishing and identity theft.</description>
+      <content:encoded><![CDATA[<p>The <a href="https://www.techmeme.com/261207/p51#a261207p51">DoorDash breach</a> exposed 273.9 million unique email addresses, according to Have I Been Pwned, along with customer names, phone numbers, and drop-off locations. DoorDash says no passwords, payment-card information, or full bank-account information was accessed, so the exposure points mainly toward phishing and identity theft.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>MiniMax gates M4&#x27;s code-breaking powers</title>
+      <link>https://www.techmeme.com/261207/p54#a261207p54</link>
+      <guid isPermaLink="false">e1e9d7d9-a6f2-481b-b16d-95546407b461</guid>
+      <pubDate>Mon, 07 Dec 2026 22:59:49 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/e1e9d7d9-a6f2-481b-b16d-95546407b461.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/e1e9d7d9-a6f2-481b-b16d-95546407b461.jpg"/>
+      <description>MiniMax is pulling back some of M4&#x27;s capabilities and delaying the release of its weights, its AI safety head Atum Li told the South China Morning Post, according to Techmeme. Only qualified researchers and institutions will get the advanced cryptanalysis tools.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/e1e9d7d9-a6f2-481b-b16d-95546407b461.jpg" alt="MiniMax gates M4&#x27;s code-breaking powers"/></p>
+<p>MiniMax is pulling back some of M4&#x27;s capabilities and delaying the release of its weights, its AI safety head Atum Li told the South China Morning Post, according to <a href="https://www.techmeme.com/261207/p54#a261207p54">Techmeme</a>. Only qualified researchers and institutions will get the advanced cryptanalysis tools.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>California&#x27;s Assure Act would put auditors inside AI labs</title>
+      <link>https://www.techmeme.com/261207/p52#a261207p52</link>
+      <guid isPermaLink="false">5465f12a-0de1-4aed-8840-db6937c4ec4d</guid>
+      <pubDate>Mon, 07 Dec 2026 22:59:12 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5465f12a-0de1-4aed-8840-db6937c4ec4d.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5465f12a-0de1-4aed-8840-db6937c4ec4d.jpg"/>
+      <description>The Assure Act, introduced in California on Monday, would embed state-assigned auditors inside large AI developers, including OpenAI and Anthropic, to regularly review safety practices around their most advanced models. State officials would also gain emergency powers to suspend the training, use or release of those models.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5465f12a-0de1-4aed-8840-db6937c4ec4d.jpg" alt="California&#x27;s Assure Act would put auditors inside AI labs"/></p>
+<p>The <a href="https://www.techmeme.com/261207/p52#a261207p52">Assure Act</a>, introduced in California on Monday, would embed state-assigned auditors inside large AI developers, including OpenAI and Anthropic, to regularly review safety practices around their most advanced models. State officials would also gain emergency powers to suspend the training, use or release of those models.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>De La Soul detail Prince Paul reunion album</title>
+      <link>https://hiphophero.com/de-la-soul-prince-paul-reunion-album-new-details/</link>
+      <guid isPermaLink="false">7afab250-b6e3-4d5a-96a5-833c8a5b20fe</guid>
+      <pubDate>Mon, 07 Dec 2026 22:35:03 GMT</pubDate>
+      <category>Hip hop</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7afab250-b6e3-4d5a-96a5-833c8a5b20fe.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7afab250-b6e3-4d5a-96a5-833c8a5b20fe.jpg"/>
+      <description>De La Soul are reuniting with Prince Paul for a third Art Official Intelligence album. Maseo described the idea as the DJ versus the algorithm.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7afab250-b6e3-4d5a-96a5-833c8a5b20fe.jpg" alt="De La Soul detail Prince Paul reunion album"/></p>
+<p><a href="https://hiphophero.com/de-la-soul-prince-paul-reunion-album-new-details/">De La Soul</a> are reuniting with Prince Paul for a third Art Official Intelligence album. Maseo described the idea as the DJ versus the algorithm.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Running doubled resting vagus-nerve firing in mice</title>
       <link>https://www.ucl.ac.uk/news/2026/dec/exercise-supports-health-training-vagus-nerve</link>
@@ -1327,11 +1393,8 @@
       <guid isPermaLink="false">b66edfb2-008b-42b1-838d-67c2adbb8476</guid>
       <pubDate>Mon, 30 Nov 2026 15:47:28 GMT</pubDate>
       <category>Thinking clearly</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/b66edfb2-008b-42b1-838d-67c2adbb8476.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/b66edfb2-008b-42b1-838d-67c2adbb8476.jpg"/>
       <description>From 7 Takeaways issue 303, takeaway 5 of 7, Leo says understanding probabilities is essential for keeping perspective in a world of curated success stories. Ted Lamade&#x27;s Our Achilles Heel argues that some important scenarios call for ignoring the odds instead.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/b66edfb2-008b-42b1-838d-67c2adbb8476.jpg" alt="Our inability to understand probabilities — 7 Takeaways"/></p>
-<p>From <a href="https://7takeaways.com/5211">7 Takeaways issue 303</a>, takeaway 5 of 7, Leo says understanding probabilities is essential for keeping perspective in a world of curated success stories. Ted Lamade&#x27;s <a href="https://collabfund.com/blog/our-achilles-heel/?utm_source=7takeaways.com">Our Achilles Heel</a> argues that some important scenarios call for ignoring the odds instead.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>From <a href="https://7takeaways.com/5211">7 Takeaways issue 303</a>, takeaway 5 of 7, Leo says understanding probabilities is essential for keeping perspective in a world of curated success stories. Ted Lamade&#x27;s <a href="https://collabfund.com/blog/our-achilles-heel/?utm_source=7takeaways.com">Our Achilles Heel</a> argues that some important scenarios call for ignoring the odds instead.</p>]]></content:encoded>
     </item>
     <item>
       <title>Reality Check — The Code</title>
@@ -1348,56 +1411,8 @@
       <guid isPermaLink="false">9a050e0c-af9f-43d6-b95e-969661b6419d</guid>
       <pubDate>Mon, 30 Nov 2026 15:36:18 GMT</pubDate>
       <category>Thought-provoking ideas</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9a050e0c-af9f-43d6-b95e-969661b6419d.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9a050e0c-af9f-43d6-b95e-969661b6419d.jpg"/>
       <description>In 7 Takeaways issue 303, takeaway 1 of 7, Leo takes up Jonny Thomson&#x27;s The most important question you’ll ask a thousand times a day (Big Think), the first in a series on Epicureanism. The question to ask a thousand times a day is whether to carry on or do something different, and stretching the gap between impulse and action is how a decision becomes one you actually made.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9a050e0c-af9f-43d6-b95e-969661b6419d.jpg" alt="We have much more control over our lives than we suppose. — 7 Takeaways"/></p>
-<p>In <a href="https://7takeaways.com/5211">7 Takeaways issue 303</a>, takeaway 1 of 7, Leo takes up Jonny Thomson&#x27;s <a href="https://bigthinkmedia.substack.com/p/the-most-important-question-youll?utm_source=7takeaways.com">The most important question you’ll ask a thousand times a day</a> (Big Think), the first in a series on Epicureanism. The question to ask a thousand times a day is whether to carry on or do something different, and stretching the gap between impulse and action is how a decision becomes one you actually made.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>My fatal flaw is being able to see everyone else&#x27;s point of view</title>
-      <link>https://7takeaways.com/5211</link>
-      <guid isPermaLink="false">d6edd8da-b5b6-4389-bbf9-a28d72251712</guid>
-      <pubDate>Mon, 30 Nov 2026 15:35:40 GMT</pubDate>
-      <category>Thought-provoking ideas</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d6edd8da-b5b6-4389-bbf9-a28d72251712.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d6edd8da-b5b6-4389-bbf9-a28d72251712.jpg"/>
-      <description>From 7 Takeaways issue 303, takeaway 2 of 7. Leo takes up The Terrible Curse Of Being Able To See Everyone Else&#x27;s Point Of View by Annie Scott, agreeing that seeing the other side is a curse in a society that rewards extremism and conflict, and his advice is to keep being open-minded.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d6edd8da-b5b6-4389-bbf9-a28d72251712.jpg" alt="My fatal flaw is being able to see everyone else&#x27;s point of view"/></p>
-<p>From <a href="https://7takeaways.com/5211">7 Takeaways issue 303</a>, takeaway 2 of 7. Leo takes up <a href="https://anniescott.substack.com">The Terrible Curse Of Being Able To See Everyone Else&#x27;s Point Of View</a> by Annie Scott, agreeing that seeing the other side is a curse in a society that rewards extremism and conflict, and his advice is to keep being open-minded.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>The only way they can discover you is by putting things out there</title>
-      <link>https://7takeaways.com/5211</link>
-      <guid isPermaLink="false">a162af29-1ff1-4c5a-8fef-f6271742c221</guid>
-      <pubDate>Mon, 30 Nov 2026 15:25:51 GMT</pubDate>
-      <category>Thought-provoking ideas</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a162af29-1ff1-4c5a-8fef-f6271742c221.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a162af29-1ff1-4c5a-8fef-f6271742c221.jpg"/>
-      <description>From 7 Takeaways issue 303 — takeaway 3 of 7, Leo takes up How To Make Something People Give a Shit About by JA Westenberg, on making things people care about. Success goes not to the most talented but to the hardest-working, yet work only counts when it makes something other people value, so care about what others care about.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a162af29-1ff1-4c5a-8fef-f6271742c221.jpg" alt="The only way they can discover you is by putting things out there"/></p>
-<p>From <a href="https://7takeaways.com/5211">7 Takeaways issue 303</a> — takeaway 3 of 7, Leo takes up <a href="https://www.joanwestenberg.com/p/how-to-make-something-people-give?utm_source=7takeaways.com">How To Make Something People Give a Shit About</a> by JA Westenberg, on making things people care about. Success goes not to the most talented but to the hardest-working, yet work only counts when it makes something other people value, so care about what others care about.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Your brain hears everything your mouth says. — 7 Takeaways</title>
-      <link>https://7takeaways.com/5211</link>
-      <guid isPermaLink="false">bd96356d-a218-4413-8784-3d1c2a224844</guid>
-      <pubDate>Mon, 30 Nov 2026 15:21:18 GMT</pubDate>
-      <category>Thought-provoking ideas</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/bd96356d-a218-4413-8784-3d1c2a224844.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/bd96356d-a218-4413-8784-3d1c2a224844.jpg"/>
-      <description>From 7 Takeaways issue 303 — takeaway 7 of 7; Tell Me Where It Hurts: The New Science of Pain and How to Heal — Rachel Zoffness PhD — (ebook); while the book is about pain and pain management, and the quote above is specifically about what we tell ourselves about pain, the idea seems so much more broadly applicable; it&#x27;s self-talk, plain and simple; specifically, it&#x27;s what we say to others and to…</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/bd96356d-a218-4413-8784-3d1c2a224844.jpg" alt="Your brain hears everything your mouth says. — 7 Takeaways"/></p>
-<p>From <a href="https://7takeaways.com/5211">7 Takeaways issue 303</a> — takeaway 7 of 7; <a href="https://go.askleo.com">Tell Me Where It Hurts: The New Science of Pain and How to Heal</a> — Rachel Zoffness PhD — (ebook); while the book is about pain and pain management, and the quote above is specifically about what we tell ourselves about pain, the idea seems so much more broadly applicable; it&#x27;s self-talk, plain and simple; specifically, it&#x27;s what we say to others and to ourselves, even when we&#x27;re not really thinking about it; it&#x27;s our belief in our abilities, our self-image, and just about anything else that relates to how we think about ourselves; and just as with pain, what we believe is a huge driver of what we feel, emotionally, physically, and psychologically; &#x27;Pain Voice thoughts are typically negative, pessimistic, discouraging, and even catastrophic; they predict terrible outcomes, amplifying our sense of danger and fear; this is the voice of worries, what-ifs, and worst-case scenarios&#x27;; replace &quot;Pain Voice&quot; with whatever you&#x27;re thinking about yourself, and you&#x27;ll get a sense of how powerful your own words are. Do this: Watch your words #self-talk.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Mind Blown — The Code</title>
-      <link>https://codenewsletter.ai/p/dating-startup-s-viral-post-sparks-claude-sabotage-debate</link>
-      <guid isPermaLink="false">163a5a10-4cec-43d0-9fd3-9abdb971f208</guid>
-      <pubDate>Mon, 30 Nov 2026 15:19:51 GMT</pubDate>
-      <category>Tech news</category>
-      <description>From The Code (Nov 30, 2026): Mind Blown: A new project demo boots a complete Linux machine inside a browser tab with coding agents included. Vercel&#x27;s CEO is calling it unreal (7.8K likes).</description>
-      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/dating-startup-s-viral-post-sparks-claude-sabotage-debate">The Code (Nov 30, 2026)</a>: Mind Blown: A new project demo boots a complete Linux machine inside a browser tab with coding agents included. Vercel&#x27;s CEO is calling it unreal (7.8K likes).</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>In <a href="https://7takeaways.com/5211">7 Takeaways issue 303</a>, takeaway 1 of 7, Leo takes up Jonny Thomson&#x27;s <a href="https://bigthinkmedia.substack.com/p/the-most-important-question-youll?utm_source=7takeaways.com">The most important question you’ll ask a thousand times a day</a> (Big Think), the first in a series on Epicureanism. The question to ask a thousand times a day is whether to carry on or do something different, and stretching the gap between impulse and action is how a decision becomes one you actually made.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
