@@ -5,8 +5,17 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Big Idea — the daily thought experiments, paradoxes, and named ideas from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 23:57:56 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:00:09 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/big-idea.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Big Idea: The Prisoner&#x27;s Dilemma — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Prisoner%27s_dilemma</link>
+      <guid isPermaLink="false">0f135910-d0e2-43d8-8b12-652fde9017d3</guid>
+      <pubDate>Mon, 07 Dec 2026 15:00:05 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Defecting is the best move for each prisoner no matter what the other does, so both defect and land on the worse outcome for both. The same trap shapes arms races, climate action and price wars, where each side gains by defecting alone but everyone loses when all defect.</description>
+      <content:encoded><![CDATA[<p>Defecting is the best move for each prisoner no matter what the other does, so both defect and land on the worse outcome for both. The same trap shapes <a href="https://en.wikipedia.org/wiki/Prisoner%27s_dilemma">arms races, climate action and price wars</a>, where each side gains by defecting alone but everyone loses when all defect.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Big Idea: Hilbert&#x27;s Hotel — Daily Learning</title>
       <link>https://en.wikipedia.org/wiki/Hilbert&#x27;s_paradox_of_the_Grand_Hotel</link>
