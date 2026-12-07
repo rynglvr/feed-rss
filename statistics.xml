@@ -5,7 +5,7 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 16:00:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:58:00 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Statistics: P-Hacking and Multiple Comparisons — Daily Learning</title>
@@ -88,11 +88,8 @@
       <guid isPermaLink="false">90d862cb-c342-43d8-9f77-31f652ff5a5c</guid>
       <pubDate>Mon, 30 Nov 2026 15:28:23 GMT</pubDate>
       <category>Daily Learning</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/90d862cb-c342-43d8-9f77-31f652ff5a5c.webp" type="image/webp" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/90d862cb-c342-43d8-9f77-31f652ff5a5c.webp"/>
       <description>A team that has gone over 2.5 goals in 5 of its first 6 matches looks like an 83% proposition, but shrinkage pulls that noisy rate toward the 52% league average, landing at about 58%, so at a book price of 1.60 the apparent edge disappears. The same pull is the James–Stein surprise: when you estimate three or more things at once, shrinking each toward the average beats the raw numbers on total…</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/90d862cb-c342-43d8-9f77-31f652ff5a5c.webp" alt="Statistics: Shrinkage estimation — Daily Learning"/></p>
-<p>A team that has gone over 2.5 goals in 5 of its first 6 matches looks like an 83% proposition, but <a href="https://www.statometrics.com/academy/ratings-and-models/shrinkage">shrinkage</a> pulls that noisy rate toward the 52% league average, landing at about 58%, so at a book price of 1.60 the apparent edge disappears. The same pull is the <a href="https://r-statistics.co/Empirical-Bayes-in-R.html">James–Stein surprise</a>: when you estimate three or more things at once, shrinking each toward the average beats the raw numbers on total error, even for unrelated quantities.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>A team that has gone over 2.5 goals in 5 of its first 6 matches looks like an 83% proposition, but <a href="https://www.statometrics.com/academy/ratings-and-models/shrinkage">shrinkage</a> pulls that noisy rate toward the 52% league average, landing at about 58%, so at a book price of 1.60 the apparent edge disappears. The same pull is the <a href="https://r-statistics.co/Empirical-Bayes-in-R.html">James–Stein surprise</a>: when you estimate three or more things at once, shrinking each toward the average beats the raw numbers on total error, even for unrelated quantities.</p>]]></content:encoded>
     </item>
     <item>
       <title>Statistics: Likelihood Ratios — Daily Learning</title>
