@@ -5,8 +5,20 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 23:57:56 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:00:09 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Statistics: P-Hacking and Multiple Comparisons — Daily Learning</title>
+      <link>http://datasense.ac/concepts/multiple-comparisons</link>
+      <guid isPermaLink="false">521a9be4-b6ad-4e99-8a36-2cdabe5a77c9</guid>
+      <pubDate>Mon, 07 Dec 2026 15:01:11 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/521a9be4-b6ad-4e99-8a36-2cdabe5a77c9.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/521a9be4-b6ad-4e99-8a36-2cdabe5a77c9.png"/>
+      <description>P-hacking is running analysis after analysis until one clears the usual 5% bar, then reporting that result as if it were the only test you ran. Test 20 useless betting systems and roughly 64% of the time at least one looks like a real edge, even though none is.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/521a9be4-b6ad-4e99-8a36-2cdabe5a77c9.png" alt="Statistics: P-Hacking and Multiple Comparisons — Daily Learning"/></p>
+<p><a href="http://datasense.ac/concepts/multiple-comparisons">P-hacking</a> is running analysis after analysis until one clears the usual 5% bar, then reporting that result as if it were the only test you ran. Test 20 useless betting systems and roughly 64% of the time at least one looks like a real edge, even though none is.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Statistics: Survivorship Bias — Daily Learning</title>
       <link>https://www.effortlessmath.com/blog/survivorship-bias/</link>
