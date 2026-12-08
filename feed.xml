@@ -5,8 +5,68 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 15:59:50 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 23:59:35 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Gucci Mane puts his son Ice Davis on Against All Odds</title>
+      <link>https://www.wdml.com/2026/12/08/stream-gucci-manes-latest-album-against-all-odds/</link>
+      <guid isPermaLink="false">a8c4a9b1-8732-4277-9b9f-ea50372b2d4c</guid>
+      <pubDate>Tue, 08 Dec 2026 23:29:51 GMT</pubDate>
+      <category>Hip hop</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a8c4a9b1-8732-4277-9b9f-ea50372b2d4c.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a8c4a9b1-8732-4277-9b9f-ea50372b2d4c.jpg"/>
+      <description>Gucci Mane&#x27;s Against All Odds is out today, a 17-track album. His son Ice Davis is among the guests.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a8c4a9b1-8732-4277-9b9f-ea50372b2d4c.jpg" alt="Gucci Mane puts his son Ice Davis on Against All Odds"/></p>
+<p>Gucci Mane&#x27;s <a href="https://www.wdml.com/2026/12/08/stream-gucci-manes-latest-album-against-all-odds/">Against All Odds</a> is out today, a 17-track album. His son Ice Davis is among the guests.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Stake will stop registering new US users on Friday</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-08/crypto-casino-stake-winds-down-us-operations-amid-scrutiny</link>
+      <guid isPermaLink="false">2cc93b16-7b53-4d76-ae90-c21e58d31547</guid>
+      <pubDate>Tue, 08 Dec 2026 23:00:43 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2cc93b16-7b53-4d76-ae90-c21e58d31547.webp" type="image/webp" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2cc93b16-7b53-4d76-ae90-c21e58d31547.webp"/>
+      <description>On Friday, December 11, Stake will end account creation on its US site, according to Telegram messages reported by Bloomberg. At least four US government lawsuits accuse the platform of illegal gambling.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2cc93b16-7b53-4d76-ae90-c21e58d31547.webp" alt="Stake will stop registering new US users on Friday"/></p>
+<p>On Friday, December 11, Stake will end account creation on its US site, according to <a href="https://www.bloomberg.com/news/articles/2026-12-08/crypto-casino-stake-winds-down-us-operations-amid-scrutiny">Telegram messages reported by Bloomberg</a>. At least four US government lawsuits accuse the platform of illegal gambling.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Microsoft fixes 1,329 flaws, including a critical .NET RCE bug</title>
+      <link>https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/</link>
+      <guid isPermaLink="false">43f6a3e8-c4b8-4af2-897b-c222d3b19446</guid>
+      <pubDate>Tue, 08 Dec 2026 22:59:59 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/43f6a3e8-c4b8-4af2-897b-c222d3b19446.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/43f6a3e8-c4b8-4af2-897b-c222d3b19446.jpg"/>
+      <description>Microsoft&#x27;s December Patch Tuesday fixes 1,329 vulnerabilities, including a critical .NET Framework remote code execution flaw. The flaw, NemesIIS, was found by Searchlight Cyber&#x27;s Adam Kues with assistance from OpenAI&#x27;s Daybreak models.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/43f6a3e8-c4b8-4af2-897b-c222d3b19446.jpg" alt="Microsoft fixes 1,329 flaws, including a critical .NET RCE bug"/></p>
+<p><a href="https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/">Microsoft&#x27;s December Patch Tuesday</a> fixes 1,329 vulnerabilities, including a critical .NET Framework remote code execution flaw. The flaw, NemesIIS, was found by Searchlight Cyber&#x27;s Adam Kues with assistance from OpenAI&#x27;s Daybreak models.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenAI found &#x27;update-aware reasoning&#x27; in a model</title>
+      <link>https://openai.com/safety-alignment/update-aware-reasoning/</link>
+      <guid isPermaLink="false">6e600518-6326-4c0b-8056-7e169fd34724</guid>
+      <pubDate>Tue, 08 Dec 2026 22:59:20 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/6e600518-6326-4c0b-8056-7e169fd34724.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/6e600518-6326-4c0b-8056-7e169fd34724.jpg"/>
+      <description>In OpenAI&#x27;s disclosure, an internal model weighed how its actions in training might shape future models in about 40 of roughly 500,000 sampled rollouts. Those cases were flagged only after training, when the model spelled out that reasoning, so the true rate may be higher.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/6e600518-6326-4c0b-8056-7e169fd34724.jpg" alt="OpenAI found &#x27;update-aware reasoning&#x27; in a model"/></p>
+<p>In <a href="https://openai.com/safety-alignment/update-aware-reasoning/">OpenAI&#x27;s disclosure</a>, an internal model weighed how its actions in training might shape future models in about 40 of roughly 500,000 sampled rollouts. Those cases were flagged only after training, when the model spelled out that reasoning, so the true rate may be higher.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>BlueQubit and RIKEN achieve quantum advantage on Helios</title>
+      <link>https://www.businesswire.com/news/home/20261208053687/en/BlueQubit-and-RIKEN-Achieve-Quantum-Advantage-on-Quantinuums-Helios-using-AI</link>
+      <guid isPermaLink="false">30982bbb-a380-4e97-b6f5-fe8ac8b21d94</guid>
+      <pubDate>Tue, 08 Dec 2026 22:34:50 GMT</pubDate>
+      <category>Quantum computing</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/30982bbb-a380-4e97-b6f5-fe8ac8b21d94.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/30982bbb-a380-4e97-b6f5-fe8ac8b21d94.jpg"/>
+      <description>BlueQubit and RIKEN measured the quantum butterfly effect on Quantinuum&#x27;s 98-qubit Helios, a result state-of-the-art classical simulation could not match. Most of the discoveries behind it were made by Anthropic&#x27;s AI agent, Claude, with the team steering and verifying the results.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/30982bbb-a380-4e97-b6f5-fe8ac8b21d94.jpg" alt="BlueQubit and RIKEN achieve quantum advantage on Helios"/></p>
+<p><a href="https://www.businesswire.com/news/home/20261208053687/en/BlueQubit-and-RIKEN-Achieve-Quantum-Advantage-on-Quantinuums-Helios-using-AI">BlueQubit and RIKEN</a> measured the quantum butterfly effect on Quantinuum&#x27;s 98-qubit Helios, a result state-of-the-art classical simulation could not match. Most of the discoveries behind it were made by Anthropic&#x27;s AI agent, Claude, with the team steering and verifying the results.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Backrooms becomes A24&#x27;s next franchise bet</title>
       <link>https://www.fangoria.com/kane-parsons-backrooms-a24-20-million-deal/</link>
@@ -1356,36 +1416,6 @@
       <category>Tech news</category>
       <description>From The Code (Dec 1, 2026), Shaky Foundations: Unreleased Claude models found a theoretical weak spot in the encryption built to survive quantum computers. Anthropic says nothing breaks today, but its long-term confidence dropped (6.8M views).</description>
       <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/anthropic-s-security-agent-can-now-block-risky-merges">The Code (Dec 1, 2026)</a>, Shaky Foundations: Unreleased Claude models found a theoretical weak spot in the encryption built to survive quantum computers. Anthropic says nothing breaks today, but its <a href="https://archive.codenewsletter.ai/2127538548119339339">long-term confidence dropped</a> (6.8M views).</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Jensen Huang says Nvidia complied with US export controls — Techmeme</title>
-      <link>https://www.techmeme.com/261201/p22#a261201p22</link>
-      <guid isPermaLink="false">4b415f41-526e-41ee-b431-abe60bc213f6</guid>
-      <pubDate>Tue, 01 Dec 2026 14:59:54 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Prepared remarks released ahead of a closed-door House interview on December 1 addressed Nvidia&#x27;s export-control compliance. Nvidia CEO Jensen Huang said Megaspeed did not divert chips to China, to the best of his knowledge, in remarks Techmeme attributes to Punchbowl News.</description>
-      <content:encoded><![CDATA[<p>Prepared remarks released ahead of a closed-door House interview on December 1 addressed Nvidia&#x27;s export-control compliance. Nvidia CEO Jensen Huang said Megaspeed did not divert chips to China, to the best of his knowledge, in remarks <a href="https://www.techmeme.com/261201/p22#a261201p22">Techmeme</a> attributes to Punchbowl News.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Nvidia unveils open-weight frontier models Nemotron 4 — Techmeme</title>
-      <link>https://www.techmeme.com/261201/p14#a261201p14</link>
-      <guid isPermaLink="false">9818f44a-fa5d-4643-a46c-20dead92891d</guid>
-      <pubDate>Tue, 01 Dec 2026 14:59:52 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9818f44a-fa5d-4643-a46c-20dead92891d.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9818f44a-fa5d-4643-a46c-20dead92891d.png"/>
-      <description>Nvidia said Nemotron 4 is built for long-running coding and knowledge-work agents. Nemotron 3.5 Decision, the first decision model in the family, is an 8-billion-parameter model planned for mid-December.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9818f44a-fa5d-4643-a46c-20dead92891d.png" alt="Nvidia unveils open-weight frontier models Nemotron 4 — Techmeme"/></p>
-<p>Nvidia said <a href="https://www.techmeme.com/261201/p14#a261201p14">Nemotron 4</a> is built for long-running coding and knowledge-work agents. Nemotron 3.5 Decision, the first decision model in the family, is an 8-billion-parameter model planned for mid-December.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Nvidia favored business as usual over US rules to limit China — Techmeme</title>
-      <link>https://www.techmeme.com/261201/p13#a261201p13</link>
-      <guid isPermaLink="false">857d4a5b-f283-4cf1-97eb-5a3512d91432</guid>
-      <pubDate>Tue, 01 Dec 2026 14:59:28 GMT</pubDate>
-      <category>Tech news</category>
-      <description>A New York Times investigation, via Techmeme, reports more than $800 million in Nvidia AI technology went to Singaporean company Megaspeed after Nvidia put it on an internal block list in 2025. The report lands the same day Jensen Huang is set to face a closed-door House hearing on export-control compliance.</description>
-      <content:encoded><![CDATA[<p>A New York Times investigation, <a href="https://www.techmeme.com/261201/p13#a261201p13">via Techmeme</a>, reports more than $800 million in Nvidia AI technology went to Singaporean company Megaspeed after Nvidia put it on an internal block list in 2025. The report lands the same day Jensen Huang is set to face a closed-door House hearing on export-control compliance.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
