@@ -5,8 +5,17 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 23:58:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:59:50 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Statistics: The Winner&#x27;s Curse — Daily Learning</title>
+      <link>https://www.thewhyweproject.com/articles/why-the-auction-winner-often-overpays</link>
+      <guid isPermaLink="false">468d50d4-ce77-48ea-9092-ccc55431988b</guid>
+      <pubDate>Tue, 08 Dec 2026 15:00:29 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Winning an auction can be bad news when everyone is guessing at one true value, because the winner is usually the bidder who overestimated it the most. The fix is to shade your bid down, bidding as if you had already heard that news.</description>
+      <content:encoded><![CDATA[<p><a href="https://www.thewhyweproject.com/articles/why-the-auction-winner-often-overpays">Winning an auction can be bad news</a> when everyone is guessing at one true value, because the winner is usually the bidder who overestimated it the most. The fix is to shade your bid down, bidding as if you had already heard that news.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Statistics: P-Hacking and Multiple Comparisons — Daily Learning</title>
       <link>http://datasense.ac/concepts/multiple-comparisons</link>
