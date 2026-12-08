@@ -5,8 +5,17 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Big Idea — the daily thought experiments, paradoxes, and named ideas from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 23:58:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:59:50 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/big-idea.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Big Idea: The Hard Problem of Consciousness — Daily Learning</title>
+      <link>https://consc.net/papers/facing.html</link>
+      <guid isPermaLink="false">c3640fbb-9125-4e9f-87f8-4cf7d4a9daa7</guid>
+      <pubDate>Tue, 08 Dec 2026 15:00:10 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>In a 1995 paper, David Chalmers called explaining the brain&#x27;s functions the easy problems and explaining experience itself the hard one. His zombie sharpens the question: a being atom-for-atom identical to you, behaving exactly as you do, with nothing it is like to be inside it.</description>
+      <content:encoded><![CDATA[<p>In a <a href="https://consc.net/papers/facing.html">1995 paper</a>, David Chalmers called explaining the brain&#x27;s functions the easy problems and explaining experience itself the hard one. His zombie sharpens the question: a being atom-for-atom identical to you, behaving exactly as you do, with nothing it is like to be inside it.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Big Idea: The Prisoner&#x27;s Dilemma — Daily Learning</title>
       <link>https://en.wikipedia.org/wiki/Prisoner%27s_dilemma</link>
