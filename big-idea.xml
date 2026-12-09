@@ -5,8 +5,20 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Big Idea — the daily thought experiments, paradoxes, and named ideas from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 23:59:35 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:00:45 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/big-idea.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Big Idea: The Sleeping Beauty Problem — Daily Learning</title>
+      <link>http://www.princeton.edu/~adame/papers/sleeping/sleeping.pdf</link>
+      <guid isPermaLink="false">58c63716-7d54-4cb1-bea4-a9486209fc7d</guid>
+      <pubDate>Wed, 09 Dec 2026 15:03:55 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/58c63716-7d54-4cb1-bea4-a9486209fc7d.webp" type="image/webp" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/58c63716-7d54-4cb1-bea4-a9486209fc7d.webp"/>
+      <description>A 2020 survey found 40.3% of philosophers undecided on Sleeping Beauty, with the rest split between 1/2 and 1/3. Sleeping Beauty is put to sleep on Sunday, a fair coin is tossed, heads wakes her Monday only and tails wakes her Monday and Tuesday with her memory erased, so she cannot tell which waking this is.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/58c63716-7d54-4cb1-bea4-a9486209fc7d.webp" alt="Big Idea: The Sleeping Beauty Problem — Daily Learning"/></p>
+<p>A 2020 survey found 40.3% of philosophers undecided on Sleeping Beauty, with the rest split between 1/2 and 1/3. <a href="http://www.princeton.edu/~adame/papers/sleeping/sleeping.pdf">Sleeping Beauty</a> is put to sleep on Sunday, a fair coin is tossed, heads wakes her Monday only and tails wakes her Monday and Tuesday with her memory erased, so she cannot tell which waking this is.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Big Idea: The Hard Problem of Consciousness — Daily Learning</title>
       <link>https://consc.net/papers/facing.html</link>
