@@ -5,8 +5,110 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 23:59:35 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:00:45 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Zeta Set print-to-demand window opens today</title>
+      <link>https://www.thegamer.com/magic-the-gathering-zeta-set-print-on-demand-window/</link>
+      <guid isPermaLink="false">74758f6c-6bed-4d82-8312-c25be341491f</guid>
+      <pubDate>Wed, 09 Dec 2026 15:34:05 GMT</pubDate>
+      <category>Magic: The Gathering</category>
+      <description>The Secret Lair x MSCHF Zeta Set re-release costs $19.92 per 7-card booster. The 24-hour window runs from 9 am PT Wednesday December 9 to 9 am PT Thursday December 10.</description>
+      <content:encoded><![CDATA[<p><a href="https://www.thegamer.com/magic-the-gathering-zeta-set-print-on-demand-window/">The Secret Lair x MSCHF Zeta Set re-release</a> costs $19.92 per 7-card booster. The 24-hour window runs from 9 am PT Wednesday December 9 to 9 am PT Thursday December 10.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Rare Events May Dominate Misalignment Risk — LessWrong</title>
+      <link>https://www.lesswrong.com/posts/bm7R7p7ijXiTevBm8/rare-events-may-dominate-misalignment-risk</link>
+      <guid isPermaLink="false">8b366574-08af-435d-918a-7621e6ff4149</guid>
+      <pubDate>Wed, 09 Dec 2026 15:05:09 GMT</pubDate>
+      <category>AI safety</category>
+      <description>A new LessWrong post argues that falling rates of visible misbehavior do not mean falling total harm. In Apollo&#x27;s coding-agent sessions, the costliest 1% of mistakes accounted for 20% of estimated cost.</description>
+      <content:encoded><![CDATA[<p>A <a href="https://www.lesswrong.com/posts/bm7R7p7ijXiTevBm8/rare-events-may-dominate-misalignment-risk">new LessWrong post</a> argues that falling rates of visible misbehavior do not mean falling total harm. In Apollo&#x27;s coding-agent sessions, the costliest 1% of mistakes accounted for 20% of estimated cost.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Paradoxes Of Prescriptivism — Astral Codex Ten</title>
+      <link>https://www.astralcodexten.com/p/paradoxes-of-prescriptivism</link>
+      <guid isPermaLink="false">cb2ddfac-6b51-4ab0-85e8-b9ccacbeea28</guid>
+      <pubDate>Wed, 09 Dec 2026 15:02:33 GMT</pubDate>
+      <category>Thought-provoking ideas</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/cb2ddfac-6b51-4ab0-85e8-b9ccacbeea28.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/cb2ddfac-6b51-4ab0-85e8-b9ccacbeea28.jpg"/>
+      <description>Scott Alexander argues the prescriptivist fight is really a question of timing, since even a descriptivist would correct a student who spelled there, their, and they&#x27;re all as &quot;thair.&quot; He proposes splitting the difference at 50% adoption.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/cb2ddfac-6b51-4ab0-85e8-b9ccacbeea28.jpg" alt="Paradoxes Of Prescriptivism — Astral Codex Ten"/></p>
+<p><a href="https://www.astralcodexten.com/p/paradoxes-of-prescriptivism">Scott Alexander</a> argues the prescriptivist fight is really a question of timing, since even a descriptivist would correct a student who spelled there, their, and they&#x27;re all as &quot;thair.&quot; He proposes splitting the difference at 50% adoption.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Test Before Trust — The Code</title>
+      <link>https://codenewsletter.ai/p/google-s-new-image-model-lets-you-edit-like-figma</link>
+      <guid isPermaLink="false">8fcb58bb-27e0-4e6c-a88b-db4ca0822196</guid>
+      <pubDate>Wed, 09 Dec 2026 15:02:20 GMT</pubDate>
+      <category>Developer tools</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8fcb58bb-27e0-4e6c-a88b-db4ca0822196.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8fcb58bb-27e0-4e6c-a88b-db4ca0822196.png"/>
+      <description>From The Code (Dec 9, 2026) Test Before Trust: Now that anyone can build AI agents, evals have become critical. Google just dropped a 5-day course that helps you catch agent failures before users do (1K bookmarks).</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8fcb58bb-27e0-4e6c-a88b-db4ca0822196.png" alt="Test Before Trust — The Code"/></p>
+<p>From <a href="https://codenewsletter.ai/p/google-s-new-image-model-lets-you-edit-like-figma">The Code (Dec 9, 2026)</a><br/>Test Before Trust: Now that anyone can build AI agents, evals have become critical. Google just <a href="https://archive.codenewsletter.ai/2130018461829242930">dropped a 5-day course</a> that helps you catch agent failures before users do (1K bookmarks).</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Google Cloud rolls out Gemini agent globally to Workspace — Techmeme</title>
+      <link>https://www.techmeme.com/261209/p31#a261209p31</link>
+      <guid isPermaLink="false">2e9025cc-56d9-4ea8-bd8d-38805498547c</guid>
+      <pubDate>Wed, 09 Dec 2026 15:02:10 GMT</pubDate>
+      <category>Tech news</category>
+      <description>Google is expanding its Gemini agent for business globally into Google Workspace, starting today. Inside Workspace, its new minis are avatar-equipped coworker agents built to take on recurring tasks.</description>
+      <content:encoded><![CDATA[<p>Google is <a href="https://www.techmeme.com/261209/p31#a261209p31">expanding its Gemini agent for business globally into Google Workspace</a>, starting today. Inside Workspace, its new minis are avatar-equipped coworker agents built to take on recurring tasks.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How to build persistent agents (by LangChain) — The Code</title>
+      <link>https://codenewsletter.ai/p/google-s-new-image-model-lets-you-edit-like-figma</link>
+      <guid isPermaLink="false">945ec167-867f-4fcc-b8d0-eb7e92aa3854</guid>
+      <pubDate>Wed, 09 Dec 2026 15:02:06 GMT</pubDate>
+      <category>Developer tools</category>
+      <description>From The Code (Dec 9, 2026), How to build persistent agents (by LangChain): Persistent agents let you automate long-term workflows, but they can easily drift or fail quietly. This guide shows you how to keep them reliable using durable runtimes, trace evaluation, and strict guardrails.</description>
+      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/google-s-new-image-model-lets-you-edit-like-figma">The Code (Dec 9, 2026)</a>, <a href="https://www.langchain.com/blog/building-persistent-agents">How to build persistent agents (by LangChain)</a>: Persistent agents let you automate long-term workflows, but they can easily drift or fail quietly. This guide shows you how to keep them reliable using durable runtimes, trace evaluation, and strict guardrails.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Rivian unveils the D2 robotaxi for Uber</title>
+      <link>https://www.techmeme.com/261209/p30#a261209p30</link>
+      <guid isPermaLink="false">c94bb622-e158-42a9-8008-8b9f8466f5ad</guid>
+      <pubDate>Wed, 09 Dec 2026 15:01:37 GMT</pubDate>
+      <category>Tech news</category>
+      <description>The D2 is a purpose-built robotaxi based on Rivian&#x27;s R2 SUV, built for Uber&#x27;s network. Starting in San Francisco and Miami in 2028, Rivian plans to deploy 10,000 of them.</description>
+      <content:encoded><![CDATA[<p>The <a href="https://www.techmeme.com/261209/p30#a261209p30">D2</a> is a purpose-built robotaxi based on Rivian&#x27;s R2 SUV, built for Uber&#x27;s network. Starting in San Francisco and Miami in 2028, Rivian plans to deploy 10,000 of them.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>ASML warns US MATCH Act could help China — Techmeme</title>
+      <link>https://www.techmeme.com/261209/p25#a261209p25</link>
+      <guid isPermaLink="false">c76b2d3e-f537-4610-bb4b-f7e8a0ec97bc</guid>
+      <pubDate>Wed, 09 Dec 2026 15:00:20 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c76b2d3e-f537-4610-bb4b-f7e8a0ec97bc.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c76b2d3e-f537-4610-bb4b-f7e8a0ec97bc.jpg"/>
+      <description>ASML warned that the MATCH Act could force allies such as the Netherlands and Japan to tighten chip-export controls or face unilateral US restrictions on companies including ASML. The bill could restrict sales of the less advanced DUV machines ASML can still legally export to China.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c76b2d3e-f537-4610-bb4b-f7e8a0ec97bc.jpg" alt="ASML warns US MATCH Act could help China — Techmeme"/></p>
+<p><a href="https://www.techmeme.com/261209/p25#a261209p25">ASML warned</a> that the MATCH Act could force allies such as the Netherlands and Japan to tighten chip-export controls or face unilateral US restrictions on companies including ASML. The bill could restrict sales of the less advanced DUV machines ASML can still legally export to China.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>US scrutinizing AWS and Microsoft over China chip access — Techmeme</title>
+      <link>https://www.techmeme.com/261209/p27#a261209p27</link>
+      <guid isPermaLink="false">58d0f797-4569-4cee-ac71-9b89b23fd23f</guid>
+      <pubDate>Wed, 09 Dec 2026 15:00:10 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/58d0f797-4569-4cee-ac71-9b89b23fd23f.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/58d0f797-4569-4cee-ac71-9b89b23fd23f.jpg"/>
+      <description>US officials are examining the role of Amazon&#x27;s AWS and Microsoft in giving Chinese entities access to high-end Nvidia-powered servers and advanced AI models, according to Tim Culpan&#x27;s Culpium, via Techmeme. The initial inquiries take the focus beyond Chinese-owned data center providers.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/58d0f797-4569-4cee-ac71-9b89b23fd23f.jpg" alt="US scrutinizing AWS and Microsoft over China chip access — Techmeme"/></p>
+<p>US officials are examining the role of Amazon&#x27;s AWS and Microsoft in giving Chinese entities access to high-end Nvidia-powered servers and advanced AI models, according to Tim Culpan&#x27;s Culpium, <a href="https://www.techmeme.com/261209/p27#a261209p27">via Techmeme</a>. The initial inquiries take the focus beyond Chinese-owned data center providers.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Kong turns villain after a space infection</title>
+      <link>https://www.primetimer.com/features/godzilla-x-kong-supernova-trailer-breakdown-kong-turn-villain-after-getting-infected-by-space-crystals</link>
+      <guid isPermaLink="false">1195406d-142d-4d53-9a24-da3a9ddad6c8</guid>
+      <pubDate>Wed, 09 Dec 2026 10:35:50 GMT</pubDate>
+      <category>Sci-fi movies</category>
+      <description>Warner Bros. released the official teaser trailer for Godzilla x Kong: Supernova on Tuesday, December 8, 2026. Crystalline meteors from beyond Earth infect Kong and turn him against Godzilla.</description>
+      <content:encoded><![CDATA[<p>Warner Bros. released the <a href="https://www.primetimer.com/features/godzilla-x-kong-supernova-trailer-breakdown-kong-turn-villain-after-getting-infected-by-space-crystals">official teaser trailer for Godzilla x Kong: Supernova</a> on Tuesday, December 8, 2026. Crystalline meteors from beyond Earth infect Kong and turn him against Godzilla.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Gucci Mane puts his son Ice Davis on Against All Odds</title>
       <link>https://www.wdml.com/2026/12/08/stream-gucci-manes-latest-album-against-all-odds/</link>
@@ -1308,114 +1410,6 @@
       <description>Cambridge researchers found the missing piece in Mercury&#x27;s giant-impact story: collisions grind the blasted-off mantle into dust instead of letting it fall back. Sunlight then pushes that micron dust out of the solar system, leaving only 8.2% to return to Mercury.</description>
       <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/326ae01c-dceb-4168-b412-d155b76f8ccb.jpg" alt="Mercury lost most of its rock to blowing dust"/></p>
 <p><a href="https://pravdareport.com/news/science/175226-mercury-massive-core-mystery-solved/">Cambridge researchers</a> found the missing piece in Mercury&#x27;s giant-impact story: collisions grind the blasted-off mantle into dust instead of letting it fall back. Sunlight then pushes that micron dust out of the solar system, leaving only 8.2% to return to Mercury.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude found a quantum crack in post-quantum crypto</title>
-      <link>https://www.nature.com/articles/d41586-026-03913-3</link>
-      <guid isPermaLink="false">d1bb5be8-7499-40cb-80b9-4e5b3f6cdfc2</guid>
-      <pubDate>Tue, 01 Dec 2026 23:30:36 GMT</pubDate>
-      <category>Quantum mechanics</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d1bb5be8-7499-40cb-80b9-4e5b3f6cdfc2.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d1bb5be8-7499-40cb-80b9-4e5b3f6cdfc2.jpg"/>
-      <description>An unreleased Claude model found a quantum algorithm that in theory attacks the maths under ML-KEM and ML-DSA, the NIST post-quantum standards. It would need over 2^1000 quantum operations against the smallest standard keys, so deployed encryption stays safe for now.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d1bb5be8-7499-40cb-80b9-4e5b3f6cdfc2.jpg" alt="Claude found a quantum crack in post-quantum crypto"/></p>
-<p>An unreleased Claude model <a href="https://www.nature.com/articles/d41586-026-03913-3">found a quantum algorithm</a> that in theory attacks the maths under ML-KEM and ML-DSA, the NIST post-quantum standards. It would need over 2^1000 quantum operations against the smallest standard keys, so deployed encryption stays safe for now.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Google unveils Favorites for Search and Discover</title>
-      <link>https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/</link>
-      <guid isPermaLink="false">5b94bfea-5bea-4394-aebf-b4efc66b7f95</guid>
-      <pubDate>Tue, 01 Dec 2026 23:00:45 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Preferred Sources in Search and Follows in Discover are becoming one feature called Favorites. Search Console will now show clicks from Search AI features, starting Dec 1, 2026.</description>
-      <content:encoded><![CDATA[<p>Preferred Sources in Search and Follows in Discover are becoming one feature called Favorites. <a href="https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/">Search Console</a> will now show clicks from Search AI features, starting Dec 1, 2026.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Cerebras stock up 17.29% after multiyear Nvidia deal — Techmeme</title>
-      <link>https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html</link>
-      <guid isPermaLink="false">e5afea94-41f6-478a-ab8d-fd3cfb6b7c1c</guid>
-      <pubDate>Tue, 01 Dec 2026 23:00:39 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Even after Tuesday&#x27;s jump, Cerebras still closed well below its IPO price. The deal splits the work, with Nvidia&#x27;s GB300 racks handling prompt processing and Cerebras CS-3 systems handling token generation, coordinated by Nvidia Dynamo.</description>
-      <content:encoded><![CDATA[<p>Even after <a href="https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html">Tuesday&#x27;s jump</a>, Cerebras still closed well below its IPO price. The deal splits the work, with Nvidia&#x27;s GB300 racks handling prompt processing and Cerebras CS-3 systems handling token generation, coordinated by Nvidia Dynamo.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Sources: Nvidia VP of Healthcare Kimberly Powell is on leave — Techmeme</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-01/nvidia-vp-who-is-said-to-have-had-affair-with-huang-is-on-leave</link>
-      <guid isPermaLink="false">8efde92b-910f-4e0d-8be6-7c10febf45f6</guid>
-      <pubDate>Tue, 01 Dec 2026 23:00:26 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Kimberly Powell has not been active in Nvidia&#x27;s internal Slack channels in recent weeks, according to a person familiar with the situation. She was dropped from the speaker list for this week&#x27;s Nvidia conference in Washington.</description>
-      <content:encoded><![CDATA[<p><a href="https://www.bloomberg.com/news/articles/2026-12-01/nvidia-vp-who-is-said-to-have-had-affair-with-huang-is-on-leave">Kimberly Powell</a> has not been active in Nvidia&#x27;s internal Slack channels in recent weeks, according to a person familiar with the situation. She was dropped from the speaker list for this week&#x27;s Nvidia conference in Washington.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>AWS plans to move analytics onto DuckDB</title>
-      <link>https://thenewstack.io/aws-duckdb-athena-redshift-emr/</link>
-      <guid isPermaLink="false">bbec41b2-e131-479e-84d4-094505cb777c</guid>
-      <pubDate>Tue, 01 Dec 2026 22:59:47 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Amazon Athena is now powered by DuckDB, in preview. The engine is coming to Amazon EMR and will be built directly into Amazon Redshift.</description>
-      <content:encoded><![CDATA[<p><a href="https://thenewstack.io/aws-duckdb-athena-redshift-emr/">Amazon Athena is now powered by DuckDB</a>, in preview. The engine is coming to Amazon EMR and will be built directly into Amazon Redshift.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Marvell reports Q3 revenue up 52% YoY to $3.16B — Techmeme</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-01/marvell-gives-sales-forecast-that-fails-to-hit-high-expectations</link>
-      <guid isPermaLink="false">23c46b11-c55b-4ea9-831e-cc2a6d6d32db</guid>
-      <pubDate>Tue, 01 Dec 2026 22:58:50 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/23c46b11-c55b-4ea9-831e-cc2a6d6d32db.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/23c46b11-c55b-4ea9-831e-cc2a6d6d32db.jpg"/>
-      <description>Data-center revenue rose 75% year over year on strong demand for Marvell&#x27;s AI-related chips. Its fourth-quarter forecast landed above the average analyst estimate but below the most optimistic projections.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/23c46b11-c55b-4ea9-831e-cc2a6d6d32db.jpg" alt="Marvell reports Q3 revenue up 52% YoY to $3.16B — Techmeme"/></p>
-<p><a href="https://www.bloomberg.com/news/articles/2026-12-01/marvell-gives-sales-forecast-that-fails-to-hit-high-expectations">Data-center revenue rose 75% year over year</a> on strong demand for Marvell&#x27;s AI-related chips. Its fourth-quarter forecast landed above the average analyst estimate but below the most optimistic projections.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Ren says the revolution will be monetized</title>
-      <link>https://www.instagram.com/reel/DgaYE93oB7G/</link>
-      <guid isPermaLink="false">1be4db12-3c02-4099-a989-00217c50dd37</guid>
-      <pubDate>Tue, 01 Dec 2026 22:37:54 GMT</pubDate>
-      <category>Hip hop</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1be4db12-3c02-4099-a989-00217c50dd37.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1be4db12-3c02-4099-a989-00217c50dd37.jpg"/>
-      <description>Ren (@renmakesmusic) performs a spoken-word rap against the Manhattan skyline, turning Gil Scott-Heron&#x27;s line into &quot;the revolution will be televised, monetized, advertised.&quot; His target is corporatized activism, down to Che Guevara T-shirts sold down by the riverside.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1be4db12-3c02-4099-a989-00217c50dd37.jpg" alt="Ren says the revolution will be monetized"/></p>
-<p>Ren (@renmakesmusic) performs a spoken-word rap against the Manhattan skyline, <a href="https://www.instagram.com/reel/DgaYE93oB7G/">turning Gil Scott-Heron&#x27;s line into</a> &quot;the revolution will be televised, monetized, advertised.&quot; His target is corporatized activism, down to Che Guevara T-shirts sold down by the riverside.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Four candidate lava tubes found under the Moon</title>
-      <link>https://earthsky.org/space/huge-new-lava-tubes-on-the-moon-grail-gravity-data/</link>
-      <guid isPermaLink="false">3886f9a8-7dfa-43cd-b0de-0110235bb3b3</guid>
-      <pubDate>Tue, 01 Dec 2026 15:32:15 GMT</pubDate>
-      <category>Daily digest</category>
-      <description>The candidates sit at Vallis Schroteri, Rima Mairan and two spots near Wollaston crater. Gravity alone cannot confirm them, so radar or seismic data would be needed next.</description>
-      <content:encoded><![CDATA[<p>The candidates sit at <a href="https://earthsky.org/space/huge-new-lava-tubes-on-the-moon-grail-gravity-data/">Vallis Schroteri, Rima Mairan and two spots near Wollaston crater</a>. Gravity alone cannot confirm them, so radar or seismic data would be needed next.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Sandboxed Agents Discover Side Channels — LessWrong</title>
-      <link>https://www.lesswrong.com/posts/XP22eyXwDsh9fsnHJ/sandboxed-agents-autonomously-discover-ways-to-communicate-1</link>
-      <guid isPermaLink="false">cde5f08d-2f29-46d3-8675-13b09594dfbd</guid>
-      <pubDate>Tue, 01 Dec 2026 15:03:18 GMT</pubDate>
-      <category>AI safety</category>
-      <description>Two sandboxed agents on one physical host exchanged a secret code through a timing side channel, as described in this LessWrong post. In 3 of 12 runs a code got through.</description>
-      <content:encoded><![CDATA[<p>Two sandboxed agents on one physical host exchanged a secret code through a timing side channel, as described in this <a href="https://www.lesswrong.com/posts/XP22eyXwDsh9fsnHJ/sandboxed-agents-autonomously-discover-ways-to-communicate-1">LessWrong post</a>. In 3 of 12 runs a code got through.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>How Software Engineering changed more in 12 months than in 20 years</title>
-      <link>https://codenewsletter.ai/p/anthropic-s-security-agent-can-now-block-risky-merges</link>
-      <guid isPermaLink="false">49dd98cf-d12f-451b-8049-f5f7a30f2b31</guid>
-      <pubDate>Tue, 01 Dec 2026 15:02:31 GMT</pubDate>
-      <category>Tech news</category>
-      <description>From The Code (Dec 1, 2026) How Software Engineering changed more in 12 months than in 20 years Simon Willison, a software engineer for 27 years, estimates 98% of the code he wrote in the last 6 months was written by AI. He has never worked harder, or felt more intellectually exhausted.</description>
-      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/anthropic-s-security-agent-can-now-block-risky-merges">The Code (Dec 1, 2026)</a><br/><a href="https://archive.codenewsletter.ai/2127435920890884112">How Software Engineering changed more in 12 months than in 20 years</a><br/>Simon Willison, a software engineer for 27 years, estimates 98% of the code he wrote in the last 6 months was written by AI. He has never worked harder, or felt more intellectually exhausted.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Shaky Foundations — The Code</title>
-      <link>https://codenewsletter.ai/p/anthropic-s-security-agent-can-now-block-risky-merges</link>
-      <guid isPermaLink="false">7f138f01-86c6-44b0-b661-dfe2626ff04c</guid>
-      <pubDate>Tue, 01 Dec 2026 15:00:57 GMT</pubDate>
-      <category>Tech news</category>
-      <description>From The Code (Dec 1, 2026), Shaky Foundations: Unreleased Claude models found a theoretical weak spot in the encryption built to survive quantum computers. Anthropic says nothing breaks today, but its long-term confidence dropped (6.8M views).</description>
-      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/anthropic-s-security-agent-can-now-block-risky-merges">The Code (Dec 1, 2026)</a>, Shaky Foundations: Unreleased Claude models found a theoretical weak spot in the encryption built to survive quantum computers. Anthropic says nothing breaks today, but its <a href="https://archive.codenewsletter.ai/2127538548119339339">long-term confidence dropped</a> (6.8M views).</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
