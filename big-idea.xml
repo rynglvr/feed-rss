@@ -5,8 +5,20 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Big Idea — the daily thought experiments, paradoxes, and named ideas from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 23:58:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:00:42 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/big-idea.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Big Idea: The Twin Paradox — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Twin_paradox</link>
+      <guid isPermaLink="false">0e5d044a-148b-426b-a5dc-f41221080a25</guid>
+      <pubDate>Thu, 10 Dec 2026 15:02:27 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/0e5d044a-148b-426b-a5dc-f41221080a25.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/0e5d044a-148b-426b-a5dc-f41221080a25.jpg"/>
+      <description>One twin stays on Earth while the other rockets away near light speed and returns younger. The traveller changes frames on the turn home, breaking the symmetry that let each twin expect the other to age less.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/0e5d044a-148b-426b-a5dc-f41221080a25.jpg" alt="Big Idea: The Twin Paradox — Daily Learning"/></p>
+<p>One twin stays on Earth while the other rockets away near light speed and returns younger. The traveller <a href="https://en.wikipedia.org/wiki/Twin_paradox">changes frames</a> on the turn home, breaking the symmetry that let each twin expect the other to age less.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Big Idea: The Sleeping Beauty Problem — Daily Learning</title>
       <link>http://www.princeton.edu/~adame/papers/sleeping/sleeping.pdf</link>
