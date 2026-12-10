@@ -5,8 +5,20 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 23:58:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:00:42 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Statistics: The Kelly Criterion — Daily Learning</title>
+      <link>https://sigmasquared.co/education/kelly-criterion</link>
+      <guid isPermaLink="false">dd08d6ad-ba2f-4d02-957e-a76d650596e9</guid>
+      <pubDate>Thu, 10 Dec 2026 15:03:18 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/dd08d6ad-ba2f-4d02-957e-a76d650596e9.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/dd08d6ad-ba2f-4d02-957e-a76d650596e9.jpg"/>
+      <description>The Kelly criterion sizes a bet from your edge and the odds, so a 55% chance at even money calls for 10% of your bankroll. Double that stake to 20% and the bankroll shrinks, even though the edge has not changed.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/dd08d6ad-ba2f-4d02-957e-a76d650596e9.jpg" alt="Statistics: The Kelly Criterion — Daily Learning"/></p>
+<p>The <a href="https://sigmasquared.co/education/kelly-criterion">Kelly criterion</a> sizes a bet from your edge and the odds, so a 55% chance at even money calls for 10% of your bankroll. Double that stake to 20% and the bankroll shrinks, even though the edge has not changed.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Statistics: The Bias–Variance Tradeoff — Daily Learning</title>
       <link>https://mlatlas.org/en/bias-variance-tradeoff/</link>
