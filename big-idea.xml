@@ -5,8 +5,20 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Big Idea — the daily thought experiments, paradoxes, and named ideas from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:01:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 16:00:12 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/big-idea.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Big Idea: Wigner&#x27;s Friend — Daily Learning</title>
+      <link>https://www.ibm.com/quantum/blog/wigners-friend-qiskit</link>
+      <guid isPermaLink="false">a6542dbe-c8f7-4005-8537-993beb201b59</guid>
+      <pubDate>Fri, 11 Dec 2026 15:00:57 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a6542dbe-c8f7-4005-8537-993beb201b59.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a6542dbe-c8f7-4005-8537-993beb201b59.png"/>
+      <description>Eugene Wigner&#x27;s 1961 puzzle, walked through in IBM&#x27;s 2024 explainer, puts a friend in a sealed lab measuring a quantum system in superposition and getting a definite result, say spin up, while Wigner outside, not yet told, describes the whole lab, friend included, as still in a superposition of “friend saw up” and “friend saw down” until he opens the door or asks. Both accounts seem correct from…</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a6542dbe-c8f7-4005-8537-993beb201b59.png" alt="Big Idea: Wigner&#x27;s Friend — Daily Learning"/></p>
+<p>Eugene Wigner&#x27;s 1961 puzzle, walked through in <a href="https://www.ibm.com/quantum/blog/wigners-friend-qiskit">IBM&#x27;s 2024 explainer</a>, puts a friend in a sealed lab measuring a quantum system in superposition and getting a definite result, say spin up, while Wigner outside, not yet told, describes the whole lab, friend included, as still in a superposition of “friend saw up” and “friend saw down” until he opens the door or asks. Both accounts seem correct from their own vantage yet disagree over whether a definite fact existed before Wigner checked, a clash modern extended versions sharpen into a tension for observer-independent facts, so is reality a single shared ledger, or is a fact partly relative to who is doing the observing?</p>]]></content:encoded>
+    </item>
     <item>
       <title>Big Idea: The Twin Paradox — Daily Learning</title>
       <link>https://en.wikipedia.org/wiki/Twin_paradox</link>
