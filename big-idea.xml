@@ -5,7 +5,7 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Big Idea — the daily thought experiments, paradoxes, and named ideas from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:00:42 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:01:31 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/big-idea.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Big Idea: The Twin Paradox — Daily Learning</title>
@@ -85,11 +85,8 @@
       <guid isPermaLink="false">1b9a7be8-4eb1-4d34-910b-81338c862cee</guid>
       <pubDate>Thu, 03 Dec 2026 15:08:52 GMT</pubDate>
       <category>Daily Learning</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1b9a7be8-4eb1-4d34-910b-81338c862cee.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1b9a7be8-4eb1-4d34-910b-81338c862cee.png"/>
       <description>The Athenians preserved Theseus&#x27;s thirty-oared ship by replacing its decaying planks with new timber until none of the original wood remained. Hobbes&#x27;s second ship, rebuilt from the discarded planks, asks the same question a simulated copy of you would: if the pattern and the memory continue, is it still you?</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1b9a7be8-4eb1-4d34-910b-81338c862cee.png" alt="Big Idea: The Ship of Theseus — Daily Learning"/></p>
-<p>The Athenians preserved <a href="https://en.wikipedia.org/wiki/Ship_of_Theseus">Theseus&#x27;s thirty-oared ship</a> by replacing its decaying planks with new timber until none of the original wood remained. Hobbes&#x27;s second ship, rebuilt from the discarded planks, asks the same question a simulated copy of you would: if the pattern and the memory continue, is it still you?</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>The Athenians preserved <a href="https://en.wikipedia.org/wiki/Ship_of_Theseus">Theseus&#x27;s thirty-oared ship</a> by replacing its decaying planks with new timber until none of the original wood remained. Hobbes&#x27;s second ship, rebuilt from the discarded planks, asks the same question a simulated copy of you would: if the pattern and the memory continue, is it still you?</p>]]></content:encoded>
     </item>
     <item>
       <title>Big Idea: Parfit&#x27;s Teletransporter — Daily Learning</title>
