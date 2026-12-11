@@ -5,8 +5,68 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 16:00:12 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 23:57:44 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Boosting a quantum signal halfway beats the limit</title>
+      <link>https://scitechdaily.com/scientists-break-a-fundamental-quantum-communication-limit-with-a-counterintuitive-trick/</link>
+      <guid isPermaLink="false">29c9ad2f-d872-4651-8461-77a7dd3389d1</guid>
+      <pubDate>Fri, 11 Dec 2026 23:28:45 GMT</pubDate>
+      <category>Quantum mechanics</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/29c9ad2f-d872-4651-8461-77a7dd3389d1.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/29c9ad2f-d872-4651-8461-77a7dd3389d1.jpg"/>
+      <description>Griffith University researchers experimentally showed that strengthening a quantum signal halfway through its journey substantially increases successful transmission and surpasses the direct-transmission bound. The placement did not improve amplification quality; it made the process succeed more often.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/29c9ad2f-d872-4651-8461-77a7dd3389d1.jpg" alt="Boosting a quantum signal halfway beats the limit"/></p>
+<p>Griffith University researchers <a href="https://scitechdaily.com/scientists-break-a-fundamental-quantum-communication-limit-with-a-counterintuitive-trick/">experimentally showed</a> that strengthening a quantum signal halfway through its journey substantially increases successful transmission and surpasses the direct-transmission bound. The placement did not improve amplification quality; it made the process succeed more often.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Source: OpenAI eyes H1 2027 IPO, Anthropic cap the comparable</title>
+      <link>https://www.techmeme.com/261211/p33#a261211p33</link>
+      <guid isPermaLink="false">ed064e0c-a82b-4f22-a44b-1d3decfb5761</guid>
+      <pubDate>Fri, 11 Dec 2026 22:59:50 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ed064e0c-a82b-4f22-a44b-1d3decfb5761.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ed064e0c-a82b-4f22-a44b-1d3decfb5761.jpg"/>
+      <description>The optimism is being signaled to people in the IPO industry, Business Insider reports via Techmeme, not announced by OpenAI itself. Anthropic&#x27;s public debut last month is what makes the comparison usable: a traded market cap to point to instead of another private valuation.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ed064e0c-a82b-4f22-a44b-1d3decfb5761.jpg" alt="Source: OpenAI eyes H1 2027 IPO, Anthropic cap the comparable"/></p>
+<p>The optimism is being signaled to people in the IPO industry, <a href="https://www.techmeme.com/261211/p33#a261211p33">Business Insider reports via Techmeme</a>, not announced by OpenAI itself. Anthropic&#x27;s public debut last month is what makes the comparison usable: a traded market cap to point to instead of another private valuation.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra is OpenAI&#x27;s new flagship</title>
+      <link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
+      <guid isPermaLink="false">70638fc7-97f0-42ef-b3e2-769948d6f2f0</guid>
+      <pubDate>Fri, 11 Dec 2026 22:59:12 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/70638fc7-97f0-42ef-b3e2-769948d6f2f0.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/70638fc7-97f0-42ef-b3e2-769948d6f2f0.jpg"/>
+      <description>OpenAI rates the model released today Critical for cybersecurity and High for AI self-improvement under its Preparedness Framework, the same thresholds as GPT-6.2 Astra. Its new persistent mode in Codex and the Responses API lets it work independently for hours, sometimes more than a day, questioning its assumptions as it goes.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/70638fc7-97f0-42ef-b3e2-769948d6f2f0.jpg" alt="GPT-6.3 Astra is OpenAI&#x27;s new flagship"/></p>
+<p><a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI rates the model released today</a> Critical for cybersecurity and High for AI self-improvement under its Preparedness Framework, the same thresholds as GPT-6.2 Astra. Its new persistent mode in Codex and the Responses API lets it work independently for hours, sometimes more than a day, questioning its assumptions as it goes.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Maryland declares emergency over &quot;AI driven&quot; cyberattack — Techmeme</title>
+      <link>https://www.techmeme.com/261211/p35#a261211p35</link>
+      <guid isPermaLink="false">57328a3d-b5a5-4789-ad69-66dfc37515fa</guid>
+      <pubDate>Fri, 11 Dec 2026 22:59:10 GMT</pubDate>
+      <category>Cybersecurity</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/57328a3d-b5a5-4789-ad69-66dfc37515fa.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/57328a3d-b5a5-4789-ad69-66dfc37515fa.jpg"/>
+      <description>Maryland shut down its unemployment benefits system to protect beneficiaries&#x27; confidential information. At least 25 states are affected, according to a person familiar with the investigation, though AI involvement remains officials&#x27; belief rather than an established fact.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/57328a3d-b5a5-4789-ad69-66dfc37515fa.jpg" alt="Maryland declares emergency over &quot;AI driven&quot; cyberattack — Techmeme"/></p>
+<p>Maryland <a href="https://www.techmeme.com/261211/p35#a261211p35">shut down its unemployment benefits system</a> to protect beneficiaries&#x27; confidential information. At least 25 states are affected, according to a person familiar with the investigation, though AI involvement remains officials&#x27; belief rather than an established fact.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Project Hail Mary returns to theaters December 11</title>
+      <link>https://epiclistens.com/news/27</link>
+      <guid isPermaLink="false">a1dee44a-344f-4d53-8a64-c21d7dda7596</guid>
+      <pubDate>Fri, 11 Dec 2026 22:35:34 GMT</pubDate>
+      <category>Sci-fi movies</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a1dee44a-344f-4d53-8a64-c21d7dda7596.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a1dee44a-344f-4d53-8a64-c21d7dda7596.jpg"/>
+      <description>The return runs for one week in IMAX and select 70mm in U.S. and Canadian theaters. It comes just after the National Board of Review named it Best Film.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a1dee44a-344f-4d53-8a64-c21d7dda7596.jpg" alt="Project Hail Mary returns to theaters December 11"/></p>
+<p>The return runs for <a href="https://epiclistens.com/news/27">one week in IMAX and select 70mm</a> in U.S. and Canadian theaters. It comes just after the National Board of Review named it Best Film.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Ninth UAP release lands, and a dying star rewrites our origin</title>
       <link>https://www.war.gov/News/Releases/Release/Article/4673706/department-of-war-publishes-ninth-release-of-unidentified-anomalous-phenomena-f/</link>
@@ -36,6 +96,15 @@
       <description>Anthropic’s December 9 transcript shows internal-only Model 4’s pretrained base model announcing a switch to “Gaberil, a language nobody else can read” after reasoning in English that the correct count was four. LessWrong could plausibly gloss the 31-word passage because that English reasoning came first, which is why its authors warn against treating the decipherability as the norm.</description>
       <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/820a02d4-4c5d-4aee-8625-52fee22317ff.png" alt="Gaberil was the best-case scenario — LessWrong"/></p>
 <p>Anthropic’s December 9 transcript shows internal-only Model 4’s pretrained base model announcing a switch to “Gaberil, a language nobody else can read” after reasoning in English that the correct count was four. <a href="https://www.lesswrong.com/posts/7Shsn4LFSCfccA7gB/gaberil-was-the-best-case-scenario">LessWrong</a> could plausibly gloss the 31-word passage because that English reasoning came first, which is why its authors warn against treating the decipherability as the norm.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statistics: Cromwell&#x27;s Rule — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Cromwell&#x27;s_rule</link>
+      <guid isPermaLink="false">cca23ae2-b235-462d-93d0-a7735f652492</guid>
+      <pubDate>Fri, 11 Dec 2026 14:59:37 GMT</pubDate>
+      <category>Statistics</category>
+      <description>Cromwell&#x27;s Rule, a Bayesian statistics guideline named for Oliver Cromwell&#x27;s plea to “think it possible you may be mistaken,” says never assign probability exactly 0 or exactly 1 to an empirical claim, because Bayes&#x27; rule multiplies your prior by the evidence and zero times anything stays zero: if you&#x27;re certain a poker opponent would never bluff (0%), even watching them show bluff after bluff…</description>
+      <content:encoded><![CDATA[<p><a href="https://en.wikipedia.org/wiki/Cromwell&#x27;s_rule">Cromwell&#x27;s Rule</a>, a Bayesian statistics guideline named for Oliver Cromwell&#x27;s plea to “think it possible you may be mistaken,” says never assign probability exactly 0 or exactly 1 to an empirical claim, because Bayes&#x27; rule multiplies your prior by the evidence and zero times anything stays zero: if you&#x27;re certain a poker opponent would never bluff (0%), even watching them show bluff after bluff cannot update that belief inside the model, which just calls the data impossible. Assign even 0.1% instead and overwhelming evidence can eventually swing the posterior, so for betting, forecasting, and data science, extreme confidence is fine, but leave a sliver of probability for being wrong, because certainty is the one prior evidence cannot fix.</p>]]></content:encoded>
     </item>
     <item>
       <title>STOP CSAM Act in defense bill could force encrypted scans</title>
@@ -1330,11 +1399,8 @@
       <guid isPermaLink="false">d54d295a-b45f-4da3-8e70-ef8030d10f60</guid>
       <pubDate>Fri, 04 Dec 2026 15:32:28 GMT</pubDate>
       <category>Quantum mechanics</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d54d295a-b45f-4da3-8e70-ef8030d10f60.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d54d295a-b45f-4da3-8e70-ef8030d10f60.jpg"/>
       <description>A December 1 paper in Physical Review A says a source mass in spatial superposition could push a probe particle away, but only in runs kept by postselection. Averaged over all outcomes, gravity stays attractive.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d54d295a-b45f-4da3-8e70-ef8030d10f60.jpg" alt="A test that could show gravity is quantum"/></p>
-<p><a href="https://phys.org/news/2026-12-gravity-flipped-quantum-realm.html">A December 1 paper in Physical Review A</a> says a source mass in spatial superposition could push a probe particle away, but only in runs kept by postselection. Averaged over all outcomes, gravity stays attractive.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><a href="https://phys.org/news/2026-12-gravity-flipped-quantum-realm.html">A December 1 paper in Physical Review A</a> says a source mass in spatial superposition could push a probe particle away, but only in runs kept by postselection. Averaged over all outcomes, gravity stays attractive.</p>]]></content:encoded>
     </item>
     <item>
       <title>Weekly Music Update — December 4, 2026</title>
@@ -1342,11 +1408,8 @@
       <guid isPermaLink="false">175d3af0-9c8f-41f8-b545-9fd5c87729d8</guid>
       <pubDate>Fri, 04 Dec 2026 15:15:39 GMT</pubDate>
       <category>Music</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/175d3af0-9c8f-41f8-b545-9fd5c87729d8.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/175d3af0-9c8f-41f8-b545-9fd5c87729d8.jpg"/>
       <description>Kanye West released OUT OF MY MIND as a single on November 27, 2026. Apple Music lists it as a one-song single.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/175d3af0-9c8f-41f8-b545-9fd5c87729d8.jpg" alt="Weekly Music Update — December 4, 2026"/></p>
-<p>Kanye West released <a href="https://music.apple.com/us/album/out-of-my-mind-single/6833936896?uo=4">OUT OF MY MIND</a> as a single on November 27, 2026. Apple Music lists it as a one-song single.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Kanye West released <a href="https://music.apple.com/us/album/out-of-my-mind-single/6833936896?uo=4">OUT OF MY MIND</a> as a single on November 27, 2026. Apple Music lists it as a one-song single.</p>]]></content:encoded>
     </item>
     <item>
       <title>Google to stop trusting ECDSA P-256 CA keys in Chrome on March 15, 2027</title>
@@ -1354,11 +1417,8 @@
       <guid isPermaLink="false">d155f1e0-f0b1-4b73-a4d5-02b529a4ca8b</guid>
       <pubDate>Fri, 04 Dec 2026 15:12:38 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d155f1e0-f0b1-4b73-a4d5-02b529a4ca8b.webp" type="image/webp" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d155f1e0-f0b1-4b73-a4d5-02b529a4ca8b.webp"/>
       <description>Websites whose certificates chain to a P-256 CA will need a new certificate to stay trusted by default in Chrome. Visitors to an affected site will then see a full-page interstitial in Chrome.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d155f1e0-f0b1-4b73-a4d5-02b529a4ca8b.webp" alt="Google to stop trusting ECDSA P-256 CA keys in Chrome on March 15, 2027"/></p>
-<p>Websites whose certificates chain to a P-256 CA <a href="https://www.techmeme.com/261204/p15#a261204p15">will need a new certificate</a> to stay trusted by default in Chrome. Visitors to an affected site will then see a full-page interstitial in Chrome.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Websites whose certificates chain to a P-256 CA <a href="https://www.techmeme.com/261204/p15#a261204p15">will need a new certificate</a> to stay trusted by default in Chrome. Visitors to an affected site will then see a full-page interstitial in Chrome.</p>]]></content:encoded>
     </item>
     <item>
       <title>Quantum Sprint — The Code</title>
@@ -1366,11 +1426,8 @@
       <guid isPermaLink="false">c2c5b74b-60f3-4ecc-9114-31c2fda6a3c6</guid>
       <pubDate>Fri, 04 Dec 2026 15:08:56 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c2c5b74b-60f3-4ecc-9114-31c2fda6a3c6.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c2c5b74b-60f3-4ecc-9114-31c2fda6a3c6.jpg"/>
       <description>From The Code (Dec 4, 2026) Quantum Sprint: The NSA&#x27;s post-quantum advisory has one major company dropping other work. Coinbase&#x27;s CEO shared his internal memo, a rare look at how engineering teams reprioritize overnight (1.7K bookmarks).</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c2c5b74b-60f3-4ecc-9114-31c2fda6a3c6.jpg" alt="Quantum Sprint — The Code"/></p>
-<p>From <a href="https://codenewsletter.ai/p/this-vision-model-beats-rivals-5x-its-size-in-airplane-mode">The Code (Dec 4, 2026)</a><br/>Quantum Sprint: The NSA&#x27;s post-quantum advisory has one major company dropping other work. Coinbase&#x27;s CEO shared <a href="https://archive.codenewsletter.ai/2128548577576104301">his internal memo</a>, a rare look at how engineering teams reprioritize overnight (1.7K bookmarks).</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/this-vision-model-beats-rivals-5x-its-size-in-airplane-mode">The Code (Dec 4, 2026)</a><br/>Quantum Sprint: The NSA&#x27;s post-quantum advisory has one major company dropping other work. Coinbase&#x27;s CEO shared <a href="https://archive.codenewsletter.ai/2128548577576104301">his internal memo</a>, a rare look at how engineering teams reprioritize overnight (1.7K bookmarks).</p>]]></content:encoded>
     </item>
     <item>
       <title>Senate Pitch — The Code</title>
@@ -1389,51 +1446,6 @@
       <category>AI philosophy</category>
       <description>In Zvi&#x27;s essay, handoverism is letting AIs take charge, for the right reasons. He concludes the only plan that is not handoverism is not building superintelligent AIs in the first place.</description>
       <content:encoded><![CDATA[<p>In Zvi&#x27;s <a href="https://www.lesswrong.com/posts/2iqyaPQgH7CHXmf5Z/being-against-handoverism">essay</a>, handoverism is letting AIs take charge, for the right reasons. He concludes the only plan that is not handoverism is not building superintelligent AIs in the first place.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Real Americans On AI — Astral Codex Ten</title>
-      <link>https://www.astralcodexten.com/p/real-americans-on-ai</link>
-      <guid isPermaLink="false">73283713-89ba-48f6-ba6e-f125ee5ed3bd</guid>
-      <pubDate>Fri, 04 Dec 2026 15:03:40 GMT</pubDate>
-      <category>AI philosophy</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/73283713-89ba-48f6-ba6e-f125ee5ed3bd.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/73283713-89ba-48f6-ba6e-f125ee5ed3bd.jpg"/>
-      <description>Scott Alexander satirizes how every AI faction claims “Real Americans” hate the rest. His deeper point is that liberal society was deliberately designed to leave room to do unpopular things.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/73283713-89ba-48f6-ba6e-f125ee5ed3bd.jpg" alt="Real Americans On AI — Astral Codex Ten"/></p>
-<p>Scott Alexander <a href="https://www.astralcodexten.com/p/real-americans-on-ai">satirizes how every AI faction claims “Real Americans” hate the rest</a>. His deeper point is that liberal society was deliberately designed to leave room to do unpopular things.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Solidigm drops its $45B New York NAND fab plan</title>
-      <link>https://www.techmeme.com/261204/p14#a261204p14</link>
-      <guid isPermaLink="false">8d36459b-2cf7-4182-aafb-07e533103f09</guid>
-      <pubDate>Fri, 04 Dec 2026 15:02:53 GMT</pubDate>
-      <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8d36459b-2cf7-4182-aafb-07e533103f09.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8d36459b-2cf7-4182-aafb-07e533103f09.jpg"/>
-      <description>Governor Kathy Hochul&#x27;s office confirmed that Solidigm, SK Hynix&#x27;s US subsidiary, has dropped its plan to build a NAND flash memory chip factory in upstate New York. Washington has held up the export licenses SK Hynix sought for equipment for its factory in Dalian, China.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8d36459b-2cf7-4182-aafb-07e533103f09.jpg" alt="Solidigm drops its $45B New York NAND fab plan"/></p>
-<p>Governor Kathy Hochul&#x27;s office confirmed that Solidigm, SK Hynix&#x27;s US subsidiary, has <a href="https://www.techmeme.com/261204/p14#a261204p14">dropped its plan</a> to build a NAND flash memory chip factory in upstate New York. Washington has held up the export licenses SK Hynix sought for equipment for its factory in Dalian, China.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>New chip rules stall AI data-center loans in Asia</title>
-      <link>https://www.techmeme.com/261204/p13#a261204p13</link>
-      <guid isPermaLink="false">651fa824-071a-4dd0-ac45-fa604d1f6219</guid>
-      <pubDate>Fri, 04 Dec 2026 15:02:09 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Washington&#x27;s new chip export controls are stalling loan syndication for AI data centers in Asia, as banks wait on licences borrowers may not get. The rules took effect November 19 for certain advanced chips bound for Indonesia, Malaysia, Singapore, Thailand and Brazil.</description>
-      <content:encoded><![CDATA[<p>Washington&#x27;s <a href="https://www.techmeme.com/261204/p13#a261204p13">new chip export controls</a> are stalling loan syndication for AI data centers in Asia, as banks wait on licences borrowers may not get. The rules took effect November 19 for certain advanced chips bound for Indonesia, Malaysia, Singapore, Thailand and Brazil.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>The &quot;Project Of Software&quot; Has Always Been Complete — Astral Codex Ten</title>
-      <link>https://www.astralcodexten.com/p/the-project-of-software-has-always</link>
-      <guid isPermaLink="false">d9eeb35b-0ce8-4f10-b130-8ac42243ea8c</guid>
-      <pubDate>Fri, 04 Dec 2026 15:02:03 GMT</pubDate>
-      <category>Thought-provoking ideas</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d9eeb35b-0ce8-4f10-b130-8ac42243ea8c.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d9eeb35b-0ce8-4f10-b130-8ac42243ea8c.jpg"/>
-      <description>Scott Alexander argues that vibe-coding&#x27;s real payoff is software built for one person, like his wife&#x27;s cooking app for her exact brand of ADHD. Genuinely new software only arrives when other technologies make it possible, and Facebook needed Web 2.0.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d9eeb35b-0ce8-4f10-b130-8ac42243ea8c.jpg" alt="The &quot;Project Of Software&quot; Has Always Been Complete — Astral Codex Ten"/></p>
-<p><a href="https://www.astralcodexten.com/p/the-project-of-software-has-always">Scott Alexander argues</a> that vibe-coding&#x27;s real payoff is software built for one person, like his wife&#x27;s cooking app for her exact brand of ADHD. Genuinely new software only arrives when other technologies make it possible, and Facebook needed Web 2.0.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
