@@ -5,8 +5,47 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:00:42 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:01:31 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Webb may have found the first exomoons</title>
+      <link>https://www.skyatnightmagazine.com/news/storm-58-exomoons</link>
+      <guid isPermaLink="false">ba9504b6-435b-41b6-bcf7-52a94352dd28</guid>
+      <pubDate>Thu, 10 Dec 2026 23:36:00 GMT</pubDate>
+      <category>Space</category>
+      <description>Webb caught four dips in STORM 58&#x27;s light that the team reads as three candidate moons passing in front of it. If confirmed, they would be the first moons ever found beyond our Solar System.</description>
+      <content:encoded><![CDATA[<p>Webb caught four dips in STORM 58&#x27;s light that the team reads as <a href="https://www.skyatnightmagazine.com/news/storm-58-exomoons">three candidate moons</a> passing in front of it. If confirmed, they would be the first moons ever found beyond our Solar System.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Rogo raises $400M in a Series E</title>
+      <link>https://www.techmeme.com/261210/p50#a261210p50</link>
+      <guid isPermaLink="false">b8eebbf0-94b3-4123-a5d8-4b3fc5c7f5bb</guid>
+      <pubDate>Thu, 10 Dec 2026 23:03:24 GMT</pubDate>
+      <category>Tech news</category>
+      <description>The round was co-led by Bessemer Venture Partners and General Catalyst. Rogo builds AI-powered financial analysis tools for investment banks, private equity firms and asset managers.</description>
+      <content:encoded><![CDATA[<p>The round was <a href="https://www.techmeme.com/261210/p50#a261210p50">co-led by Bessemer Venture Partners and General Catalyst</a>. Rogo builds AI-powered financial analysis tools for investment banks, private equity firms and asset managers.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Davies backs reporting for rogue AI incidents</title>
+      <link>https://www.techmeme.com/261210/p51#a261210p51</link>
+      <guid isPermaLink="false">25da4d62-e34a-4235-a5c7-fce8a3ddc3ce</guid>
+      <pubDate>Thu, 10 Dec 2026 23:01:42 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/25da4d62-e34a-4235-a5c7-fce8a3ddc3ce.webp" type="image/webp" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/25da4d62-e34a-4235-a5c7-fce8a3ddc3ce.webp"/>
+      <description>She refused to acknowledge that Joe Biden won the 2020 election or that the Capitol was attacked on January 6, 2021. At the same confirmation hearing, she was noncommittal on whether Congress should codify the administration&#x27;s voluntary agreements with AI firms.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/25da4d62-e34a-4235-a5c7-fce8a3ddc3ce.webp" alt="Davies backs reporting for rogue AI incidents"/></p>
+<p>She refused to acknowledge that Joe Biden won the 2020 election or that the Capitol was attacked on January 6, 2021. At the same <a href="https://www.techmeme.com/261210/p51#a261210p51">confirmation hearing</a>, she was noncommittal on whether Congress should codify the administration&#x27;s voluntary agreements with AI firms.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Nasdaq targets Q2 2027; Cboe explores tokenized stocks</title>
+      <link>https://www.techmeme.com/261210/p48#a261210p48</link>
+      <guid isPermaLink="false">4b176160-49d7-4197-8711-8b2bc2a9931f</guid>
+      <pubDate>Thu, 10 Dec 2026 23:01:34 GMT</pubDate>
+      <category>Tech news</category>
+      <description>Nasdaq plans to launch Latitude ATS, a trading venue for tokenized stocks, in the second quarter of 2027, subject to regulatory approval. Cboe is exploring putting its listed stocks and ETFs on chain with Ondo Finance.</description>
+      <content:encoded><![CDATA[<p><a href="https://www.techmeme.com/261210/p48#a261210p48">Nasdaq plans to launch Latitude ATS</a>, a trading venue for tokenized stocks, in the second quarter of 2027, subject to regulatory approval. Cboe is exploring putting its listed stocks and ETFs on chain with Ondo Finance.</p>]]></content:encoded>
+    </item>
     <item>
       <title>First disappearing planet stays out of view for 30 to 50 years</title>
       <link>https://sciencedaily.com/releases/2026/12/261209060225.htm</link>
@@ -1357,11 +1396,8 @@
       <guid isPermaLink="false">26391c80-28c9-4e17-a9da-cd7c40fdafb6</guid>
       <pubDate>Thu, 03 Dec 2026 15:10:25 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/26391c80-28c9-4e17-a9da-cd7c40fdafb6.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/26391c80-28c9-4e17-a9da-cd7c40fdafb6.jpg"/>
       <description>Mistral unveiled Crashtral, a physics model pre-trained on 40,000 crash simulations to predict how a car&#x27;s structure deforms in a frontal collision. It makes that prediction in seconds, where conventional finite-element analysis often takes several hours.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/26391c80-28c9-4e17-a9da-cd7c40fdafb6.jpg" alt="Mistral&#x27;s Crashtral predicts crash damage in seconds"/></p>
-<p><a href="https://www.semafor.com">Mistral unveiled Crashtral</a>, a physics model pre-trained on 40,000 crash simulations to predict how a car&#x27;s structure deforms in a frontal collision. It makes that prediction in seconds, where conventional finite-element analysis often takes several hours.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><a href="https://www.semafor.com">Mistral unveiled Crashtral</a>, a physics model pre-trained on 40,000 crash simulations to predict how a car&#x27;s structure deforms in a frontal collision. It makes that prediction in seconds, where conventional finite-element analysis often takes several hours.</p>]]></content:encoded>
     </item>
     <item>
       <title>How Anthropic and OpenAI could make the AI race safer — The Code</title>
@@ -1369,11 +1405,8 @@
       <guid isPermaLink="false">03d67911-30fb-4a9c-a2a2-1716ca78e50c</guid>
       <pubDate>Thu, 03 Dec 2026 15:09:30 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/03d67911-30fb-4a9c-a2a2-1716ca78e50c.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/03d67911-30fb-4a9c-a2a2-1716ca78e50c.jpg"/>
       <description>From The Code (Dec 3, 2026), How Anthropic and OpenAI could make the AI race safer: Podcast host Dwarkesh Patel spends 24 minutes on one rule: release every new model publicly before using it internally to build a better one. Patel&#x27;s version would bar a model from building its successor until it has been publicly deployed for at least 90 days.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/03d67911-30fb-4a9c-a2a2-1716ca78e50c.jpg" alt="How Anthropic and OpenAI could make the AI race safer — The Code"/></p>
-<p>From <a href="https://codenewsletter.ai/p/google-s-new-model-undercuts-rival-flagship-voice-models-by-3x">The Code (Dec 3, 2026)</a>, <a href="https://archive.codenewsletter.ai/2128219050711134683">How Anthropic and OpenAI could make the AI race safer</a>: Podcast host Dwarkesh Patel spends 24 minutes on one rule: release every new model publicly before using it internally to build a better one. Patel&#x27;s version would bar a model from building its successor until it has been publicly deployed for at least 90 days.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/google-s-new-model-undercuts-rival-flagship-voice-models-by-3x">The Code (Dec 3, 2026)</a>, <a href="https://archive.codenewsletter.ai/2128219050711134683">How Anthropic and OpenAI could make the AI race safer</a>: Podcast host Dwarkesh Patel spends 24 minutes on one rule: release every new model publicly before using it internally to build a better one. Patel&#x27;s version would bar a model from building its successor until it has been publicly deployed for at least 90 days.</p>]]></content:encoded>
     </item>
     <item>
       <title>Hacking Factory — The Code</title>
@@ -1392,39 +1425,6 @@
       <category>Tech news</category>
       <description>Thrive Capital and Elad Gil led the round. Its forward-deployed engineers embed with customers to secure critical institutions with AI.</description>
       <content:encoded><![CDATA[<p><a href="https://www.wsj.com/cio-journal/cyber-startup-method-raises-140-million-to-secure-critical-services-3cdc71ed">Thrive Capital and Elad Gil led the round</a>. Its forward-deployed engineers embed with customers to secure critical institutions with AI.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Ford puts hands-free BlueCruise in its $28,350 Fathom</title>
-      <link>https://www.theverge.com</link>
-      <guid isPermaLink="false">2f5613de-c2d1-4206-a5fb-a071d0c90f4f</guid>
-      <pubDate>Thu, 03 Dec 2026 15:03:03 GMT</pubDate>
-      <category>Tech news</category>
-      <description>The $28,350 Fathom will debut Ford&#x27;s second-generation BlueCruise, which can navigate from a highway on-ramp to an off-ramp under the driver&#x27;s watchful eye. Latitude AI built it in-house, so the hardware comes standard on every Fathom.</description>
-      <content:encoded><![CDATA[<p>The $28,350 Fathom will debut Ford&#x27;s <a href="https://www.theverge.com">second-generation BlueCruise</a>, which can navigate from a highway on-ramp to an off-ramp under the driver&#x27;s watchful eye. Latitude AI built it in-house, so the hardware comes standard on every Fathom.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>First reviews call Dune: Part Three a monumental epic</title>
-      <link>https://www.mensxp.com/entertainment/hollywood/187082-dune-3-first-reviews-reactions-timothee-chalamet-deni-villeneuve-zendaya.html</link>
-      <guid isPermaLink="false">60df7585-2678-41c1-bb73-1efc452a0306</guid>
-      <pubDate>Thu, 03 Dec 2026 10:35:06 GMT</pubDate>
-      <category>Sci-fi movies</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/60df7585-2678-41c1-bb73-1efc452a0306.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/60df7585-2678-41c1-bb73-1efc452a0306.jpg"/>
-      <description>At the December 2 world premiere, critics praised Dune: Part Three for its scale and performances. It opens in theatres on December 18, 2026.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/60df7585-2678-41c1-bb73-1efc452a0306.jpg" alt="First reviews call Dune: Part Three a monumental epic"/></p>
-<p>At the December 2 world premiere, critics praised <a href="https://www.mensxp.com/entertainment/hollywood/187082-dune-3-first-reviews-reactions-timothee-chalamet-deni-villeneuve-zendaya.html">Dune: Part Three</a> for its scale and performances. It opens in theatres on December 18, 2026.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>SETI flags 25 radio signals of interest</title>
-      <link>https://believepod.com/ufo-paranormal-news-1-december-2026/</link>
-      <guid isPermaLink="false">39eb85b4-17ef-4685-b7a9-bc282ddebbad</guid>
-      <pubDate>Wed, 02 Dec 2026 23:33:42 GMT</pubDate>
-      <category>High strangeness</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/39eb85b4-17ef-4685-b7a9-bc282ddebbad.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/39eb85b4-17ef-4685-b7a9-bc282ddebbad.jpg"/>
-      <description>The SETI Institute and Breakthrough Listen flagged 25 radio signals of interest from the largest Allen Telescope Array campaign yet. The tones were narrow and drifting, brighter in the on-target beam than in a second beam aimed elsewhere, the pattern technosignature hunters look for.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/39eb85b4-17ef-4685-b7a9-bc282ddebbad.jpg" alt="SETI flags 25 radio signals of interest"/></p>
-<p>The SETI Institute and Breakthrough Listen <a href="https://believepod.com/ufo-paranormal-news-1-december-2026/">flagged 25 radio signals of interest</a> from the largest Allen Telescope Array campaign yet. The tones were narrow and drifting, brighter in the on-target beam than in a second beam aimed elsewhere, the pattern technosignature hunters look for.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
