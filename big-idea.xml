@@ -5,8 +5,20 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Big Idea — the daily thought experiments, paradoxes, and named ideas from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 23:57:44 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:59:27 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/big-idea.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Big Idea: The Stag Hunt — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Stag_hunt</link>
+      <guid isPermaLink="false">1a8d1ec4-e00b-4b4b-8ff1-ef7cfbee1e08</guid>
+      <pubDate>Sat, 12 Dec 2026 14:59:20 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1a8d1ec4-e00b-4b4b-8ff1-ef7cfbee1e08.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1a8d1ec4-e00b-4b4b-8ff1-ef7cfbee1e08.png"/>
+      <description>Two hunters can stay together for a stag neither could catch alone or slip off solo for a smaller, safer hare, and in the stag hunt, unlike the Prisoner&#x27;s Dilemma, mutual cooperation is best for both; the risk comes only from doubting your partner will stay. Both trusting and both playing safe are equilibria, so which one a team, a market, or a climate negotiation lands in depends on trust and…</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1a8d1ec4-e00b-4b4b-8ff1-ef7cfbee1e08.png" alt="Big Idea: The Stag Hunt — Daily Learning"/></p>
+<p>Two hunters can stay together for a stag neither could catch alone or slip off solo for a smaller, safer hare, and in the <a href="https://en.wikipedia.org/wiki/Stag_hunt">stag hunt</a>, unlike the Prisoner&#x27;s Dilemma, mutual cooperation is best for both; the risk comes only from doubting your partner will stay. Both trusting and both playing safe are equilibria, so which one a team, a market, or a climate negotiation lands in depends on trust and expectations as much as incentives: is settling for the hare the best outcome, or just the one everyone expected everyone else to choose?</p>]]></content:encoded>
+    </item>
     <item>
       <title>Big Idea: Wigner&#x27;s Friend — Daily Learning</title>
       <link>https://www.ibm.com/quantum/blog/wigners-friend-qiskit</link>
