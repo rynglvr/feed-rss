@@ -5,8 +5,20 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 23:57:44 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:59:27 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Statistics: Berkson&#x27;s Paradox — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Berkson&#x27;s_paradox</link>
+      <guid isPermaLink="false">be607049-2ac0-4b5a-a7da-24e810f6c423</guid>
+      <pubDate>Sat, 12 Dec 2026 14:59:13 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/be607049-2ac0-4b5a-a7da-24e810f6c423.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/be607049-2ac0-4b5a-a7da-24e810f6c423.png"/>
+      <description>Talent and luck can be completely independent in the whole population, yet among people selected for being successful or famous they appear to trade off, because anyone low on one almost certainly had to be high on the other to get selected at all, while people low on both never enter the sample. That selection-made illusion is Berkson&#x27;s paradox, and it is the trap to watch in data science,…</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/be607049-2ac0-4b5a-a7da-24e810f6c423.png" alt="Statistics: Berkson&#x27;s Paradox — Daily Learning"/></p>
+<p>Talent and luck can be completely independent in the whole population, yet among people selected for being successful or famous they appear to trade off, because anyone low on one almost certainly had to be high on the other to get selected at all, while people low on both never enter the sample. That selection-made illusion is <a href="https://en.wikipedia.org/wiki/Berkson&#x27;s_paradox">Berkson&#x27;s paradox</a>, and it is the trap to watch in data science, poker, and betting: conditioning on winners, hospitalized patients, or published studies can invent correlations that are not real.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Statistics: Cromwell&#x27;s Rule — Daily Learning</title>
       <link>https://en.wikipedia.org/wiki/Cromwell&#x27;s_rule</link>
