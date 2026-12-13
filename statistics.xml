@@ -5,8 +5,20 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 23:57:40 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 15:59:25 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Statistics: Credible vs. Confidence Intervals — Daily Learning</title>
+      <link>https://metricgate.com/blogs/credible-interval-vs-confidence-interval/</link>
+      <guid isPermaLink="false">d48f12c6-356c-4bb2-82fc-4bc4ebdbabd9</guid>
+      <pubDate>Sun, 13 Dec 2026 14:58:57 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d48f12c6-356c-4bb2-82fc-4bc4ebdbabd9.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d48f12c6-356c-4bb2-82fc-4bc4ebdbabd9.png"/>
+      <description>Suppose a poker model puts your true win rate at 52%–58%: as a Bayesian credible interval, that reads directly as a 95% probability the true rate is in there, given the data and your prior. As a frequentist confidence interval, the same numbers promise only that 95% of intervals built this way across repeated samples would capture the fixed true rate, so this one either contains it or it doesn&#x27;t,…</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d48f12c6-356c-4bb2-82fc-4bc4ebdbabd9.png" alt="Statistics: Credible vs. Confidence Intervals — Daily Learning"/></p>
+<p>Suppose a poker model puts your true win rate at 52%–58%: as a <a href="https://metricgate.com/blogs/credible-interval-vs-confidence-interval/">Bayesian credible interval</a>, that reads directly as a 95% probability the true rate is in there, given the data and your prior. As a frequentist confidence interval, the same numbers promise only that 95% of intervals built this way across repeated samples would capture the fixed true rate, so this one either contains it or it doesn&#x27;t, and borrowing the Bayesian certainty for it overstates the edge you&#x27;re acting on.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Statistics: Berkson&#x27;s Paradox — Daily Learning</title>
       <link>https://en.wikipedia.org/wiki/Berkson&#x27;s_paradox</link>
