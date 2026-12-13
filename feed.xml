@@ -5,8 +5,65 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 23:57:39 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 15:59:25 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Three clear the bar</title>
+      <link>https://www.mtgoracle.gg/news/nauctis-commander-decklists-leaked.html</link>
+      <guid isPermaLink="false">63726263-12f6-4e21-917e-42b9743add13</guid>
+      <pubDate>Sun, 13 Dec 2026 15:28:52 GMT</pubDate>
+      <category>Daily digest</category>
+      <description>All four Nauctis Commander decks have leaked without confirmation from Wizards of the Coast, two as full 100-card lists and the other two incomplete or oversized, and if quantum-collapse models are right, new calculations suggest time itself carries an intrinsic uncertainty far below anything measurable. The Geminids peak tonight around 3 a.m. at about 50 meteors per hour under dark skies, though…</description>
+      <content:encoded><![CDATA[<p>All four <a href="https://www.mtgoracle.gg/news/nauctis-commander-decklists-leaked.html">Nauctis Commander decks have leaked</a> without confirmation from Wizards of the Coast, two as full 100-card lists and the other two incomplete or oversized, and if quantum-collapse models are right, <a href="https://sciencedaily.com/releases/2026/12/261212222916.htm">new calculations</a> suggest time itself carries an intrinsic uncertainty far below anything measurable. The <a href="https://www.beaconjournal.com/story/lifestyle/nature-wildlife/2026/12/13/geminid-meteor-shower-timing-tips/93175688007/">Geminids peak tonight</a> around 3 a.m. at about 50 meteors per hour under dark skies, though the <a href="https://weather.com/us/co/city/longmont/hourbyhour">Longmont forecast</a> is mostly cloudy, so it is worth a look only if the clouds break.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Reproducing 28 Blacklight pseudorandom &quot;data&quot; findings — LessWrong</title>
+      <link>https://www.lesswrong.com/posts/T9eCXfFLJxgp7Q98a/reproducing-28-blacklight-pseudorandom-data-findings</link>
+      <guid isPermaLink="false">c0767e63-516a-4880-ad8f-08bfd4b387b4</guid>
+      <pubDate>Sun, 13 Dec 2026 15:02:36 GMT</pubDate>
+      <category>Science</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c0767e63-516a-4880-ad8f-08bfd4b387b4.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c0767e63-516a-4880-ad8f-08bfd4b387b4.png"/>
+      <description>A LessWrong author used Claude Code to test a random sample of Blacklight&#x27;s claims and reproduced 28 of 38 findings fully or partially. In a 2026 Nature protein-cage paper from David Baker&#x27;s lab, three 150-value blocks in a central figure fit NumPy&#x27;s np.random.normal sequence under seed 42 at correlations above 0.99.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c0767e63-516a-4880-ad8f-08bfd4b387b4.png" alt="Reproducing 28 Blacklight pseudorandom &quot;data&quot; findings — LessWrong"/></p>
+<p>A <a href="https://www.lesswrong.com/posts/T9eCXfFLJxgp7Q98a/reproducing-28-blacklight-pseudorandom-data-findings">LessWrong author</a> used Claude Code to test a random sample of Blacklight&#x27;s claims and reproduced 28 of 38 findings fully or partially. In a 2026 Nature protein-cage paper from David Baker&#x27;s lab, three 150-value blocks in a central figure fit NumPy&#x27;s <code>np.random.normal</code> sequence under seed 42 at correlations above 0.99.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>US PC prices up 10.5% in a year, over twice inflation</title>
+      <link>https://www.techmeme.com/261213/p13#a261213p13</link>
+      <guid isPermaLink="false">2ca9d6b6-1c88-4ba9-bef6-d0180fb5b0fa</guid>
+      <pubDate>Sun, 13 Dec 2026 14:58:28 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2ca9d6b6-1c88-4ba9-bef6-d0180fb5b0fa.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2ca9d6b6-1c88-4ba9-bef6-d0180fb5b0fa.jpg"/>
+      <description>The eurozone rise was steeper still, at more than 13% in the year to October, in a Financial Times analysis reported by Techmeme. Memory makers shifting production toward chips for AI servers have left less capacity for the conventional chips used in laptops and smartphones.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2ca9d6b6-1c88-4ba9-bef6-d0180fb5b0fa.jpg" alt="US PC prices up 10.5% in a year, over twice inflation"/></p>
+<p>The eurozone rise was steeper still, at more than 13% in the year to October, in a <a href="https://www.techmeme.com/261213/p13#a261213p13">Financial Times analysis reported by Techmeme</a>. Memory makers shifting production toward chips for AI servers have left less capacity for the conventional chips used in laptops and smartphones.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Harvard&#x27;s Math 55 hits record 70 students as AI transforms math</title>
+      <link>https://www.techmeme.com/261213/p12#a261213p12</link>
+      <guid isPermaLink="false">271f7015-e6af-4dbb-b39c-a3fc8ac6a132</guid>
+      <pubDate>Sun, 13 Dec 2026 14:58:07 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/271f7015-e6af-4dbb-b39c-a3fc8ac6a132.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/271f7015-e6af-4dbb-b39c-a3fc8ac6a132.jpg"/>
+      <description>The record 70 students are up from 11 twenty years ago in the Harvard course reputed to be the world&#x27;s hardest math class. The Wall Street Journal places the surge amid the “mathocalypse,” including alumnus Levent Alpöge using Claude in a claimed proof of the Riemann hypothesis.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/271f7015-e6af-4dbb-b39c-a3fc8ac6a132.jpg" alt="Harvard&#x27;s Math 55 hits record 70 students as AI transforms math"/></p>
+<p>The <a href="https://www.techmeme.com/261213/p12#a261213p12">record 70 students</a> are up from 11 twenty years ago in the Harvard course reputed to be the world&#x27;s hardest math class. The Wall Street Journal places the surge amid the “mathocalypse,” including alumnus Levent Alpöge using Claude in a claimed proof of the Riemann hypothesis.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The Donnie Darko sequel arrives December 15 as a novel</title>
+      <link>https://ihorror.com/donnie-darko-sequel-novel-philosophy-of-time-travel/</link>
+      <guid isPermaLink="false">fd9d583c-410c-4c10-8dfc-1daefcb9eef3</guid>
+      <pubDate>Sun, 13 Dec 2026 10:35:39 GMT</pubDate>
+      <category>Horror books</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fd9d583c-410c-4c10-8dfc-1daefcb9eef3.webp" type="image/webp" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fd9d583c-410c-4c10-8dfc-1daefcb9eef3.webp"/>
+      <description>The Philosophy of Time Travel takes its name from Roberta Sparrow&#x27;s book inside the 2001 film. Richard Kelly frames it as a procedural about whether Donnie&#x27;s death was an accident at all.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fd9d583c-410c-4c10-8dfc-1daefcb9eef3.webp" alt="The Donnie Darko sequel arrives December 15 as a novel"/></p>
+<p><a href="https://ihorror.com/donnie-darko-sequel-novel-philosophy-of-time-travel/">The Philosophy of Time Travel</a> takes its name from Roberta Sparrow&#x27;s book inside the 2001 film. Richard Kelly frames it as a procedural about whether Donnie&#x27;s death was an accident at all.</p>]]></content:encoded>
+    </item>
     <item>
       <title>J. Cole&#x27;s first stadium headline show streams again tonight</title>
       <link>https://peakstan.com/news/j-cole-opens-first-ever-stadium-show-with-39-intro-in-johannesburg</link>
@@ -1383,60 +1440,6 @@
       <category>Tech news</category>
       <description>Sensor Tower data cited by a16z shows average daily time per US user on X close to 40% higher by late November than at the start of the year. Instagram, YouTube and TikTok stayed roughly flat over the same span.</description>
       <content:encoded><![CDATA[<p><a href="https://www.a16z.news/p/charts-of-the-week-situation-monitoring">Sensor Tower data cited by a16z</a> shows average daily time per US user on X close to 40% higher by late November than at the start of the year. Instagram, YouTube and TikTok stayed roughly flat over the same span.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Ibiden plans four $12.5B substrate factories</title>
-      <link>https://aiweekly.co/alerts/nvidia-supplier-ibiden-pledges-125b-for-four-new-ai-chip-substrate-factories-in</link>
-      <guid isPermaLink="false">4b772d38-4302-4e12-a5a2-12e253cff44c</guid>
-      <pubDate>Sat, 05 Dec 2026 15:06:17 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Ibiden plans four new factory buildings in Gifu prefecture for about ¥2 trillion (about $12.5 billion), with operations expected to begin from 2030. Believed to hold more than 50% of the high-end IC substrate market, the Nvidia supplier is betting on surging demand for the packaging substrates every advanced AI accelerator sits on.</description>
-      <content:encoded><![CDATA[<p>Ibiden <a href="https://aiweekly.co/alerts/nvidia-supplier-ibiden-pledges-125b-for-four-new-ai-chip-substrate-factories-in">plans four new factory buildings in Gifu prefecture for about ¥2 trillion (about $12.5 billion), with operations expected to begin from 2030</a>. Believed to hold more than 50% of the high-end IC substrate market, the Nvidia supplier is betting on surging demand for the packaging substrates every advanced AI accelerator sits on.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Idris Elba&#x27;s Gravity-meets-underwater thriller is in theaters</title>
-      <link>https://www.comingsoon.net/movies/news/2238495-idris-elba-new-underwater-thriller-movie-hits-theaters-today</link>
-      <guid isPermaLink="false">9b7327ee-781e-40ce-bd3f-8c3b6acdbd39</guid>
-      <pubDate>Sat, 05 Dec 2026 10:37:08 GMT</pubDate>
-      <category>Sci-fi movies</category>
-      <description>Above the Below arrived in theaters on December 4, 2026. Three astronauts are trapped in a sinking escape capsule, cut off from mission control as their oxygen runs out.</description>
-      <content:encoded><![CDATA[<p><a href="https://www.comingsoon.net/movies/news/2238495-idris-elba-new-underwater-thriller-movie-hits-theaters-today">Above the Below</a> arrived in theaters on December 4, 2026. Three astronauts are trapped in a sinking escape capsule, cut off from mission control as their oxygen runs out.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Room-temperature entanglement lasts about 100 times longer</title>
-      <link>https://www.physics.purdue.edu/news/2026/room-temperature-spooky-action-may-lead-to-more-efficient-quantum-sensors.html</link>
-      <guid isPermaLink="false">bfdc9b05-e2c6-4c11-bfb7-668b6cb6e023</guid>
-      <pubDate>Fri, 04 Dec 2026 23:41:39 GMT</pubDate>
-      <category>Quantum mechanics</category>
-      <description>Purdue researchers entangled a single electron spin with a single carbon-13 nuclear spin in hexagonal boron nitride at room temperature, forming maximally entangled Bell states. Dynamical decoupling stretched the electron-spin coherence from about 148 nanoseconds to 38 microseconds.</description>
-      <content:encoded><![CDATA[<p><a href="https://www.physics.purdue.edu/news/2026/room-temperature-spooky-action-may-lead-to-more-efficient-quantum-sensors.html">Purdue researchers</a> entangled a single electron spin with a single carbon-13 nuclear spin in hexagonal boron nitride at room temperature, forming maximally entangled Bell states. Dynamical decoupling stretched the electron-spin coherence from about 148 nanoseconds to 38 microseconds.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>TSMC&#x27;s Arizona total stays at $265 billion</title>
-      <link>https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html</link>
-      <guid isPermaLink="false">09b6fd0d-fb2d-422c-adf2-de783344f711</guid>
-      <pubDate>Fri, 04 Dec 2026 23:06:06 GMT</pubDate>
-      <category>Tech news</category>
-      <description>TSMC chief C.C. Wei announced another $100 billion for its Phoenix campus at Friday&#x27;s groundbreaking for the fifth phase. The Arizona Republic later reported the company said it was not adding to its July investment.</description>
-      <content:encoded><![CDATA[<p>TSMC chief C.C. Wei <a href="https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html">announced another $100 billion</a> for its Phoenix campus at Friday&#x27;s groundbreaking for the fifth phase. The Arizona Republic later reported the company said it was not adding to its July investment.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>YouTube cuts off subscription royalties for AI-made music — Techmeme</title>
-      <link>https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2</link>
-      <guid isPermaLink="false">2aef4c4f-2a74-4649-89f2-3456cf3f7a83</guid>
-      <pubDate>Fri, 04 Dec 2026 23:02:16 GMT</pubDate>
-      <category>Tech news</category>
-      <description>YouTube is cutting fully AI-generated tracks out of its subscription royalty pools, so that money goes to human artists instead. Human-assisted tracks stay eligible, as do traditional recordings.</description>
-      <content:encoded><![CDATA[<p>YouTube is <a href="https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2">cutting fully AI-generated tracks out of its subscription royalty pools</a>, so that money goes to human artists instead. Human-assisted tracks stay eligible, as do traditional recordings.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Huang to testify behind closed doors Dec. 10</title>
-      <link>https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html</link>
-      <guid isPermaLink="false">d9133c7a-c920-4314-905b-182406490a47</guid>
-      <pubDate>Fri, 04 Dec 2026 23:02:03 GMT</pubDate>
-      <category>Tech news</category>
-      <description>The House Intelligence Committee said Nvidia CEO Jensen Huang will appear at a classified hearing on December 10. The session follows mounting questions over Nvidia chips that reached China despite US export restrictions.</description>
-      <content:encoded><![CDATA[<p>The House Intelligence Committee said Nvidia CEO Jensen Huang will appear at a <a href="https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html">classified hearing on December 10</a>. The session follows mounting questions over Nvidia chips that reached China despite US export restrictions.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
