@@ -5,8 +5,17 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 23:58:28 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:59:39 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Statistics: Likelihood Ratios — Daily Learning</title>
+      <link>https://www.clinicalbiostats.com/tutorials/interpreting-likelihood-ratios-as-evidence/</link>
+      <guid isPermaLink="false">0dbc1e5a-12d5-449f-81b6-2118b731d833</guid>
+      <pubDate>Mon, 14 Dec 2026 14:57:46 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>A likelihood ratio asks how much more likely the evidence is under one hypothesis than another and multiplies prior odds into posterior odds, so suppose a strong poker hand raises 80% of the time and a bluff only 10%: the raise is 8 times more likely if they are strong, moving strong vs. bluff from 1-to-4 before the raise to 2-to-1 in favor of strong. Evidence has no absolute strength, only…</description>
+      <content:encoded><![CDATA[<p>A <a href="https://www.clinicalbiostats.com/tutorials/interpreting-likelihood-ratios-as-evidence/">likelihood ratio</a> asks how much more likely the evidence is under one hypothesis than another and multiplies prior odds into posterior odds, so suppose a strong poker hand raises 80% of the time and a bluff only 10%: the raise is 8 times more likely if they are strong, moving strong vs. bluff from 1-to-4 before the raise to 2-to-1 in favor of strong. Evidence has no absolute strength, only strength relative to a specific alternative, since the same raise means little against a maniac who bluff-raises constantly, so asking how likely this is under each story beats asking whether it fits my story.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Statistics: Credible vs. Confidence Intervals — Daily Learning</title>
       <link>https://metricgate.com/blogs/credible-interval-vs-confidence-interval/</link>
