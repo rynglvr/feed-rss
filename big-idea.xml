@@ -5,8 +5,20 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Big Idea — the daily thought experiments, paradoxes, and named ideas from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 23:58:28 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:59:39 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/big-idea.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Big Idea: The Lindy Effect — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Lindy_effect</link>
+      <guid isPermaLink="false">4ece8eee-87b7-4d41-a56b-57b3af588e95</guid>
+      <pubDate>Mon, 14 Dec 2026 14:58:37 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4ece8eee-87b7-4d41-a56b-57b3af588e95.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4ece8eee-87b7-4d41-a56b-57b3af588e95.jpg"/>
+      <description>The Lindy effect says that for non-perishable things like ideas, books, technologies, and institutions, expected remaining life is roughly proportional to how long they have already lasted, so a book in print for 100 years is likelier to be in print in another 100 than a book published last year is to last a decade; survival is evidence of robustness against changing tastes, competitors, and…</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4ece8eee-87b7-4d41-a56b-57b3af588e95.jpg" alt="Big Idea: The Lindy Effect — Daily Learning"/></p>
+<p>The <a href="https://en.wikipedia.org/wiki/Lindy_effect">Lindy effect</a> says that for non-perishable things like ideas, books, technologies, and institutions, expected remaining life is roughly proportional to how long they have already lasted, so a book in print for 100 years is likelier to be in print in another 100 than a book published last year is to last a decade; survival is evidence of robustness against changing tastes, competitors, and shocks, while new things have not been tested yet. And if older can mean likelier to last for protocols, programming languages, and classic games, though not for people, food, or fashion, how much should sheer survival count when you choose what to learn, build on, or bet on?</p>]]></content:encoded>
+    </item>
     <item>
       <title>Big Idea: Quantum Immortality — Daily Learning</title>
       <link>https://en.wikipedia.org/wiki/Quantum_suicide_and_immortality?wprov=sfla1</link>
