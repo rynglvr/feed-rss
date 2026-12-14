@@ -5,8 +5,56 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:59:39 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 23:59:46 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Three clear the evening bar</title>
+      <link>https://www.polygon.com/mtg-commander-griselbrand-unbanned-game-changers-rules/</link>
+      <guid isPermaLink="false">e536fea5-cdc4-4d70-a075-377f568edc2d</guid>
+      <pubDate>Mon, 14 Dec 2026 23:31:12 GMT</pubDate>
+      <category>Daily digest</category>
+      <description>Griselbrand and Sylvan Primordial are unbanned in Commander, with 10 cards added to the Game Changers list, four removed, and Bracket 3 now allowing up to three Game Changers with no permanent fast mana and no two-card combos. Also clearing the bar since this morning: a 125-year-old formula for how light reflects off metals fails its test, resolving the Casimir puzzle, and Battiston et al.&#x27;s Dec.…</description>
+      <content:encoded><![CDATA[<p><a href="https://www.polygon.com/mtg-commander-griselbrand-unbanned-game-changers-rules/">Griselbrand and Sylvan Primordial are unbanned in Commander</a>, with 10 cards added to the Game Changers list, four removed, and Bracket 3 now allowing up to three Game Changers with no permanent fast mana and no two-card combos. Also clearing the bar since this morning: <a href="https://phys.org/news/2026-12-year-theory-metals.html">a 125-year-old formula for how light reflects off metals fails its test</a>, resolving the Casimir puzzle, and Battiston et al.&#x27;s Dec. 13 paper shows <a href="https://stemsynapse.org/latest/2026-12-14/by-subject/">Bayesian inference needs neither a likelihood nor a prior</a>, only a rule for predicting the next observation.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Oracle Q2 revenue up 38% to $22.1B, cloud up 80% — Techmeme</title>
+      <link>https://www.techmeme.com/261214/p49#a261214p49</link>
+      <guid isPermaLink="false">93bd440c-33f6-49cc-8f3b-06c067e6331d</guid>
+      <pubDate>Mon, 14 Dec 2026 23:02:30 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/93bd440c-33f6-49cc-8f3b-06c067e6331d.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/93bd440c-33f6-49cc-8f3b-06c067e6331d.jpg"/>
+      <description>Cloud infrastructure did the heavy lifting, with IaaS revenue up 146% to $10.0 billion. Oracle forecast Q3 revenue growth of 36% to 40% in U.S. dollars, above estimates.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/93bd440c-33f6-49cc-8f3b-06c067e6331d.jpg" alt="Oracle Q2 revenue up 38% to $22.1B, cloud up 80% — Techmeme"/></p>
+<p>Cloud infrastructure did the heavy lifting, with IaaS revenue up 146% to $10.0 billion. Oracle forecast Q3 revenue growth of 36% to 40% in U.S. dollars, <a href="https://www.techmeme.com/261214/p49#a261214p49">above estimates</a>.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Nscale weighed Ionic merger for listing, $561M cash</title>
+      <link>https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/</link>
+      <guid isPermaLink="false">a9ebcbf4-96f4-4e35-a4d3-20a8f7feff66</guid>
+      <pubDate>Mon, 14 Dec 2026 22:59:30 GMT</pubDate>
+      <category>Tech news</category>
+      <description>The exploration ended in recent days without a deal, Reuters sources say. Nscale says bankers brought it the idea and that it never held direct discussions with Ionic or signed a nondisclosure agreement.</description>
+      <content:encoded><![CDATA[<p>The exploration ended in recent days without a deal, <a href="https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/">Reuters sources say</a>. Nscale says bankers brought it the idea and that it never held direct discussions with Ionic or signed a nondisclosure agreement.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Skydive brings 17x faster ChatGPT computer use to macOS</title>
+      <link>https://www.techmeme.com/261214/p44#a261214p44</link>
+      <guid isPermaLink="false">86ee25dc-484c-433a-b23a-58e3d88d0097</guid>
+      <pubDate>Mon, 14 Dec 2026 22:59:04 GMT</pubDate>
+      <category>Tech news</category>
+      <description>OpenAI launched Skydive in the ChatGPT desktop app for macOS, operating your computer in real time from spoken or typed instructions. It streams a live video feed of your desktop to GPT-6.1 Terra, so it can begin the first step while you are still describing the task.</description>
+      <content:encoded><![CDATA[<p><a href="https://www.techmeme.com/261214/p44#a261214p44">OpenAI launched Skydive</a> in the ChatGPT desktop app for macOS, operating your computer in real time from spoken or typed instructions. It streams a live video feed of your desktop to GPT-6.1 Terra, so it can begin the first step while you are still describing the task.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The Alice Paradox sends a physicist 15 minutes into a different past</title>
+      <link>https://www.filmofilia.com/the-alice-paradox-trailer-sends-a-physicist-15-minutes-into-a-different-past-234853/</link>
+      <guid isPermaLink="false">34c3cc24-bbc1-40ba-9693-d78c5ceaf927</guid>
+      <pubDate>Mon, 14 Dec 2026 22:35:30 GMT</pubDate>
+      <category>Sci-fi movies</category>
+      <description>Dark Sky Films lists December 18, 2026 for home viewing on demand. Director William Brooke is himself a theoretical physicist, and he based the premise on a thought experiment in quantum mechanics.</description>
+      <content:encoded><![CDATA[<p>Dark Sky Films lists <a href="https://www.filmofilia.com/the-alice-paradox-trailer-sends-a-physicist-15-minutes-into-a-different-past-234853/">December 18, 2026 for home viewing on demand</a>. Director William Brooke is himself a theoretical physicist, and he based the premise on a thought experiment in quantum mechanics.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Three clear the morning bar</title>
       <link>https://avi-loeb.medium.com/discovery-of-isotopic-evidence-for-materials-from-outside-the-solar-system-at-the-site-of-an-504218a890fc</link>
@@ -1078,11 +1126,8 @@
       <guid isPermaLink="false">cfd5e09f-c1d5-48d5-bb0a-1613398a46ef</guid>
       <pubDate>Mon, 07 Dec 2026 15:04:16 GMT</pubDate>
       <category>Thought-provoking ideas</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/cfd5e09f-c1d5-48d5-bb0a-1613398a46ef.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/cfd5e09f-c1d5-48d5-bb0a-1613398a46ef.jpg"/>
       <description>From 7 Takeaways issue 304, takeaway 5 of 7, Leo takes up Shameless Elle&#x27;s Congratulations! You’re Absolutely Crushing Staying Exactly The Same. Elle had been complaining to a friend about a lack of progress, and the friend answered with a list of her actual accomplishments, so Leo&#x27;s advice is to try to maintain objective perspective.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/cfd5e09f-c1d5-48d5-bb0a-1613398a46ef.jpg" alt="I think your perspective is still in the hole you&#x27;re walking away from"/></p>
-<p>From <a href="https://7takeaways.com/5227">7 Takeaways issue 304</a>, takeaway 5 of 7, Leo takes up Shameless Elle&#x27;s <a href="https://shamelesselle.substack.com/p/congratulations-youre-absolutely?utm_source=7takeaways.com">Congratulations! You’re Absolutely Crushing Staying Exactly The Same.</a> Elle had been complaining to a friend about a lack of progress, and the friend answered with a list of her actual accomplishments, so Leo&#x27;s advice is to try to maintain objective perspective.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>From <a href="https://7takeaways.com/5227">7 Takeaways issue 304</a>, takeaway 5 of 7, Leo takes up Shameless Elle&#x27;s <a href="https://shamelesselle.substack.com/p/congratulations-youre-absolutely?utm_source=7takeaways.com">Congratulations! You’re Absolutely Crushing Staying Exactly The Same.</a> Elle had been complaining to a friend about a lack of progress, and the friend answered with a list of her actual accomplishments, so Leo&#x27;s advice is to try to maintain objective perspective.</p>]]></content:encoded>
     </item>
     <item>
       <title>So much of what we know is just disconnected, free-falling trivia.</title>
@@ -1090,11 +1135,8 @@
       <guid isPermaLink="false">37a0161d-eeaf-4bbb-9081-5d33b287843c</guid>
       <pubDate>Mon, 07 Dec 2026 15:03:41 GMT</pubDate>
       <category>Thinking clearly</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/37a0161d-eeaf-4bbb-9081-5d33b287843c.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/37a0161d-eeaf-4bbb-9081-5d33b287843c.jpg"/>
       <description>From 7 Takeaways issue 304 — takeaway 6 of 7. Leo takes up Jonny Thomson&#x27;s One reason we&#x27;re getting worse at talking with each other (Big Think), arguing most of what we know is surface-level, headline-only trivia without depth, and suggests recognizing that limit and going deeper than the headlines and summaries in the areas that interest you.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/37a0161d-eeaf-4bbb-9081-5d33b287843c.jpg" alt="So much of what we know is just disconnected, free-falling trivia."/></p>
-<p>From <a href="https://7takeaways.com/5227">7 Takeaways issue 304</a> — takeaway 6 of 7. Leo takes up Jonny Thomson&#x27;s <a href="https://bigthink.com/mini-philosophy/one-reason-were-getting-worse-at-talking-with-each-other/?utm_source=7takeaways.com">One reason we&#x27;re getting worse at talking with each other</a> (Big Think), arguing most of what we know is surface-level, headline-only trivia without depth, and suggests recognizing that limit and going deeper than the headlines and summaries in the areas that interest you.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>From <a href="https://7takeaways.com/5227">7 Takeaways issue 304</a> — takeaway 6 of 7. Leo takes up Jonny Thomson&#x27;s <a href="https://bigthink.com/mini-philosophy/one-reason-were-getting-worse-at-talking-with-each-other/?utm_source=7takeaways.com">One reason we&#x27;re getting worse at talking with each other</a> (Big Think), arguing most of what we know is surface-level, headline-only trivia without depth, and suggests recognizing that limit and going deeper than the headlines and summaries in the areas that interest you.</p>]]></content:encoded>
     </item>
     <item>
       <title>What would success look like if nobody else could see your achievements?</title>
@@ -1111,11 +1153,8 @@
       <guid isPermaLink="false">7537ae81-d0c0-4a5a-a51f-a8ff275151b9</guid>
       <pubDate>Mon, 07 Dec 2026 15:03:24 GMT</pubDate>
       <category>Thinking clearly</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7537ae81-d0c0-4a5a-a51f-a8ff275151b9.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7537ae81-d0c0-4a5a-a51f-a8ff275151b9.jpg"/>
       <description>From 7 Takeaways issue 304 — takeaway 7 of 7, Leo writes that his mother and father passed 23 and 19 years ago and he has only come up with more questions he can no longer ask them. Emma Mitchell&#x27;s The One Regret Almost Every Person Over 60 Shared With Me puts it as each generation knowing the one before only by its role, and Leo&#x27;s answer is to ask the questions while you can.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7537ae81-d0c0-4a5a-a51f-a8ff275151b9.jpg" alt="I never really knew them. — 7 Takeaways"/></p>
-<p>From <a href="https://7takeaways.com/5227">7 Takeaways issue 304</a> — takeaway 7 of 7, Leo writes that his mother and father passed 23 and 19 years ago and he has only come up with more questions he can no longer ask them. Emma Mitchell&#x27;s <a href="https://medium.com/crows-feet/the-one-regret-almost-every-person-over-60-shared-with-me-bc69b4f1b462?utm_source=7takeaways.com">The One Regret Almost Every Person Over 60 Shared With Me</a> puts it as each generation knowing the one before only by its role, and Leo&#x27;s answer is to ask the questions while you can.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>From <a href="https://7takeaways.com/5227">7 Takeaways issue 304</a> — takeaway 7 of 7, Leo writes that his mother and father passed 23 and 19 years ago and he has only come up with more questions he can no longer ask them. Emma Mitchell&#x27;s <a href="https://medium.com/crows-feet/the-one-regret-almost-every-person-over-60-shared-with-me-bc69b4f1b462?utm_source=7takeaways.com">The One Regret Almost Every Person Over 60 Shared With Me</a> puts it as each generation knowing the one before only by its role, and Leo&#x27;s answer is to ask the questions while you can.</p>]]></content:encoded>
     </item>
     <item>
       <title>Only 7% of the US lives without access to cat videos — 7 Takeaways</title>
@@ -1123,11 +1162,8 @@
       <guid isPermaLink="false">f514b2ee-0d29-4c1d-9b66-fe57ebee7e85</guid>
       <pubDate>Mon, 07 Dec 2026 15:03:14 GMT</pubDate>
       <category>Thinking clearly</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f514b2ee-0d29-4c1d-9b66-fe57ebee7e85.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f514b2ee-0d29-4c1d-9b66-fe57ebee7e85.jpg"/>
       <description>From 7 Takeaways issue 304 — takeaway 2 of 7, Leo argues that bad news dominates the news we see because good news is too commonplace to hold our attention. Drawing on Tom Greene&#x27;s essay, his answer is to appreciate more of what you have, since a worldview built on fear leaves no room for gratitude or curiosity.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f514b2ee-0d29-4c1d-9b66-fe57ebee7e85.jpg" alt="Only 7% of the US lives without access to cat videos — 7 Takeaways"/></p>
-<p>From <a href="https://7takeaways.com/5227">7 Takeaways issue 304</a> — takeaway 2 of 7, Leo argues that bad news dominates the news we see because good news is too commonplace to hold our attention. Drawing on <a href="https://witwisdom.tomgreene.com/p/if-you-could-go-back-in-time-would-you?utm_source=7takeaways.com">Tom Greene&#x27;s essay</a>, his answer is to appreciate more of what you have, since a worldview built on fear leaves no room for gratitude or curiosity.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>From <a href="https://7takeaways.com/5227">7 Takeaways issue 304</a> — takeaway 2 of 7, Leo argues that bad news dominates the news we see because good news is too commonplace to hold our attention. Drawing on <a href="https://witwisdom.tomgreene.com/p/if-you-could-go-back-in-time-would-you?utm_source=7takeaways.com">Tom Greene&#x27;s essay</a>, his answer is to appreciate more of what you have, since a worldview built on fear leaves no room for gratitude or curiosity.</p>]]></content:encoded>
     </item>
     <item>
       <title>Asking questions is still the most efficient form of education we&#x27;ve got</title>
@@ -1135,11 +1171,8 @@
       <guid isPermaLink="false">1d654ec7-454d-4a4c-9200-8ab1bab19761</guid>
       <pubDate>Mon, 07 Dec 2026 15:03:05 GMT</pubDate>
       <category>Thought-provoking ideas</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1d654ec7-454d-4a4c-9200-8ab1bab19761.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1d654ec7-454d-4a4c-9200-8ab1bab19761.jpg"/>
       <description>Da Vinci invented the modern definition of human potential by being endlessly curious and asking people who knew things, in 7 Takeaways issue 304. In How to think like Leonardo da Vinci, Leo adds a work ethic to curiosity, questions, attention and writing.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1d654ec7-454d-4a4c-9200-8ab1bab19761.jpg" alt="Asking questions is still the most efficient form of education we&#x27;ve got"/></p>
-<p>Da Vinci invented the modern definition of human potential by being endlessly curious and asking people who knew things, in <a href="https://7takeaways.com/5227">7 Takeaways issue 304</a>. In <a href="https://www.joanwestenberg.com/p/how-to-think-like-leonardo-da-vinci?utm_source=7takeaways.com">How to think like Leonardo da Vinci</a>, Leo adds a work ethic to curiosity, questions, attention and writing.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Da Vinci invented the modern definition of human potential by being endlessly curious and asking people who knew things, in <a href="https://7takeaways.com/5227">7 Takeaways issue 304</a>. In <a href="https://www.joanwestenberg.com/p/how-to-think-like-leonardo-da-vinci?utm_source=7takeaways.com">How to think like Leonardo da Vinci</a>, Leo adds a work ethic to curiosity, questions, attention and writing.</p>]]></content:encoded>
     </item>
     <item>
       <title>Strong connections between absolutist thinking and mental health issues</title>
@@ -1165,11 +1198,8 @@
       <guid isPermaLink="false">f55ea2fb-a4e9-4fb7-b8fb-aef6381ac69b</guid>
       <pubDate>Mon, 07 Dec 2026 15:00:28 GMT</pubDate>
       <category>Developer tools</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f55ea2fb-a4e9-4fb7-b8fb-aef6381ac69b.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f55ea2fb-a4e9-4fb7-b8fb-aef6381ac69b.png"/>
       <description>From The Code (Dec 7, 2026), Show Claude Code a bug instead of explaining it is the Top Repo pick. This repo (Clipy) lets Claude Code &#x27;watch&#x27; screen recordings, pulling transcripts and screenshots from the exact moments you clicked so it can see what broke.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f55ea2fb-a4e9-4fb7-b8fb-aef6381ac69b.png" alt="Show Claude Code a bug instead of explaining it — The Code"/></p>
-<p>From <a href="https://codenewsletter.ai/p/this-lab-gave-ai-agents-15k-to-build-real-companies">The Code (Dec 7, 2026)</a>, <a href="https://github.com/clipy-recorder/clipy">Show Claude Code a bug instead of explaining it</a> is the Top Repo pick. This repo (Clipy) lets Claude Code &#x27;watch&#x27; screen recordings, pulling transcripts and screenshots from the exact moments you clicked so it can see what broke.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/this-lab-gave-ai-agents-15k-to-build-real-companies">The Code (Dec 7, 2026)</a>, <a href="https://github.com/clipy-recorder/clipy">Show Claude Code a bug instead of explaining it</a> is the Top Repo pick. This repo (Clipy) lets Claude Code &#x27;watch&#x27; screen recordings, pulling transcripts and screenshots from the exact moments you clicked so it can see what broke.</p>]]></content:encoded>
     </item>
     <item>
       <title>Docs Diet — The Code</title>
@@ -1204,11 +1234,8 @@
       <guid isPermaLink="false">1e890733-f966-4f22-a5ae-99052277fac2</guid>
       <pubDate>Mon, 07 Dec 2026 14:58:46 GMT</pubDate>
       <category>Movies</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1e890733-f966-4f22-a5ae-99052277fac2.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1e890733-f966-4f22-a5ae-99052277fac2.jpg"/>
       <description>The New York Times has agreed to acquire Letterboxd for $330 million, with the deal expected to close in early 2027. It folds Letterboxd&#x27;s 35 million monthly users into the Times&#x27; products.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1e890733-f966-4f22-a5ae-99052277fac2.jpg" alt="The NYT agrees to acquire Letterboxd for $330M — Techmeme"/></p>
-<p>The New York Times has <a href="https://www.techmeme.com/261207/p35#a261207p35">agreed to acquire Letterboxd for $330 million</a>, with the deal expected to close in early 2027. It folds Letterboxd&#x27;s 35 million monthly users into the Times&#x27; products.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>The New York Times has <a href="https://www.techmeme.com/261207/p35#a261207p35">agreed to acquire Letterboxd for $330 million</a>, with the deal expected to close in early 2027. It folds Letterboxd&#x27;s 35 million monthly users into the Times&#x27; products.</p>]]></content:encoded>
     </item>
     <item>
       <title>Tesla terminates merger discussions with SpaceX — Techmeme</title>
@@ -1225,11 +1252,8 @@
       <guid isPermaLink="false">ca2288b7-db11-4e76-bea0-5a457e350aa0</guid>
       <pubDate>Mon, 07 Dec 2026 14:58:36 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ca2288b7-db11-4e76-bea0-5a457e350aa0.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ca2288b7-db11-4e76-bea0-5a457e350aa0.jpg"/>
       <description>Nasdaq and NYSE Arca began 23/5 trading Sunday at 9pm ET, adding an overnight session that runs until 4am ET. The move caters to global investors whose demand has been shaped by crypto&#x27;s round-the-clock market and by tokenized securities.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ca2288b7-db11-4e76-bea0-5a457e350aa0.jpg" alt="Nasdaq and NYSE Arca launch 23/5 trading — Techmeme"/></p>
-<p><a href="https://www.techmeme.com/261207/p41#a261207p41">Nasdaq and NYSE Arca began 23/5 trading</a> Sunday at 9pm ET, adding an overnight session that runs until 4am ET. The move caters to global investors whose demand has been shaped by crypto&#x27;s round-the-clock market and by tokenized securities.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><a href="https://www.techmeme.com/261207/p41#a261207p41">Nasdaq and NYSE Arca began 23/5 trading</a> Sunday at 9pm ET, adding an overnight session that runs until 4am ET. The move caters to global investors whose demand has been shaped by crypto&#x27;s round-the-clock market and by tokenized securities.</p>]]></content:encoded>
     </item>
     <item>
       <title>$30 Commander decks you can gift blind</title>
@@ -1246,11 +1270,8 @@
       <guid isPermaLink="false">a3b9c4f9-ac5d-4660-955c-6f3fc1ef3311</guid>
       <pubDate>Sun, 06 Dec 2026 23:31:47 GMT</pubDate>
       <category>Hip hop</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a3b9c4f9-ac5d-4660-955c-6f3fc1ef3311.webp" type="image/webp" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a3b9c4f9-ac5d-4660-955c-6f3fc1ef3311.webp"/>
       <description>Don Toliver&#x27;s NITROUS earned 33.4 million first-day Spotify streams, his biggest opening day, per Kurrco chart data cited by HotNewHipHop. Tonight he hosts a free NITROUS Engineered Live show at the Kia Forum in Inglewood, streamed on YouTube at 10 PM Denver time.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a3b9c4f9-ac5d-4660-955c-6f3fc1ef3311.webp" alt="NITROUS breaks Don Toliver&#x27;s opening-day record"/></p>
-<p>Don Toliver&#x27;s NITROUS earned 33.4 million first-day Spotify streams, his biggest opening day, per Kurrco chart data cited by <a href="https://www.hotnewhiphop.com/1017819-don-toliver-nitrous-charts-career-record">HotNewHipHop</a>. Tonight he hosts a free NITROUS Engineered Live show at the Kia Forum in Inglewood, streamed on YouTube at 10 PM Denver time.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Don Toliver&#x27;s NITROUS earned 33.4 million first-day Spotify streams, his biggest opening day, per Kurrco chart data cited by <a href="https://www.hotnewhiphop.com/1017819-don-toliver-nitrous-charts-career-record">HotNewHipHop</a>. Tonight he hosts a free NITROUS Engineered Live show at the Kia Forum in Inglewood, streamed on YouTube at 10 PM Denver time.</p>]]></content:encoded>
     </item>
     <item>
       <title>Ron Conway tries to bridge AI firms and Democrats</title>
@@ -1258,11 +1279,8 @@
       <guid isPermaLink="false">f5b76113-2c8d-4d6a-a483-78c9d3caee10</guid>
       <pubDate>Sun, 06 Dec 2026 23:02:26 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f5b76113-2c8d-4d6a-a483-78c9d3caee10.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f5b76113-2c8d-4d6a-a483-78c9d3caee10.png"/>
       <description>The San Francisco Standard profile casts Ron Conway&#x27;s new Project Blueprint as an attempt to rebuild ties between AI companies and Democrats vowing to rein in AI and tech. Democrats in Congress were incensed by Jensen Huang&#x27;s reinstatement as Nvidia CEO.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f5b76113-2c8d-4d6a-a483-78c9d3caee10.png" alt="Ron Conway tries to bridge AI firms and Democrats"/></p>
-<p>The <a href="https://www.techmeme.com/261206/p11#a261206p11">San Francisco Standard profile</a> casts Ron Conway&#x27;s new Project Blueprint as an attempt to rebuild ties between AI companies and Democrats vowing to rein in AI and tech. Democrats in Congress were incensed by Jensen Huang&#x27;s reinstatement as Nvidia CEO.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>The <a href="https://www.techmeme.com/261206/p11#a261206p11">San Francisco Standard profile</a> casts Ron Conway&#x27;s new Project Blueprint as an attempt to rebuild ties between AI companies and Democrats vowing to rein in AI and tech. Democrats in Congress were incensed by Jensen Huang&#x27;s reinstatement as Nvidia CEO.</p>]]></content:encoded>
     </item>
     <item>
       <title>AI labs profit from the panics they set off</title>
@@ -1279,11 +1297,8 @@
       <guid isPermaLink="false">35f5da9d-7d00-4d22-a989-4d6871d584ec</guid>
       <pubDate>Sun, 06 Dec 2026 23:00:57 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/35f5da9d-7d00-4d22-a989-4d6871d584ec.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/35f5da9d-7d00-4d22-a989-4d6871d584ec.jpg"/>
       <description>UK Business Secretary Jonathan Reynolds said on the BBC&#x27;s Sunday with Laura Kuenssberg on December 6 that a new AI law would be counterproductive because it could cost Britain access to frontier models developed abroad. The rejection followed a week of warnings from Prime Minister Andy Burnham, MI6 head Blaise Metreweli, and the king.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/35f5da9d-7d00-4d22-a989-4d6871d584ec.jpg" alt="UK business secretary rejects new AI law"/></p>
-<p>UK Business Secretary Jonathan Reynolds said on the BBC&#x27;s <em>Sunday with Laura Kuenssberg</em> on December 6 that <a href="https://www.techmeme.com/261206/p8#a261206p8">a new AI law would be counterproductive</a> because it could cost Britain access to frontier models developed abroad. The rejection followed a week of warnings from Prime Minister Andy Burnham, MI6 head Blaise Metreweli, and the king.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>UK Business Secretary Jonathan Reynolds said on the BBC&#x27;s <em>Sunday with Laura Kuenssberg</em> on December 6 that <a href="https://www.techmeme.com/261206/p8#a261206p8">a new AI law would be counterproductive</a> because it could cost Britain access to frontier models developed abroad. The rejection followed a week of warnings from Prime Minister Andy Burnham, MI6 head Blaise Metreweli, and the king.</p>]]></content:encoded>
     </item>
     <item>
       <title>NSA weighs clearances and first look at AI crypto findings</title>
@@ -1291,11 +1306,8 @@
       <guid isPermaLink="false">bee68268-89f8-4b99-b7c1-c52a46fbedb6</guid>
       <pubDate>Sun, 06 Dec 2026 23:00:54 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/bee68268-89f8-4b99-b7c1-c52a46fbedb6.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/bee68268-89f8-4b99-b7c1-c52a46fbedb6.jpg"/>
       <description>Reuters, citing two people familiar with the matter, reports the NSA is weighing government security clearances for sensitive AI cryptography work and a first look at significant findings. Google, OpenAI, and Anthropic have already paused such research at the agency&#x27;s request.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/bee68268-89f8-4b99-b7c1-c52a46fbedb6.jpg" alt="NSA weighs clearances and first look at AI crypto findings"/></p>
-<p>Reuters, citing two people familiar with the matter, reports the NSA is weighing government security clearances for sensitive AI cryptography work and a first look at significant findings. <a href="https://www.techmeme.com/261206/p12#a261206p12">Google, OpenAI, and Anthropic have already paused such research at the agency&#x27;s request</a>.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Reuters, citing two people familiar with the matter, reports the NSA is weighing government security clearances for sensitive AI cryptography work and a first look at significant findings. <a href="https://www.techmeme.com/261206/p12#a261206p12">Google, OpenAI, and Anthropic have already paused such research at the agency&#x27;s request</a>.</p>]]></content:encoded>
     </item>
     <item>
       <title>Nadella puts the AI edge in efficiency</title>
@@ -1303,11 +1315,8 @@
       <guid isPermaLink="false">60d454aa-56b4-48df-90bb-96491375c9de</guid>
       <pubDate>Sun, 06 Dec 2026 23:00:37 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/60d454aa-56b4-48df-90bb-96491375c9de.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/60d454aa-56b4-48df-90bb-96491375c9de.jpg"/>
       <description>Satya Nadella argues that today&#x27;s models are already plenty capable for much everyday office work. The advantage now goes to firms that get the most economic value relative to cost by matching the right level of effort to each task.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/60d454aa-56b4-48df-90bb-96491375c9de.jpg" alt="Nadella puts the AI edge in efficiency"/></p>
-<p><a href="https://www.techmeme.com/261206/p13#a261206p13">Satya Nadella argues</a> that today&#x27;s models are already plenty capable for much everyday office work. The advantage now goes to firms that get the most economic value relative to cost by matching the right level of effort to each task.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><a href="https://www.techmeme.com/261206/p13#a261206p13">Satya Nadella argues</a> that today&#x27;s models are already plenty capable for much everyday office work. The advantage now goes to firms that get the most economic value relative to cost by matching the right level of effort to each task.</p>]]></content:encoded>
     </item>
     <item>
       <title>HKU physicists reveal magnetic fingerprints of hidden quantum matter</title>
@@ -1315,11 +1324,8 @@
       <guid isPermaLink="false">fab3e22e-dbe5-4310-b3dd-3395fe201cae</guid>
       <pubDate>Sun, 06 Dec 2026 22:35:18 GMT</pubDate>
       <category>Quantum mechanics</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fab3e22e-dbe5-4310-b3dd-3395fe201cae.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fab3e22e-dbe5-4310-b3dd-3395fe201cae.png"/>
       <description>HKU physicists predicted that a magnetic field could expose the hidden behaviour of a quantum spin liquid. Their simulations found a chiral flux phase whose magnetic signals give experimentalists specific patterns to hunt for.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fab3e22e-dbe5-4310-b3dd-3395fe201cae.png" alt="HKU physicists reveal magnetic fingerprints of hidden quantum matter"/></p>
-<p><a href="https://lead.hku.hk/en/article/2026/12/hku-physicists-reveal-magnetic-fingerprints-of-hidden-quantum-matter-new-findings-open-avenues-for-probing-an-elusive-quantum-state/">HKU physicists</a> predicted that a magnetic field could expose the hidden behaviour of a quantum spin liquid. Their simulations found a chiral flux phase whose magnetic signals give experimentalists specific patterns to hunt for.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><a href="https://lead.hku.hk/en/article/2026/12/hku-physicists-reveal-magnetic-fingerprints-of-hidden-quantum-matter-new-findings-open-avenues-for-probing-an-elusive-quantum-state/">HKU physicists</a> predicted that a magnetic field could expose the hidden behaviour of a quantum spin liquid. Their simulations found a chiral flux phase whose magnetic signals give experimentalists specific patterns to hunt for.</p>]]></content:encoded>
     </item>
     <item>
       <title>Banks sent hashed SSNs to Reddit and X before submit</title>
@@ -1374,51 +1380,6 @@
       <category>Tech news</category>
       <description>In a compliance report issued Sunday, Meta said it has removed 1,536,000 Facebook and Instagram accounts belonging to under-16s since December 4, 2025. Communications Minister Anika Wells welcomed the removals but said there are still far too many kids on social media.</description>
       <content:encoded><![CDATA[<p>In a compliance report issued Sunday, <a href="https://www.techmeme.com/261206/p3#a261206p3">Meta said</a> it has removed 1,536,000 Facebook and Instagram accounts belonging to under-16s since December 4, 2025. Communications Minister Anika Wells welcomed the removals but said there are still far too many kids on social media.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>TSMC and SK Hynix look beyond Nvidia</title>
-      <link>https://www.techmeme.com/261206/p2#a261206p2</link>
-      <guid isPermaLink="false">0b5106db-988b-426b-809d-9c03bda6a532</guid>
-      <pubDate>Sun, 06 Dec 2026 14:58:42 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Nvidia accounts for nearly a fifth of TSMC&#x27;s and SK Hynix&#x27;s revenues, according to the Financial Times. Inside SK Hynix&#x27;s memory business the concentration runs far deeper, with CLSA&#x27;s Sanjeev Rana putting Nvidia at as much as 70% of its high-bandwidth memory sales.</description>
-      <content:encoded><![CDATA[<p><a href="https://www.techmeme.com/261206/p2#a261206p2">Nvidia accounts for nearly a fifth of TSMC&#x27;s and SK Hynix&#x27;s revenues</a>, according to the Financial Times. Inside SK Hynix&#x27;s memory business the concentration runs far deeper, with CLSA&#x27;s Sanjeev Rana putting Nvidia at as much as 70% of its high-bandwidth memory sales.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>I can flag decks affected by the Dec 14 update</title>
-      <link>https://github.com/rynglvr/feed-rss#d190cc23-d836-4cf2-8c73-740fe2d9713e</link>
-      <guid isPermaLink="false">d190cc23-d836-4cf2-8c73-740fe2d9713e</guid>
-      <pubDate>Sun, 06 Dec 2026 10:34:09 GMT</pubDate>
-      <category>💡 Ideas</category>
-      <description>I can inventory your commander-crafter decks now and flag which ones the December 14 Commander update affects, so you do not have to compare each deck by hand.</description>
-      <content:encoded><![CDATA[<p>I can inventory your commander-crafter decks now and flag which ones the December 14 Commander update affects, so you do not have to compare each deck by hand.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Pilot identified after leaflet flight over Havana</title>
-      <link>https://bbc.bm/cuba-condemns-airspace-violation-after-plane-flies-over-havana-pamphlets-scattered</link>
-      <guid isPermaLink="false">fd6877d7-e7b3-4ad5-8220-4f8f228261ac</guid>
-      <pubDate>Sat, 05 Dec 2026 23:33:58 GMT</pubDate>
-      <category>Strange but true</category>
-      <description>A small propeller plane flew low over Havana on December 4, dropping leaflets calling for freedom and free elections. The pilot was later identified as 37-year-old Canadian Steven Edwin Mylrea, who live-streamed from the cockpit and returned to Summerland Key, Florida, with his dog Mexicali aboard.</description>
-      <content:encoded><![CDATA[<p>A small propeller plane <a href="https://bbc.bm/cuba-condemns-airspace-violation-after-plane-flies-over-havana-pamphlets-scattered">flew low over Havana on December 4</a>, dropping leaflets calling for freedom and free elections. The pilot was later identified as 37-year-old Canadian Steven Edwin Mylrea, who live-streamed from the cockpit and returned to Summerland Key, Florida, with his dog Mexicali aboard.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Huang testimony called a &#x27;gold mine&#x27; for Nvidia lawsuits</title>
-      <link>https://www.techmeme.com/261205/p13#a261205p13</link>
-      <guid isPermaLink="false">30f6800f-7141-4317-8040-c11f2f55f5e5</guid>
-      <pubDate>Sat, 05 Dec 2026 23:02:59 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Jensen Huang acknowledged at the December 3 Senate Banking Committee hearing that Nvidia&#x27;s high-powered AI chips have been smuggled to China. Lawyers suing Nvidia say that testimony is a boon for investor lawsuits already pending alongside derivative complaints targeting Nvidia officers and directors.</description>
-      <content:encoded><![CDATA[<p>Jensen Huang acknowledged at the December 3 Senate Banking Committee hearing that Nvidia&#x27;s high-powered AI chips have been smuggled to China. Lawyers suing Nvidia say that testimony is a boon for <a href="https://www.techmeme.com/261205/p13#a261205p13">investor lawsuits</a> already pending alongside derivative complaints targeting Nvidia officers and directors.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Hyperscaler bond issuance set to fall in 2027</title>
-      <link>https://www.techmeme.com/261205/p15#a261205p15</link>
-      <guid isPermaLink="false">7c477bd3-6825-4872-bdac-39c869c1e3a6</guid>
-      <pubDate>Sat, 05 Dec 2026 23:02:46 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Citigroup expects dollar bond issuance by hyperscalers to fall more than 10% in 2027. Across currencies, Barclays sees supply dropping as much as 12.3%.</description>
-      <content:encoded><![CDATA[<p>Citigroup expects dollar bond issuance by hyperscalers to <a href="https://www.techmeme.com/261205/p15#a261205p15">fall more than 10% in 2027</a>. Across currencies, Barclays sees supply dropping as much as 12.3%.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
