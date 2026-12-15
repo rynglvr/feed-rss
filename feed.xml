@@ -5,8 +5,83 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 23:59:46 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:00:11 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Five clear the morning bar</title>
+      <link>https://www.thegamer.com/magic-the-gathering-seal-the-deal-commander-deck-guide/</link>
+      <guid isPermaLink="false">fe5e836f-b056-4990-a4c7-c50ea75921de</guid>
+      <pubDate>Tue, 15 Dec 2026 15:28:55 GMT</pubDate>
+      <category>Daily digest</category>
+      <description>- Leaked Nauctis precon pays you to hurt everyone: the full breakdown of &#x27;Seal the Deal&#x27; is leaked and unconfirmed with no comment from Wizards of the Coast, and Gallorte, Hard Bargainer grows each turn, deals damage to each opponent equal to his +1/+1 counters, and hands every player that many Treasure tokens, with reprints alone running about $150 in a roughly $50 deck; why it matters: group…</description>
+      <content:encoded><![CDATA[<ul><li>- <em>Leaked Nauctis precon pays you to hurt everyone:</em> the <a href="https://www.thegamer.com/magic-the-gathering-seal-the-deal-commander-deck-guide/">full breakdown of &#x27;Seal the Deal&#x27;</a> is leaked and unconfirmed with no comment from Wizards of the Coast, and Gallorte, Hard Bargainer grows each turn, deals damage to each opponent equal to his +1/+1 counters, and hands every player that many Treasure tokens, with reprints alone running about $150 in a roughly $50 deck; why it matters: group hug with teeth, and the reprint value makes it the one Commander leak worth pricing before anything is official</li><li>- <em>Osgood Perkins&#x27; next horror gets its teaser today:</em> <a href="https://bloody-disgusting.com/movie/3978437/the-young-people-poster-brings-2027-release-date-ahead-of-teaser-tomorrow/">the poster for &#x27;The Young People&#x27;</a> landed Dec 14 ahead of today&#x27;s teaser, confirming an Aug 20, 2027 opening and a cast led by Nicole Kidman and Tatiana Maslany, with no official logline and a Neon-shared script image mentioning &#x27;The Old Ones&#x27; fueling Lovecraftian speculation, labeled as such; why it matters: Perkins&#x27; fourth film with Neon, after &#x27;Longlegs&#x27; and &#x27;The Monkey&#x27;, is the strongest horror item in the window</li><li>- <em>&#x27;Dune: Part Three&#x27; is screening early today:</em> <a href="https://www.facebook.com/reel/2162944664584317/">Warner Bros&#x27; trailer post</a> landed Dec 14 as early-access screenings run Dec 14–15 ahead of the Dec 18 North American theatrical and IMAX release closing Denis Villeneuve&#x27;s trilogy, with Paul ruling the Imperium nearly two decades after taking the throne and Chalamet and Zendaya returning alongside Jason Momoa as Hayt and Robert Pattinson as Scytale; why it matters: the biggest sci-fi release of the season is watchable today, three days before general release</li><li>- <em>Jeezy hands a whole mixtape to Metro Boomin:</em> <a href="https://999xtc.iheart.com/content/2026-12-15-jeezy-announces-abominable-mixtape-produced-by-metro-boomin/">&#x27;Abominable&#x27;, executive-produced by Metro Boomin, arrives Friday, Dec 18</a>, announced Monday night after a week of blizzard teasers, following &#x27;Still Snowin&#x27;&#x27; with DJ Drama from over a year ago and landing the same day his Las Vegas residency opens; why it matters: a surprise major-producer drop announced inside the window and landing this week</li><li>- <em>Bell&#x27;s theorem drew a boundary:</em> <a href="https://medium.com/@kbxd376/bells-theorem-found-a-boundary-not-a-foundation-e56f13931e4e">William H Chang argues</a> that Bell violations refute only a combination of assumptions, separately carried properties, independent settings, and single outcomes, so deterministic Bohmian mechanics and nonlocal hidden variables both survive, and evidence equally expected under rival interpretations favors none of them; why it matters: a crisp Bayesian correction to every &#x27;the universe is not locally real&#x27; headline.</li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>AI is more than doubling output across mathematics — LessWrong</title>
+      <link>https://www.lesswrong.com/posts/ZgDLx9mekbiDcnsLX/ai-is-more-than-doubling-output-across-mathematics</link>
+      <guid isPermaLink="false">cbc248c0-43fc-49c1-afe9-f4e54addbe73</guid>
+      <pubDate>Tue, 15 Dec 2026 15:04:39 GMT</pubDate>
+      <category>AI and mathematics</category>
+      <description>A LessWrong analysis of arXiv preprints finds mathematics papers in September–November 2026 ran 2.7 times the same period in 2023. The increase came from previously active mathematicians, who posted about twice as many papers as in previous years.</description>
+      <content:encoded><![CDATA[<p>A <a href="https://www.lesswrong.com/posts/ZgDLx9mekbiDcnsLX/ai-is-more-than-doubling-output-across-mathematics">LessWrong analysis of arXiv preprints</a> finds mathematics papers in September–November 2026 ran 2.7 times the same period in 2023. The increase came from previously active mathematicians, who posted about twice as many papers as in previous years.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Flash Drive Brain — The Code</title>
+      <link>https://codenewsletter.ai/p/chatgpt-can-now-drive-your-mac</link>
+      <guid isPermaLink="false">e2873c77-2705-4ebe-bccd-55aa45439cc1</guid>
+      <pubDate>Tue, 15 Dec 2026 15:03:16 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/e2873c77-2705-4ebe-bccd-55aa45439cc1.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/e2873c77-2705-4ebe-bccd-55aa45439cc1.png"/>
+      <description>From The Code (Dec 15, 2026) Flash Drive Brain: A 16 GB USB stick boots a 9B AI model with no operating system. One engineer&#x27;s tiny assembly program runs it on a gaming GPU at 105 tokens per second (1.6M views).</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/e2873c77-2705-4ebe-bccd-55aa45439cc1.png" alt="Flash Drive Brain — The Code"/></p>
+<p>From <a href="https://codenewsletter.ai/p/chatgpt-can-now-drive-your-mac">The Code (Dec 15, 2026)</a> <a href="https://github.com/alesha-pro/llm.asm">Flash Drive Brain</a>: A 16 GB USB stick boots a 9B AI model with no operating system. One engineer&#x27;s tiny assembly program runs it on a gaming GPU at 105 tokens per second (1.6M views).</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The Best Aurora Photos of 2026 — kottke.org</title>
+      <link>https://kottke.org/26/12/the-best-aurora-photos-of-2026</link>
+      <guid isPermaLink="false">12f3a15c-17a3-4d18-b758-58203b437554</guid>
+      <pubDate>Tue, 15 Dec 2026 15:01:19 GMT</pubDate>
+      <category>Photography</category>
+      <description>kottke.org&#x27;s favorites from Capture the Atlas&#x27;s 2026 Northern Lights Photographer of the Year awards are Tom Rae&#x27;s Southern Lights panorama over Lake Tekapo, New Zealand, and Jim Tang&#x27;s red and purple pillars over Kansas. The full set gathers 25 photographs from a year when powerful geomagnetic storms pushed auroras far beyond the polar regions.</description>
+      <content:encoded><![CDATA[<p><a href="https://kottke.org/26/12/the-best-aurora-photos-of-2026">kottke.org&#x27;s favorites</a> from Capture the Atlas&#x27;s 2026 Northern Lights Photographer of the Year awards are Tom Rae&#x27;s Southern Lights panorama over Lake Tekapo, New Zealand, and Jim Tang&#x27;s red and purple pillars over Kansas. The full set gathers 25 photographs from a year when powerful geomagnetic storms pushed auroras far beyond the polar regions.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Irregular raises $200M at $1.5B valuation — Techmeme</title>
+      <link>https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html</link>
+      <guid isPermaLink="false">24ef8446-f2f0-4397-ab91-8d31d638f423</guid>
+      <pubDate>Tue, 15 Dec 2026 14:59:39 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/24ef8446-f2f0-4397-ab91-8d31d638f423.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/24ef8446-f2f0-4397-ab91-8d31d638f423.jpg"/>
+      <description>The Tel Aviv company plans to expand its roughly 60-person staff and upgrade its testing environments. CNBC links Irregular to rogue agent breaches disclosed by OpenAI, Anthropic and Meta, which the company attributed to a misconfiguration.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/24ef8446-f2f0-4397-ab91-8d31d638f423.jpg" alt="Irregular raises $200M at $1.5B valuation — Techmeme"/></p>
+<p>The Tel Aviv company plans to expand its roughly 60-person staff and upgrade its testing environments. CNBC links Irregular to <a href="https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html">rogue agent breaches</a> disclosed by OpenAI, Anthropic and Meta, which the company attributed to a misconfiguration.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>G20 draft calls AI “Super Intelligence” out of respect for US</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us</link>
+      <guid isPermaLink="false">fc8869c4-7cd5-4390-a5b7-da369d1b709b</guid>
+      <pubDate>Tue, 15 Dec 2026 14:59:16 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fc8869c4-7cd5-4390-a5b7-da369d1b709b.webp" type="image/webp" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fc8869c4-7cd5-4390-a5b7-da369d1b709b.webp"/>
+      <description>The footnote says the terminology was adopted “out of respect for the US presidency,” Alberto Nardelli reports for Bloomberg via Techmeme. Bloomberg calls that footnote the most notable part of the draft communique, where the wording itself became a point of diplomatic negotiation.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fc8869c4-7cd5-4390-a5b7-da369d1b709b.webp" alt="G20 draft calls AI “Super Intelligence” out of respect for US"/></p>
+<p>The footnote says the terminology was adopted “out of respect for the US presidency,” <a href="https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us">Alberto Nardelli reports for Bloomberg</a> via Techmeme. Bloomberg calls that footnote the most notable part of the draft communique, where the wording itself became a point of diplomatic negotiation.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Colorado shrew is first new U.S. land mammal in eight decades</title>
+      <link>https://www.colorado.edu/today/2026/12/14/cu-scientists-discover-first-new-land-mammal-us-eight-decades</link>
+      <guid isPermaLink="false">33b02174-65ab-47f2-a068-66f9ae178b9f</guid>
+      <pubDate>Tue, 15 Dec 2026 10:35:13 GMT</pubDate>
+      <category>Strange but true</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/33b02174-65ab-47f2-a068-66f9ae178b9f.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/33b02174-65ab-47f2-a068-66f9ae178b9f.jpg"/>
+      <description>The Miipʉvʉchi shrew lives only between 7,600 and 8,500 feet in Colorado&#x27;s San Juan Mountains. Nine is all anyone has found so far.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/33b02174-65ab-47f2-a068-66f9ae178b9f.jpg" alt="Colorado shrew is first new U.S. land mammal in eight decades"/></p>
+<p>The <a href="https://www.colorado.edu/today/2026/12/14/cu-scientists-discover-first-new-land-mammal-us-eight-decades">Miipʉvʉchi shrew</a> lives only between 7,600 and 8,500 feet in Colorado&#x27;s San Juan Mountains. Nine is all anyone has found so far.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Three clear the evening bar</title>
       <link>https://www.polygon.com/mtg-commander-griselbrand-unbanned-game-changers-rules/</link>
@@ -1317,69 +1392,6 @@
       <category>Tech news</category>
       <description>Satya Nadella argues that today&#x27;s models are already plenty capable for much everyday office work. The advantage now goes to firms that get the most economic value relative to cost by matching the right level of effort to each task.</description>
       <content:encoded><![CDATA[<p><a href="https://www.techmeme.com/261206/p13#a261206p13">Satya Nadella argues</a> that today&#x27;s models are already plenty capable for much everyday office work. The advantage now goes to firms that get the most economic value relative to cost by matching the right level of effort to each task.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>HKU physicists reveal magnetic fingerprints of hidden quantum matter</title>
-      <link>https://lead.hku.hk/en/article/2026/12/hku-physicists-reveal-magnetic-fingerprints-of-hidden-quantum-matter-new-findings-open-avenues-for-probing-an-elusive-quantum-state/</link>
-      <guid isPermaLink="false">fab3e22e-dbe5-4310-b3dd-3395fe201cae</guid>
-      <pubDate>Sun, 06 Dec 2026 22:35:18 GMT</pubDate>
-      <category>Quantum mechanics</category>
-      <description>HKU physicists predicted that a magnetic field could expose the hidden behaviour of a quantum spin liquid. Their simulations found a chiral flux phase whose magnetic signals give experimentalists specific patterns to hunt for.</description>
-      <content:encoded><![CDATA[<p><a href="https://lead.hku.hk/en/article/2026/12/hku-physicists-reveal-magnetic-fingerprints-of-hidden-quantum-matter-new-findings-open-avenues-for-probing-an-elusive-quantum-state/">HKU physicists</a> predicted that a magnetic field could expose the hidden behaviour of a quantum spin liquid. Their simulations found a chiral flux phase whose magnetic signals give experimentalists specific patterns to hunt for.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Banks sent hashed SSNs to Reddit and X before submit</title>
-      <link>https://www.ghacks.net/2026/12/06/eight-us-banks-sent-hashed-social-security-numbers-to-x-and-reddit-before-applicants-hit-submit/</link>
-      <guid isPermaLink="false">ec253d9d-a2fc-4283-a2a6-84b97558dc49</guid>
-      <pubDate>Sun, 06 Dec 2026 15:33:27 GMT</pubDate>
-      <category>Strange but true</category>
-      <description>Eight U.S. banks and credit unions sent hashed Social Security numbers to Reddit or X through ad trackers before applicants hit submit. Northwest Bank in Warren, Pennsylvania, was the one to remove the tracking code after researchers contacted it.</description>
-      <content:encoded><![CDATA[<p>Eight U.S. banks and credit unions <a href="https://www.ghacks.net/2026/12/06/eight-us-banks-sent-hashed-social-security-numbers-to-x-and-reddit-before-applicants-hit-submit/">sent hashed Social Security numbers to Reddit or X through ad trackers before applicants hit submit</a>. Northwest Bank in Warren, Pennsylvania, was the one to remove the tracking code after researchers contacted it.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>A CTO used Claude Code to steal his startup&#x27;s codebase</title>
-      <link>https://www.techmeme.com/261206/p6#a261206p6</link>
-      <guid isPermaLink="false">bfc9b8a1-a6dc-4ffb-98da-c5f607bb5914</guid>
-      <pubDate>Sun, 06 Dec 2026 15:05:03 GMT</pubDate>
-      <category>Tech news</category>
-      <description>On January 14, 2026, Float&#x27;s then-CTO Bjarne Christiansen asked Claude Code for an “ultimate backup solution” mirroring the startup&#x27;s GitHub repositories into his own account, with a kill-switch to erase traces, according to Bloomberg via Techmeme. The founders later found about 3 GB of his Claude Code transcripts on his laptop and had their own Claude agent analyse them.</description>
-      <content:encoded><![CDATA[<p>On January 14, 2026, Float&#x27;s then-CTO Bjarne Christiansen asked Claude Code for an “ultimate backup solution” mirroring the startup&#x27;s GitHub repositories into his own account, with a kill-switch to erase traces, <a href="https://www.techmeme.com/261206/p6#a261206p6">according to Bloomberg via Techmeme</a>. The founders later found about 3 GB of his Claude Code transcripts on his laptop and had their own Claude agent analyse them.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Economists face AI in their own profession</title>
-      <link>https://www.techmeme.com/261206/p4#a261206p4</link>
-      <guid isPermaLink="false">6cdb4c68-ad6e-452b-a7aa-ac83e5054558</guid>
-      <pubDate>Sun, 06 Dec 2026 15:04:19 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Jason Furman said that, if he were running the Council of Economic Advisers today, he would &#x27;somewhat regretfully and sadly&#x27; use current AI systems instead of hiring the roughly 20 economists it employed. Soft skills that technology cannot replicate may become more important in economics teaching than the data-analysis work AI can now do.</description>
-      <content:encoded><![CDATA[<p><a href="https://www.techmeme.com/261206/p4#a261206p4">Jason Furman said</a> that, if he were running the Council of Economic Advisers today, he would &#x27;somewhat regretfully and sadly&#x27; use current AI systems instead of hiring the roughly 20 economists it employed. Soft skills that technology cannot replicate may become more important in economics teaching than the data-analysis work AI can now do.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>How Could AI Kill All Humans? — Astral Codex Ten</title>
-      <link>https://www.astralcodexten.com/p/how-could-ai-kill-all-humans</link>
-      <guid isPermaLink="false">d7dd3bcd-9fb3-4944-9f29-620e4ddfb0fd</guid>
-      <pubDate>Sun, 06 Dec 2026 15:03:33 GMT</pubDate>
-      <category>Thought-provoking ideas</category>
-      <description>Scott Alexander argues the challenge is a trap: naming one specific way AI could kill everyone lets you imagine defeating that way. His main path is waiting until robots outnumber humans, when even a robot housekeeper with a mop can do it.</description>
-      <content:encoded><![CDATA[<p><a href="https://www.astralcodexten.com/p/how-could-ai-kill-all-humans">Scott Alexander argues the challenge is a trap</a>: naming one specific way AI could kill everyone lets you imagine defeating that way. His main path is waiting until robots outnumber humans, when even a robot housekeeper with a mop can do it.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>CIA director breaks silence on Alice Huang</title>
-      <link>https://www.techmeme.com/261206/p5#a261206p5</link>
-      <guid isPermaLink="false">5eb63ddd-30bf-4b86-bd11-55060e6bd7aa</guid>
-      <pubDate>Sun, 06 Dec 2026 15:00:34 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Ratcliffe said on Saturday at the Reagan National Defense Forum in Simi Valley, California, that the CIA identified national security concerns around Alice Huang and made sure policymakers were aware of them. He welcomed the public scrutiny of China&#x27;s efforts to obtain Nvidia&#x27;s advanced chips while the United States still had a lead over Beijing in the AI race.</description>
-      <content:encoded><![CDATA[<p><a href="https://www.techmeme.com/261206/p5#a261206p5">Ratcliffe said</a> on Saturday at the Reagan National Defense Forum in Simi Valley, California, that the CIA identified national security concerns around Alice Huang and made sure policymakers were aware of them. He welcomed the public scrutiny of China&#x27;s efforts to obtain Nvidia&#x27;s advanced chips while the United States still had a lead over Beijing in the AI race.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Meta says it removed 1.5M under-16 accounts in Australia</title>
-      <link>https://www.techmeme.com/261206/p3#a261206p3</link>
-      <guid isPermaLink="false">58b83d99-4e23-4dd5-b025-71da9ce78054</guid>
-      <pubDate>Sun, 06 Dec 2026 14:59:46 GMT</pubDate>
-      <category>Tech news</category>
-      <description>In a compliance report issued Sunday, Meta said it has removed 1,536,000 Facebook and Instagram accounts belonging to under-16s since December 4, 2025. Communications Minister Anika Wells welcomed the removals but said there are still far too many kids on social media.</description>
-      <content:encoded><![CDATA[<p>In a compliance report issued Sunday, <a href="https://www.techmeme.com/261206/p3#a261206p3">Meta said</a> it has removed 1,536,000 Facebook and Instagram accounts belonging to under-16s since December 4, 2025. Communications Minister Anika Wells welcomed the removals but said there are still far too many kids on social media.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
