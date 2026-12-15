@@ -5,8 +5,20 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Big Idea — the daily thought experiments, paradoxes, and named ideas from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 23:59:46 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:00:11 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/big-idea.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Big Idea: The Many-Worlds Interpretation — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Everett_many-worlds_interpretation</link>
+      <guid isPermaLink="false">37712e66-6af9-41bd-b157-c63b2f8402f7</guid>
+      <pubDate>Tue, 15 Dec 2026 15:02:43 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/37712e66-6af9-41bd-b157-c63b2f8402f7.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/37712e66-6af9-41bd-b157-c63b2f8402f7.png"/>
+      <description>Hugh Everett proposed in 1957 that the wavefunction never collapses, with Schrödinger evolution applying to observers too, so every quantum outcome branches into decohering, effectively non-interacting worlds and Schrödinger&#x27;s cat is alive in one branch and dead in another. The trade removes the mysterious collapse postulate at the price of an enormous, unobservable multiplicity of worlds and…</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/37712e66-6af9-41bd-b157-c63b2f8402f7.png" alt="Big Idea: The Many-Worlds Interpretation — Daily Learning"/></p>
+<p>Hugh Everett proposed in 1957 that the wavefunction <a href="https://en.wikipedia.org/wiki/Everett_many-worlds_interpretation">never collapses</a>, with Schrödinger evolution applying to observers too, so every quantum outcome branches into decohering, effectively non-interacting worlds and Schrödinger&#x27;s cat is alive in one branch and dead in another. The trade removes the mysterious collapse postulate at the price of an enormous, unobservable multiplicity of worlds and leaves probability puzzling when every outcome happens somewhere, so, with no simulator required, what makes this branch and this version of you the one being lived?</p>]]></content:encoded>
+    </item>
     <item>
       <title>Big Idea: The Lindy Effect — Daily Learning</title>
       <link>https://en.wikipedia.org/wiki/Lindy_effect</link>
