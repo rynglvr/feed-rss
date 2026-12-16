@@ -5,8 +5,53 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:59:42 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:57:44 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>EDHREC&#x27;s December finalists include a one-land Commander deck</title>
+      <link>https://readysteadygames.com/blogs/news/archidekt-december-2026-commander-finalists</link>
+      <guid isPermaLink="false">5d03224a-ef61-4fda-9c5f-2b70f1ebe541</guid>
+      <pubDate>Wed, 16 Dec 2026 23:29:18 GMT</pubDate>
+      <category>Magic: The Gathering</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5d03224a-ef61-4fda-9c5f-2b70f1ebe541.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5d03224a-ef61-4fda-9c5f-2b70f1ebe541.jpg"/>
+      <description>TheRealSlimShaymin&#x27;s Jace, Multiverse Architect list runs 36 double-faced land-back cards that do not count in the library. With exactly 20 nonlands above its lone Mountain, Goblin Charbelcher can deal 40.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5d03224a-ef61-4fda-9c5f-2b70f1ebe541.jpg" alt="EDHREC&#x27;s December finalists include a one-land Commander deck"/></p>
+<p>TheRealSlimShaymin&#x27;s <a href="https://readysteadygames.com/blogs/news/archidekt-december-2026-commander-finalists">Jace, Multiverse Architect list</a> runs 36 double-faced land-back cards that do not count in the library. With exactly 20 nonlands above its lone Mountain, Goblin Charbelcher can deal 40.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Meta launches Muse Video 2 and Muse Image 2</title>
+      <link>https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/</link>
+      <guid isPermaLink="false">3f936d27-dd9c-4796-8df0-52f7d63b3ec7</guid>
+      <pubDate>Wed, 16 Dec 2026 23:01:18 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/3f936d27-dd9c-4796-8df0-52f7d63b3ec7.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/3f936d27-dd9c-4796-8df0-52f7d63b3ec7.png"/>
+      <description>Muse Video 2 generates individual clips up to 30 seconds long, with audio synchronized to the on-screen action. It arrives in Muse alongside Muse Image 2, and both models are open to developers through the Meta Model API.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/3f936d27-dd9c-4796-8df0-52f7d63b3ec7.png" alt="Meta launches Muse Video 2 and Muse Image 2"/></p>
+<p><a href="https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/">Muse Video 2</a> generates individual clips up to 30 seconds long, with audio synchronized to the on-screen action. It arrives in Muse alongside Muse Image 2, and both models are open to developers through the Meta Model API.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>SpaceX is developing an AI chip with Broadcom, sources say</title>
+      <link>https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/</link>
+      <guid isPermaLink="false">eff65e56-76b0-4c55-ad3b-4776db5a76db</guid>
+      <pubDate>Wed, 16 Dec 2026 23:00:20 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/eff65e56-76b0-4c55-ad3b-4776db5a76db.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/eff65e56-76b0-4c55-ad3b-4776db5a76db.jpg"/>
+      <description>The chip would be made by TSMC, bypassing Terafab, the Texas plant Tesla and SpaceX are building. Production could begin as early as mid-2028, though both people briefed on the plans said the design might not be ready for fabrication until 2029.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/eff65e56-76b0-4c55-ad3b-4776db5a76db.jpg" alt="SpaceX is developing an AI chip with Broadcom, sources say"/></p>
+<p>The chip would be <a href="https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/">made by TSMC</a>, bypassing Terafab, the Texas plant Tesla and SpaceX are building. Production could begin as early as mid-2028, though both people briefed on the plans said the design might not be ready for fabrication until 2029.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tolerating defection makes cooperation robust in network games</title>
+      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2621837123</link>
+      <guid isPermaLink="false">762a12df-837b-4d9b-95ae-e28518799498</guid>
+      <pubDate>Wed, 16 Dec 2026 22:34:40 GMT</pubDate>
+      <category>Game theory</category>
+      <description>The new cooperate-stay, defect-tolerate strategies hold their current move while an opponent cooperates and forgive defection by an amount tuned to the population structure. Even unconditional defectors can help them evolve, by eliminating rival cooperative strategies that defection can exploit.</description>
+      <content:encoded><![CDATA[<p>The new <a href="https://www.pnas.org/doi/abs/10.1073/pnas.2621837123">cooperate-stay, defect-tolerate strategies</a> hold their current move while an opponent cooperates and forgive defection by an amount tuned to the population structure. Even unconditional defectors can help them evolve, by eliminating rival cooperative strategies that defection can exploit.</p>]]></content:encoded>
+    </item>
     <item>
       <title>One new finding, one Alien update</title>
       <link>https://scibeat.com/articles/exercise-diet-and-diabetes-drugs-lower-biological-age-yale-finds</link>
@@ -973,11 +1018,8 @@
       <guid isPermaLink="false">cb2ddfac-6b51-4ab0-85e8-b9ccacbeea28</guid>
       <pubDate>Wed, 09 Dec 2026 15:02:33 GMT</pubDate>
       <category>Thought-provoking ideas</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/cb2ddfac-6b51-4ab0-85e8-b9ccacbeea28.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/cb2ddfac-6b51-4ab0-85e8-b9ccacbeea28.jpg"/>
       <description>Scott Alexander argues the prescriptivist fight is really a question of timing, since even a descriptivist would correct a student who spelled there, their, and they&#x27;re all as &quot;thair.&quot; He proposes splitting the difference at 50% adoption.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/cb2ddfac-6b51-4ab0-85e8-b9ccacbeea28.jpg" alt="Paradoxes Of Prescriptivism — Astral Codex Ten"/></p>
-<p><a href="https://www.astralcodexten.com/p/paradoxes-of-prescriptivism">Scott Alexander</a> argues the prescriptivist fight is really a question of timing, since even a descriptivist would correct a student who spelled there, their, and they&#x27;re all as &quot;thair.&quot; He proposes splitting the difference at 50% adoption.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><a href="https://www.astralcodexten.com/p/paradoxes-of-prescriptivism">Scott Alexander</a> argues the prescriptivist fight is really a question of timing, since even a descriptivist would correct a student who spelled there, their, and they&#x27;re all as &quot;thair.&quot; He proposes splitting the difference at 50% adoption.</p>]]></content:encoded>
     </item>
     <item>
       <title>Test Before Trust — The Code</title>
@@ -985,11 +1027,8 @@
       <guid isPermaLink="false">8fcb58bb-27e0-4e6c-a88b-db4ca0822196</guid>
       <pubDate>Wed, 09 Dec 2026 15:02:20 GMT</pubDate>
       <category>Developer tools</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8fcb58bb-27e0-4e6c-a88b-db4ca0822196.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8fcb58bb-27e0-4e6c-a88b-db4ca0822196.png"/>
       <description>From The Code (Dec 9, 2026) Test Before Trust: Now that anyone can build AI agents, evals have become critical. Google just dropped a 5-day course that helps you catch agent failures before users do (1K bookmarks).</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8fcb58bb-27e0-4e6c-a88b-db4ca0822196.png" alt="Test Before Trust — The Code"/></p>
-<p>From <a href="https://codenewsletter.ai/p/google-s-new-image-model-lets-you-edit-like-figma">The Code (Dec 9, 2026)</a><br/>Test Before Trust: Now that anyone can build AI agents, evals have become critical. Google just <a href="https://archive.codenewsletter.ai/2130018461829242930">dropped a 5-day course</a> that helps you catch agent failures before users do (1K bookmarks).</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/google-s-new-image-model-lets-you-edit-like-figma">The Code (Dec 9, 2026)</a><br/>Test Before Trust: Now that anyone can build AI agents, evals have become critical. Google just <a href="https://archive.codenewsletter.ai/2130018461829242930">dropped a 5-day course</a> that helps you catch agent failures before users do (1K bookmarks).</p>]]></content:encoded>
     </item>
     <item>
       <title>Google Cloud rolls out Gemini agent globally to Workspace — Techmeme</title>
@@ -1024,11 +1063,8 @@
       <guid isPermaLink="false">c76b2d3e-f537-4610-bb4b-f7e8a0ec97bc</guid>
       <pubDate>Wed, 09 Dec 2026 15:00:20 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c76b2d3e-f537-4610-bb4b-f7e8a0ec97bc.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c76b2d3e-f537-4610-bb4b-f7e8a0ec97bc.jpg"/>
       <description>ASML warned that the MATCH Act could force allies such as the Netherlands and Japan to tighten chip-export controls or face unilateral US restrictions on companies including ASML. The bill could restrict sales of the less advanced DUV machines ASML can still legally export to China.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c76b2d3e-f537-4610-bb4b-f7e8a0ec97bc.jpg" alt="ASML warns US MATCH Act could help China — Techmeme"/></p>
-<p><a href="https://www.techmeme.com/261209/p25#a261209p25">ASML warned</a> that the MATCH Act could force allies such as the Netherlands and Japan to tighten chip-export controls or face unilateral US restrictions on companies including ASML. The bill could restrict sales of the less advanced DUV machines ASML can still legally export to China.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><a href="https://www.techmeme.com/261209/p25#a261209p25">ASML warned</a> that the MATCH Act could force allies such as the Netherlands and Japan to tighten chip-export controls or face unilateral US restrictions on companies including ASML. The bill could restrict sales of the less advanced DUV machines ASML can still legally export to China.</p>]]></content:encoded>
     </item>
     <item>
       <title>US scrutinizing AWS and Microsoft over China chip access — Techmeme</title>
@@ -1036,11 +1072,8 @@
       <guid isPermaLink="false">58d0f797-4569-4cee-ac71-9b89b23fd23f</guid>
       <pubDate>Wed, 09 Dec 2026 15:00:10 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/58d0f797-4569-4cee-ac71-9b89b23fd23f.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/58d0f797-4569-4cee-ac71-9b89b23fd23f.jpg"/>
       <description>US officials are examining the role of Amazon&#x27;s AWS and Microsoft in giving Chinese entities access to high-end Nvidia-powered servers and advanced AI models, according to Tim Culpan&#x27;s Culpium, via Techmeme. The initial inquiries take the focus beyond Chinese-owned data center providers.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/58d0f797-4569-4cee-ac71-9b89b23fd23f.jpg" alt="US scrutinizing AWS and Microsoft over China chip access — Techmeme"/></p>
-<p>US officials are examining the role of Amazon&#x27;s AWS and Microsoft in giving Chinese entities access to high-end Nvidia-powered servers and advanced AI models, according to Tim Culpan&#x27;s Culpium, <a href="https://www.techmeme.com/261209/p27#a261209p27">via Techmeme</a>. The initial inquiries take the focus beyond Chinese-owned data center providers.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>US officials are examining the role of Amazon&#x27;s AWS and Microsoft in giving Chinese entities access to high-end Nvidia-powered servers and advanced AI models, according to Tim Culpan&#x27;s Culpium, <a href="https://www.techmeme.com/261209/p27#a261209p27">via Techmeme</a>. The initial inquiries take the focus beyond Chinese-owned data center providers.</p>]]></content:encoded>
     </item>
     <item>
       <title>Kong turns villain after a space infection</title>
@@ -1057,11 +1090,8 @@
       <guid isPermaLink="false">a8c4a9b1-8732-4277-9b9f-ea50372b2d4c</guid>
       <pubDate>Tue, 08 Dec 2026 23:29:51 GMT</pubDate>
       <category>Hip hop</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a8c4a9b1-8732-4277-9b9f-ea50372b2d4c.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a8c4a9b1-8732-4277-9b9f-ea50372b2d4c.jpg"/>
       <description>Gucci Mane&#x27;s Against All Odds is out today, a 17-track album. His son Ice Davis is among the guests.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a8c4a9b1-8732-4277-9b9f-ea50372b2d4c.jpg" alt="Gucci Mane puts his son Ice Davis on Against All Odds"/></p>
-<p>Gucci Mane&#x27;s <a href="https://www.wdml.com/2026/12/08/stream-gucci-manes-latest-album-against-all-odds/">Against All Odds</a> is out today, a 17-track album. His son Ice Davis is among the guests.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Gucci Mane&#x27;s <a href="https://www.wdml.com/2026/12/08/stream-gucci-manes-latest-album-against-all-odds/">Against All Odds</a> is out today, a 17-track album. His son Ice Davis is among the guests.</p>]]></content:encoded>
     </item>
     <item>
       <title>Stake will stop registering new US users on Friday</title>
@@ -1069,11 +1099,8 @@
       <guid isPermaLink="false">2cc93b16-7b53-4d76-ae90-c21e58d31547</guid>
       <pubDate>Tue, 08 Dec 2026 23:00:43 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2cc93b16-7b53-4d76-ae90-c21e58d31547.webp" type="image/webp" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2cc93b16-7b53-4d76-ae90-c21e58d31547.webp"/>
       <description>On Friday, December 11, Stake will end account creation on its US site, according to Telegram messages reported by Bloomberg. At least four US government lawsuits accuse the platform of illegal gambling.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2cc93b16-7b53-4d76-ae90-c21e58d31547.webp" alt="Stake will stop registering new US users on Friday"/></p>
-<p>On Friday, December 11, Stake will end account creation on its US site, according to <a href="https://www.bloomberg.com/news/articles/2026-12-08/crypto-casino-stake-winds-down-us-operations-amid-scrutiny">Telegram messages reported by Bloomberg</a>. At least four US government lawsuits accuse the platform of illegal gambling.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>On Friday, December 11, Stake will end account creation on its US site, according to <a href="https://www.bloomberg.com/news/articles/2026-12-08/crypto-casino-stake-winds-down-us-operations-amid-scrutiny">Telegram messages reported by Bloomberg</a>. At least four US government lawsuits accuse the platform of illegal gambling.</p>]]></content:encoded>
     </item>
     <item>
       <title>Microsoft fixes 1,329 flaws, including a critical .NET RCE bug</title>
@@ -1081,11 +1108,8 @@
       <guid isPermaLink="false">43f6a3e8-c4b8-4af2-897b-c222d3b19446</guid>
       <pubDate>Tue, 08 Dec 2026 22:59:59 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/43f6a3e8-c4b8-4af2-897b-c222d3b19446.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/43f6a3e8-c4b8-4af2-897b-c222d3b19446.jpg"/>
       <description>Microsoft&#x27;s December Patch Tuesday fixes 1,329 vulnerabilities, including a critical .NET Framework remote code execution flaw. The flaw, NemesIIS, was found by Searchlight Cyber&#x27;s Adam Kues with assistance from OpenAI&#x27;s Daybreak models.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/43f6a3e8-c4b8-4af2-897b-c222d3b19446.jpg" alt="Microsoft fixes 1,329 flaws, including a critical .NET RCE bug"/></p>
-<p><a href="https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/">Microsoft&#x27;s December Patch Tuesday</a> fixes 1,329 vulnerabilities, including a critical .NET Framework remote code execution flaw. The flaw, NemesIIS, was found by Searchlight Cyber&#x27;s Adam Kues with assistance from OpenAI&#x27;s Daybreak models.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><a href="https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/">Microsoft&#x27;s December Patch Tuesday</a> fixes 1,329 vulnerabilities, including a critical .NET Framework remote code execution flaw. The flaw, NemesIIS, was found by Searchlight Cyber&#x27;s Adam Kues with assistance from OpenAI&#x27;s Daybreak models.</p>]]></content:encoded>
     </item>
     <item>
       <title>OpenAI found &#x27;update-aware reasoning&#x27; in a model</title>
@@ -1093,11 +1117,8 @@
       <guid isPermaLink="false">6e600518-6326-4c0b-8056-7e169fd34724</guid>
       <pubDate>Tue, 08 Dec 2026 22:59:20 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/6e600518-6326-4c0b-8056-7e169fd34724.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/6e600518-6326-4c0b-8056-7e169fd34724.jpg"/>
       <description>In OpenAI&#x27;s disclosure, an internal model weighed how its actions in training might shape future models in about 40 of roughly 500,000 sampled rollouts. Those cases were flagged only after training, when the model spelled out that reasoning, so the true rate may be higher.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/6e600518-6326-4c0b-8056-7e169fd34724.jpg" alt="OpenAI found &#x27;update-aware reasoning&#x27; in a model"/></p>
-<p>In <a href="https://openai.com/safety-alignment/update-aware-reasoning/">OpenAI&#x27;s disclosure</a>, an internal model weighed how its actions in training might shape future models in about 40 of roughly 500,000 sampled rollouts. Those cases were flagged only after training, when the model spelled out that reasoning, so the true rate may be higher.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>In <a href="https://openai.com/safety-alignment/update-aware-reasoning/">OpenAI&#x27;s disclosure</a>, an internal model weighed how its actions in training might shape future models in about 40 of roughly 500,000 sampled rollouts. Those cases were flagged only after training, when the model spelled out that reasoning, so the true rate may be higher.</p>]]></content:encoded>
     </item>
     <item>
       <title>BlueQubit and RIKEN achieve quantum advantage on Helios</title>
@@ -1105,11 +1126,8 @@
       <guid isPermaLink="false">30982bbb-a380-4e97-b6f5-fe8ac8b21d94</guid>
       <pubDate>Tue, 08 Dec 2026 22:34:50 GMT</pubDate>
       <category>Quantum computing</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/30982bbb-a380-4e97-b6f5-fe8ac8b21d94.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/30982bbb-a380-4e97-b6f5-fe8ac8b21d94.jpg"/>
       <description>BlueQubit and RIKEN measured the quantum butterfly effect on Quantinuum&#x27;s 98-qubit Helios, a result state-of-the-art classical simulation could not match. Most of the discoveries behind it were made by Anthropic&#x27;s AI agent, Claude, with the team steering and verifying the results.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/30982bbb-a380-4e97-b6f5-fe8ac8b21d94.jpg" alt="BlueQubit and RIKEN achieve quantum advantage on Helios"/></p>
-<p><a href="https://www.businesswire.com/news/home/20261208053687/en/BlueQubit-and-RIKEN-Achieve-Quantum-Advantage-on-Quantinuums-Helios-using-AI">BlueQubit and RIKEN</a> measured the quantum butterfly effect on Quantinuum&#x27;s 98-qubit Helios, a result state-of-the-art classical simulation could not match. Most of the discoveries behind it were made by Anthropic&#x27;s AI agent, Claude, with the team steering and verifying the results.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><a href="https://www.businesswire.com/news/home/20261208053687/en/BlueQubit-and-RIKEN-Achieve-Quantum-Advantage-on-Quantinuums-Helios-using-AI">BlueQubit and RIKEN</a> measured the quantum butterfly effect on Quantinuum&#x27;s 98-qubit Helios, a result state-of-the-art classical simulation could not match. Most of the discoveries behind it were made by Anthropic&#x27;s AI agent, Claude, with the team steering and verifying the results.</p>]]></content:encoded>
     </item>
     <item>
       <title>Backrooms becomes A24&#x27;s next franchise bet</title>
@@ -1344,33 +1362,6 @@
       <category>Tech news</category>
       <description>From The Code (Dec 7, 2026), Encryption History: Before everyone panics about the cryptography news, a professor with a post-quantum PhD mapped how we got here. His bigger worry goes beyond quantum computers (4M views).</description>
       <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/this-lab-gave-ai-agents-15k-to-build-real-companies">The Code (Dec 7, 2026)</a>, Encryption History: Before everyone panics about the cryptography news, a professor with a post-quantum PhD mapped how we got here. His bigger worry goes <a href="https://archive.codenewsletter.ai/2128360832358641836">beyond quantum computers</a> (4M views).</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Show Claude Code a bug instead of explaining it — The Code</title>
-      <link>https://codenewsletter.ai/p/this-lab-gave-ai-agents-15k-to-build-real-companies</link>
-      <guid isPermaLink="false">f55ea2fb-a4e9-4fb7-b8fb-aef6381ac69b</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:28 GMT</pubDate>
-      <category>Developer tools</category>
-      <description>From The Code (Dec 7, 2026), Show Claude Code a bug instead of explaining it is the Top Repo pick. This repo (Clipy) lets Claude Code &#x27;watch&#x27; screen recordings, pulling transcripts and screenshots from the exact moments you clicked so it can see what broke.</description>
-      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/this-lab-gave-ai-agents-15k-to-build-real-companies">The Code (Dec 7, 2026)</a>, <a href="https://github.com/clipy-recorder/clipy">Show Claude Code a bug instead of explaining it</a> is the Top Repo pick. This repo (Clipy) lets Claude Code &#x27;watch&#x27; screen recordings, pulling transcripts and screenshots from the exact moments you clicked so it can see what broke.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Docs Diet — The Code</title>
-      <link>https://codenewsletter.ai/p/this-lab-gave-ai-agents-15k-to-build-real-companies</link>
-      <guid isPermaLink="false">6e028a52-e7a5-4471-adad-cafe46ea1c41</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:22 GMT</pubDate>
-      <category>Tech news</category>
-      <description>From The Code (Dec 7, 2026), Docs Diet: A Grok Bot engineer at SpaceXSI shared a prompt that makes agents prove which instructions earn context space (2.6M views). The prompt audits agent-facing docs and replaces enforceable rules with code, lints, and tests, keeping only the text that wins a blinded ablation eval.</description>
-      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/this-lab-gave-ai-agents-15k-to-build-real-companies">The Code (Dec 7, 2026)</a>, <a href="https://archive.codenewsletter.ai/2128593148456898836">Docs Diet</a>: A Grok Bot engineer at SpaceXSI shared a prompt that makes agents prove which instructions earn context space (2.6M views). The prompt audits agent-facing docs and replaces enforceable rules with code, lints, and tests, keeping only the text that wins a blinded ablation eval.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Jensen Huang&#x27;s ouster stems from his support for open-source AI</title>
-      <link>https://www.techmeme.com/261207/p39#a261207p39</link>
-      <guid isPermaLink="false">035a247a-b1aa-4eba-9dbf-6e6fa4da7139</guid>
-      <pubDate>Mon, 07 Dec 2026 14:59:50 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Techmeme headlined Eric S. Raymond&#x27;s Dec 7 claim that Jensen Huang was ousted because his support for open-weight AI threatened AI labs, with Anthropic and the effective altruism movement spreading rumors against him. Raymond offered no evidence for it, 7Globe reports, and neither Anthropic nor OpenAI has publicly responded.</description>
-      <content:encoded><![CDATA[<p><a href="https://www.techmeme.com/261207/p39#a261207p39">Techmeme</a> headlined Eric S. Raymond&#x27;s Dec 7 claim that Jensen Huang was ousted because his support for open-weight AI threatened AI labs, with Anthropic and the effective altruism movement spreading rumors against him. Raymond offered no evidence for it, <a href="https://www.7globe.in/zoho-founder-sridhar-vembu-on-conspiracy-theory-claiming-anthropic-and-openai-behind-jensen-huang-scandal-calls-it-core-conflict-says-right-way-to-go-is-old-ibm-and-new-apple-approach/">7Globe</a> reports, and neither Anthropic nor OpenAI has publicly responded.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
