@@ -5,8 +5,20 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Big Idea — the daily thought experiments, paradoxes, and named ideas from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:57:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:59:33 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/big-idea.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Big Idea: The Two Envelopes Paradox — Daily Learning</title>
+      <link>https://kenji.blog/en/p/two-envelopes-paradox/</link>
+      <guid isPermaLink="false">76a1e94c-8a2a-4d00-acbb-bdd71bef1633</guid>
+      <pubDate>Thu, 17 Dec 2026 15:11:10 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/76a1e94c-8a2a-4d00-acbb-bdd71bef1633.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/76a1e94c-8a2a-4d00-acbb-bdd71bef1633.jpg"/>
+      <description>You pick one of two envelopes, one holding twice as much as the other, find $100 inside, and reason that the other is equally likely to hold $50 or $200, for an expected value of $125, so switching always seems profitable, even though the same logic would send you back after switching, forever. The flaw hides in that 50/50 assumption, because without a prior distribution over how the amounts were…</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/76a1e94c-8a2a-4d00-acbb-bdd71bef1633.jpg" alt="Big Idea: The Two Envelopes Paradox — Daily Learning"/></p>
+<p>You pick one of two envelopes, one holding twice as much as the other, find $100 inside, and reason that the other is equally likely to hold $50 or $200, for an expected value of $125, so switching always seems profitable, even though the same logic would send you back after switching, forever. The flaw hides in that 50/50 assumption, because without a <a href="https://kenji.blog/en/p/two-envelopes-paradox/">prior distribution</a> over how the amounts were chosen, seeing $100 does not make $50 and $200 equally likely, which leaves a useful question: how much of a decision is the visible math, and how much is the unstated prior you smuggled in?</p>]]></content:encoded>
+    </item>
     <item>
       <title>Big Idea: The Elitzur–Vaidman Bomb Tester — Daily Learning</title>
       <link>https://ar5iv.labs.arxiv.org/html/hep-th/9305002</link>
