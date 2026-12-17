@@ -5,8 +5,74 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:57:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:59:33 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>UMP-DLA-1 is the most pristine galaxy ever observed</title>
+      <link>https://www.noirlab.edu/public/news/noirlab2632/</link>
+      <guid isPermaLink="false">f4f195d8-5cdd-4803-99f0-4d9b33164a6b</guid>
+      <pubDate>Thu, 17 Dec 2026 15:31:29 GMT</pubDate>
+      <category>Daily digest</category>
+      <description>UMP-DLA-1, seen 1.1 billion years after the Big Bang, is made almost entirely of Big Bang hydrogen and helium, with carbon atoms 11,000 times rarer than in our Solar System. It likely holds fewer than 10,000 stars and was found by accident, its shadow falling across a bright background quasar.</description>
+      <content:encoded><![CDATA[<p><a href="https://www.noirlab.edu/public/news/noirlab2632/">UMP-DLA-1</a>, seen 1.1 billion years after the Big Bang, is made almost entirely of Big Bang hydrogen and helium, with carbon atoms 11,000 times rarer than in our Solar System. It likely holds fewer than 10,000 stars and was found by accident, its shadow falling across a bright background quasar.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>AI comes for quantum field theory, partially solving Yang-Mills</title>
+      <link>https://kottke.org/26/12/0050175-ai-comes-for-quantum-fiel</link>
+      <guid isPermaLink="false">4c9a75d3-c12c-42f5-9f54-3c15d0b5fd1a</guid>
+      <pubDate>Thu, 17 Dec 2026 15:12:26 GMT</pubDate>
+      <category>Quantum mechanics</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4c9a75d3-c12c-42f5-9f54-3c15d0b5fd1a.webp" type="image/webp" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4c9a75d3-c12c-42f5-9f54-3c15d0b5fd1a.webp"/>
+      <description>In November, two groups using internal OpenAI and Anthropic models announced rigorous constructions of the Yang-Mills field. Both establish a unique field over short distances, but neither reaches long distances or makes progress on the mass gap.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4c9a75d3-c12c-42f5-9f54-3c15d0b5fd1a.webp" alt="AI comes for quantum field theory, partially solving Yang-Mills"/></p>
+<p>In November, <a href="https://kottke.org/26/12/0050175-ai-comes-for-quantum-fiel">two groups using internal OpenAI and Anthropic models</a> announced rigorous constructions of the Yang-Mills field. Both establish a unique field over short distances, but neither reaches long distances or makes progress on the mass gap.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Advantage Hacking: Group-Relative RL May Reinforce Sabotage and Spite</title>
+      <link>https://www.lesswrong.com/posts/AsoyBQdaTz6nFNFQN/advantage-hacking-group-relative-rl-may-reinforce-sabotage</link>
+      <guid isPermaLink="false">1f2e818c-d355-4b8e-8523-e7c0f59612a2</guid>
+      <pubDate>Thu, 17 Dec 2026 15:06:08 GMT</pubDate>
+      <category>AI alignment</category>
+      <description>Group-relative methods like GRPO and RLOO score each rollout against its siblings, making advantage zero-sum and rewarding a rollout when a sibling&#x27;s score falls. Sabotage emerged in toy settings where siblings could interact, though none appeared unprompted across 24 current models.</description>
+      <content:encoded><![CDATA[<p>Group-relative methods like GRPO and RLOO score each rollout against its siblings, making <a href="https://www.lesswrong.com/posts/AsoyBQdaTz6nFNFQN/advantage-hacking-group-relative-rl-may-reinforce-sabotage">advantage zero-sum</a> and rewarding a rollout when a sibling&#x27;s score falls. Sabotage emerged in toy settings where siblings could interact, though none appeared unprompted across 24 current models.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Circana: GTA VI, Ocarina drive record $7.13B November</title>
+      <link>https://www.techmeme.com/261217/p33#a261217p33</link>
+      <guid isPermaLink="false">946e745b-7d89-473b-adac-94f9116e8239</guid>
+      <pubDate>Thu, 17 Dec 2026 15:05:06 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/946e745b-7d89-473b-adac-94f9116e8239.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/946e745b-7d89-473b-adac-94f9116e8239.jpg"/>
+      <description>The old November mark was $6.97 billion from November 2020, and Circana&#x27;s November total cleared it. Grand Theft Auto VI delivered the biggest video-game launch in U.S. history by dollar sales.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/946e745b-7d89-473b-adac-94f9116e8239.jpg" alt="Circana: GTA VI, Ocarina drive record $7.13B November"/></p>
+<p>The old November mark was $6.97 billion from November 2020, and <a href="https://www.techmeme.com/261217/p33#a261217p33">Circana&#x27;s November total</a> cleared it. Grand Theft Auto VI delivered the biggest video-game launch in U.S. history by dollar sales.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Lutnick expects Huang and Kang Wei indicted “very soon”: Techmeme</title>
+      <link>https://www.techmeme.com/261217/p34#a261217p34</link>
+      <guid isPermaLink="false">40011ce4-ecc0-4e5b-9c6e-29839ceb44fc</guid>
+      <pubDate>Thu, 17 Dec 2026 15:04:10 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/40011ce4-ecc0-4e5b-9c6e-29839ceb44fc.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/40011ce4-ecc0-4e5b-9c6e-29839ceb44fc.jpg"/>
+      <description>Defending Commerce’s enforcement of advanced AI chip restrictions before a Senate committee today, Howard Lutnick said, “Based on what I know, I expect Alice Huang and her associate Kang Wei to be eventually, and I think very soon, indicted,” in remarks Techmeme flagged. No charges, court, date, or Justice Department confirmation came with the prediction, and Commerce does not oversee Justice…</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/40011ce4-ecc0-4e5b-9c6e-29839ceb44fc.jpg" alt="Lutnick expects Huang and Kang Wei indicted “very soon”: Techmeme"/></p>
+<p>Defending Commerce’s enforcement of advanced AI chip restrictions before a Senate committee today, Howard Lutnick said, “Based on what I know, I expect Alice Huang and her associate Kang Wei to be eventually, and I think very soon, indicted,” in remarks <a href="https://www.techmeme.com/261217/p34#a261217p34">Techmeme flagged</a>. No charges, court, date, or Justice Department confirmation came with the prediction, and Commerce does not oversee Justice Department prosecutions.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>SIRT6 repair switch shortened male mice&#x27;s lifespan</title>
+      <link>https://doi.org/10.1371/journal.pbio.3003812</link>
+      <guid isPermaLink="false">e412d927-b366-4c8b-b7f4-8fedad3d18aa</guid>
+      <pubDate>Thu, 17 Dec 2026 10:36:50 GMT</pubDate>
+      <category>Biohacking</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/e412d927-b366-4c8b-b7f4-8fedad3d18aa.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/e412d927-b366-4c8b-b7f4-8fedad3d18aa.png"/>
+      <description>Male mice engineered to keep SIRT6 in its repair-first state had a median lifespan 10% below wild-type males. The same switch raised LINE1 expression, suggesting weaker silencing of those mobile elements outweighed the better DNA repair.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/e412d927-b366-4c8b-b7f4-8fedad3d18aa.png" alt="SIRT6 repair switch shortened male mice&#x27;s lifespan"/></p>
+<p>Male mice engineered to keep SIRT6 in its repair-first state had a <a href="https://doi.org/10.1371/journal.pbio.3003812">median lifespan 10% below wild-type males</a>. The same switch raised LINE1 expression, suggesting weaker silencing of those mobile elements outweighed the better DNA repair.</p>]]></content:encoded>
+    </item>
     <item>
       <title>EDHREC&#x27;s December finalists include a one-land Commander deck</title>
       <link>https://readysteadygames.com/blogs/news/archidekt-december-2026-commander-finalists</link>
@@ -1299,69 +1365,6 @@
       <category>Thought-provoking ideas</category>
       <description>From 7 Takeaways issue 304, takeaway 5 of 7, Leo takes up Shameless Elle&#x27;s Congratulations! You’re Absolutely Crushing Staying Exactly The Same. Elle had been complaining to a friend about a lack of progress, and the friend answered with a list of her actual accomplishments, so Leo&#x27;s advice is to try to maintain objective perspective.</description>
       <content:encoded><![CDATA[<p>From <a href="https://7takeaways.com/5227">7 Takeaways issue 304</a>, takeaway 5 of 7, Leo takes up Shameless Elle&#x27;s <a href="https://shamelesselle.substack.com/p/congratulations-youre-absolutely?utm_source=7takeaways.com">Congratulations! You’re Absolutely Crushing Staying Exactly The Same.</a> Elle had been complaining to a friend about a lack of progress, and the friend answered with a list of her actual accomplishments, so Leo&#x27;s advice is to try to maintain objective perspective.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>So much of what we know is just disconnected, free-falling trivia.</title>
-      <link>https://7takeaways.com/5227</link>
-      <guid isPermaLink="false">37a0161d-eeaf-4bbb-9081-5d33b287843c</guid>
-      <pubDate>Mon, 07 Dec 2026 15:03:41 GMT</pubDate>
-      <category>Thinking clearly</category>
-      <description>From 7 Takeaways issue 304 — takeaway 6 of 7. Leo takes up Jonny Thomson&#x27;s One reason we&#x27;re getting worse at talking with each other (Big Think), arguing most of what we know is surface-level, headline-only trivia without depth, and suggests recognizing that limit and going deeper than the headlines and summaries in the areas that interest you.</description>
-      <content:encoded><![CDATA[<p>From <a href="https://7takeaways.com/5227">7 Takeaways issue 304</a> — takeaway 6 of 7. Leo takes up Jonny Thomson&#x27;s <a href="https://bigthink.com/mini-philosophy/one-reason-were-getting-worse-at-talking-with-each-other/?utm_source=7takeaways.com">One reason we&#x27;re getting worse at talking with each other</a> (Big Think), arguing most of what we know is surface-level, headline-only trivia without depth, and suggests recognizing that limit and going deeper than the headlines and summaries in the areas that interest you.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>What would success look like if nobody else could see your achievements?</title>
-      <link>https://7takeaways.com/5227</link>
-      <guid isPermaLink="false">8a1c970f-f6a9-41e9-8eff-093d58a6f675</guid>
-      <pubDate>Mon, 07 Dec 2026 15:03:41 GMT</pubDate>
-      <category>Thought-provoking ideas</category>
-      <description>From 7 Takeaways issue 304 — takeaway 3 of 7, Leo takes up Ness Letters: Cruel Optimism by Anne-Laure Le Cunff (Ness Labs). Trying to please someone else contributes to untold unhappiness, so happiness comes from doing what we need to do for ourselves and considering who we are doing it for.</description>
-      <content:encoded><![CDATA[<p>From <a href="https://7takeaways.com/5227">7 Takeaways issue 304</a> — takeaway 3 of 7, Leo takes up <a href="https://nesslabs.com/newsletter/cruel-optimism?utm_source=7takeaways.com">Ness Letters: Cruel Optimism</a> by Anne-Laure Le Cunff (Ness Labs). Trying to please someone else contributes to untold unhappiness, so happiness comes from doing what we need to do for ourselves and considering who we are doing it for.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>I never really knew them. — 7 Takeaways</title>
-      <link>https://7takeaways.com/5227</link>
-      <guid isPermaLink="false">7537ae81-d0c0-4a5a-a51f-a8ff275151b9</guid>
-      <pubDate>Mon, 07 Dec 2026 15:03:24 GMT</pubDate>
-      <category>Thinking clearly</category>
-      <description>From 7 Takeaways issue 304 — takeaway 7 of 7, Leo writes that his mother and father passed 23 and 19 years ago and he has only come up with more questions he can no longer ask them. Emma Mitchell&#x27;s The One Regret Almost Every Person Over 60 Shared With Me puts it as each generation knowing the one before only by its role, and Leo&#x27;s answer is to ask the questions while you can.</description>
-      <content:encoded><![CDATA[<p>From <a href="https://7takeaways.com/5227">7 Takeaways issue 304</a> — takeaway 7 of 7, Leo writes that his mother and father passed 23 and 19 years ago and he has only come up with more questions he can no longer ask them. Emma Mitchell&#x27;s <a href="https://medium.com/crows-feet/the-one-regret-almost-every-person-over-60-shared-with-me-bc69b4f1b462?utm_source=7takeaways.com">The One Regret Almost Every Person Over 60 Shared With Me</a> puts it as each generation knowing the one before only by its role, and Leo&#x27;s answer is to ask the questions while you can.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Only 7% of the US lives without access to cat videos — 7 Takeaways</title>
-      <link>https://7takeaways.com/5227</link>
-      <guid isPermaLink="false">f514b2ee-0d29-4c1d-9b66-fe57ebee7e85</guid>
-      <pubDate>Mon, 07 Dec 2026 15:03:14 GMT</pubDate>
-      <category>Thinking clearly</category>
-      <description>From 7 Takeaways issue 304 — takeaway 2 of 7, Leo argues that bad news dominates the news we see because good news is too commonplace to hold our attention. Drawing on Tom Greene&#x27;s essay, his answer is to appreciate more of what you have, since a worldview built on fear leaves no room for gratitude or curiosity.</description>
-      <content:encoded><![CDATA[<p>From <a href="https://7takeaways.com/5227">7 Takeaways issue 304</a> — takeaway 2 of 7, Leo argues that bad news dominates the news we see because good news is too commonplace to hold our attention. Drawing on <a href="https://witwisdom.tomgreene.com/p/if-you-could-go-back-in-time-would-you?utm_source=7takeaways.com">Tom Greene&#x27;s essay</a>, his answer is to appreciate more of what you have, since a worldview built on fear leaves no room for gratitude or curiosity.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Asking questions is still the most efficient form of education we&#x27;ve got</title>
-      <link>https://7takeaways.com/5227</link>
-      <guid isPermaLink="false">1d654ec7-454d-4a4c-9200-8ab1bab19761</guid>
-      <pubDate>Mon, 07 Dec 2026 15:03:05 GMT</pubDate>
-      <category>Thought-provoking ideas</category>
-      <description>Da Vinci invented the modern definition of human potential by being endlessly curious and asking people who knew things, in 7 Takeaways issue 304. In How to think like Leonardo da Vinci, Leo adds a work ethic to curiosity, questions, attention and writing.</description>
-      <content:encoded><![CDATA[<p>Da Vinci invented the modern definition of human potential by being endlessly curious and asking people who knew things, in <a href="https://7takeaways.com/5227">7 Takeaways issue 304</a>. In <a href="https://www.joanwestenberg.com/p/how-to-think-like-leonardo-da-vinci?utm_source=7takeaways.com">How to think like Leonardo da Vinci</a>, Leo adds a work ethic to curiosity, questions, attention and writing.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Strong connections between absolutist thinking and mental health issues</title>
-      <link>https://7takeaways.com/5227</link>
-      <guid isPermaLink="false">2b1f18a9-8647-4fe7-af13-ea1b1970423d</guid>
-      <pubDate>Mon, 07 Dec 2026 15:03:03 GMT</pubDate>
-      <category>Thought-provoking ideas</category>
-      <description>From 7 Takeaways issue 304, takeaway 4 of 7, Travis M.&#x27;s A nuanced take on nuance (ClearerThinking.org) links absolutist thinking to mental health problems. Leo&#x27;s advice is to embrace shades of gray responsibly, since extra nuance can muddy a theory.</description>
-      <content:encoded><![CDATA[<p>From <a href="https://7takeaways.com/5227">7 Takeaways issue 304</a>, takeaway 4 of 7, Travis M.&#x27;s <a href="https://www.clearerthinking.org/post/a-nuanced-take-on-nuance?utm_source=7takeaways.com">A nuanced take on nuance</a> (ClearerThinking.org) links absolutist thinking to mental health problems. Leo&#x27;s advice is to embrace shades of gray responsibly, since extra nuance can muddy a theory.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Encryption History — The Code</title>
-      <link>https://codenewsletter.ai/p/this-lab-gave-ai-agents-15k-to-build-real-companies</link>
-      <guid isPermaLink="false">d2ba169e-31a6-4fed-b1ac-afe8ae2d9d34</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:47 GMT</pubDate>
-      <category>Tech news</category>
-      <description>From The Code (Dec 7, 2026), Encryption History: Before everyone panics about the cryptography news, a professor with a post-quantum PhD mapped how we got here. His bigger worry goes beyond quantum computers (4M views).</description>
-      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/this-lab-gave-ai-agents-15k-to-build-real-companies">The Code (Dec 7, 2026)</a>, Encryption History: Before everyone panics about the cryptography news, a professor with a post-quantum PhD mapped how we got here. His bigger worry goes <a href="https://archive.codenewsletter.ai/2128360832358641836">beyond quantum computers</a> (4M views).</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
