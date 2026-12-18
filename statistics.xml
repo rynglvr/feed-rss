@@ -5,8 +5,17 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 23:58:11 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:59:22 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Statistics: Expected Value of Information — Daily Learning</title>
+      <link>https://profscm.com/courses/business-analytics/ch4/</link>
+      <guid isPermaLink="false">fc4539c5-fc77-42a3-9a21-766e4d9c5fe4</guid>
+      <pubDate>Fri, 18 Dec 2026 15:01:37 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Before you pay for more data, a test, or a scouting report, the Expected Value of Information asks how much better your decision would get, in dollars, if you knew the answer first; say you&#x27;re deciding whether to bet $100 at even money on a game you judge a true coin flip, so betting now has expected value $0, while a perfect tip telling you the winner for sure would have you bet only when you&#x27;d…</description>
+      <content:encoded><![CDATA[<p>Before you pay for more data, a test, or a scouting report, the <a href="https://profscm.com/courses/business-analytics/ch4/">Expected Value of Information</a> asks how much better your decision would get, in dollars, if you knew the answer first; say you&#x27;re deciding whether to bet $100 at even money on a game you judge a true coin flip, so betting now has expected value $0, while a perfect tip telling you the winner for sure would have you bet only when you&#x27;d win, gaining $100 half the time and passing the other half, for an expected gain of $50, so that tip is worth at most $50 and any imperfect signal is worth less. Information has value only insofar as it could change what you do, and data that wouldn&#x27;t flip your decision is worth exactly zero however interesting it is, which makes EVI a budgeting tool for experiments, A/B tests, medical tests, and poker reads alike: compute the ceiling first, then decide what the information is worth paying for.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Statistics: Optional Stopping — Daily Learning</title>
       <link>https://www.fibub.com/learn/courses/statistics/peeking/</link>
