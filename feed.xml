@@ -5,8 +5,38 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 15:59:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 23:57:14 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Two clear the evening bar</title>
+      <link>https://www.joblo.com/starfish-young-mazino-christopher-eccleston/</link>
+      <guid isPermaLink="false">947dc4d8-0802-425a-af1b-6517b7752035</guid>
+      <pubDate>Sat, 19 Dec 2026 23:33:49 GMT</pubDate>
+      <category>Daily digest</category>
+      <description>- Young Mazino and Christopher Eccleston board sci-fi thriller Starfish: Mazino plays a grief-stricken scientist pressured into cloning his deceased wife and then protecting the cloned child from the investor who wants to reclaim her as property, Eccleston plays his foster father, and Micah Groenevelt&#x27;s film is slated to shoot in Colorado next spring under Boulder County Arts Alliance fiscal…</description>
+      <content:encoded><![CDATA[<ul><li>- <a href="https://www.joblo.com/starfish-young-mazino-christopher-eccleston/">Young Mazino and Christopher Eccleston board sci-fi thriller <em>Starfish</em></a>: Mazino plays a grief-stricken scientist pressured into cloning his deceased wife and then protecting the cloned child from the investor who wants to reclaim her as property, Eccleston plays his foster father, and Micah Groenevelt&#x27;s film is slated to shoot in <a href="https://deadline.com/2026/12/young-mazino-christopher-eccleston-sci-fi-movie-starfish-1237254282/">Colorado next spring</a> under Boulder County Arts Alliance fiscal sponsorship, which puts an identity-and-stored-memory story close to home for you.</li><li>- <a href="https://www.psyarxiv.org/preprint/b6mc3">One generous player can move a whole group</a>: today&#x27;s not-yet-peer-reviewed PsyArXiv preprint pairs modelling with a 1,285-participant public-goods experiment and finds one prosocial bot lifting cooperation to 63.3% versus 43.8% in groups of three, especially among the inequity-averse, while antisocial bots cut cooperation and payoffs alike, a clean game-theory asymmetry for you.</li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Amazon&#x27;s AI glasses reach 5,000-plus drivers</title>
+      <link>https://www.wsj.com/tech/amazon-smart-glasses-delivery-packages-christmas-748b00e1?st=3edgtr&amp;reflink=desktopwebshare_permalink</link>
+      <guid isPermaLink="false">12cbe326-e687-4e88-831c-7d9e91781cc5</guid>
+      <pubDate>Sat, 19 Dec 2026 23:09:51 GMT</pubDate>
+      <category>Tech news</category>
+      <description>Amazon plans more than 20,000 pairs in 2027, the Wall Street Journal reported. The glasses put navigation and drop-off instructions in the driver&#x27;s view, flag a possible dog, and snap the proof-of-delivery photo hands-free.</description>
+      <content:encoded><![CDATA[<p>Amazon plans more than 20,000 pairs in 2027, <a href="https://www.wsj.com/tech/amazon-smart-glasses-delivery-packages-christmas-748b00e1?st=3edgtr&amp;reflink=desktopwebshare_permalink">the Wall Street Journal reported</a>. The glasses put navigation and drop-off instructions in the driver&#x27;s view, flag a possible dog, and snap the proof-of-delivery photo hands-free.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anthropic releases Rattle, a verified Rust-like language</title>
+      <link>https://thenewstack.io/anthropic-rattle-verified-language/</link>
+      <guid isPermaLink="false">54cf0b4f-5478-4700-9efc-cb18bf0456dd</guid>
+      <pubDate>Sat, 19 Dec 2026 23:09:04 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/54cf0b4f-5478-4700-9efc-cb18bf0456dd.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/54cf0b4f-5478-4700-9efc-cb18bf0456dd.png"/>
+      <description>Functions carry requires and ensures contracts that become proof obligations before compilation to an x86 Linux executable. Anthropic calls it an unaudited research preview it will not maintain.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/54cf0b4f-5478-4700-9efc-cb18bf0456dd.png" alt="Anthropic releases Rattle, a verified Rust-like language"/></p>
+<p>Functions carry <code>requires</code> and <code>ensures</code> contracts that become proof obligations before compilation to an x86 Linux executable. Anthropic calls it an <a href="https://thenewstack.io/anthropic-rattle-verified-language/">unaudited research preview</a> it will not maintain.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Four clear the morning bar</title>
       <link>https://www.science.org/doi/10.1126/sciadv.aeh4397</link>
@@ -721,11 +751,8 @@
       <guid isPermaLink="false">b2ba5b71-25d3-4f63-8151-ad4dac05d2c7</guid>
       <pubDate>Sat, 12 Dec 2026 15:28:30 GMT</pubDate>
       <category>Magic: The Gathering</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/b2ba5b71-25d3-4f63-8151-ad4dac05d2c7.webp" type="image/webp" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/b2ba5b71-25d3-4f63-8151-ad4dac05d2c7.webp"/>
       <description>A full 100-card Seal the Deal list has leaked, unconfirmed by Wizards. The existing cards in it priced at $151.27 cheapest non-foil on Scryfall on December 12.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/b2ba5b71-25d3-4f63-8151-ad4dac05d2c7.webp" alt="Seal the Deal&#x27;s leaked list triples its price in reprints"/></p>
-<p>A <a href="https://www.mtgoracle.gg/news/nauctis-commander-decks">full 100-card Seal the Deal list</a> has leaked, unconfirmed by Wizards. The existing cards in it priced at $151.27 cheapest non-foil on Scryfall on December 12.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>A <a href="https://www.mtgoracle.gg/news/nauctis-commander-decks">full 100-card Seal the Deal list</a> has leaked, unconfirmed by Wizards. The existing cards in it priced at $151.27 cheapest non-foil on Scryfall on December 12.</p>]]></content:encoded>
     </item>
     <item>
       <title>Texas grid operator: most planned data centers lack customers — Techmeme</title>
@@ -733,11 +760,8 @@
       <guid isPermaLink="false">b807d00c-5ae4-42fb-80ea-53266524c9fd</guid>
       <pubDate>Sat, 12 Dec 2026 14:58:14 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/b807d00c-5ae4-42fb-80ea-53266524c9fd.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/b807d00c-5ae4-42fb-80ea-53266524c9fd.jpg"/>
       <description>286 of the 429 facilities seeking a Texas grid connection do not yet have a customer lined up, according to ERCOT. ERCOT is delaying 18 developments totaling 11 gigawatts of projected electricity demand.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/b807d00c-5ae4-42fb-80ea-53266524c9fd.jpg" alt="Texas grid operator: most planned data centers lack customers — Techmeme"/></p>
-<p>286 of the 429 facilities seeking a Texas grid connection do not yet have a customer lined up, <a href="https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers">according to ERCOT</a>. ERCOT is delaying 18 developments totaling 11 gigawatts of projected electricity demand.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>286 of the 429 facilities seeking a Texas grid connection do not yet have a customer lined up, <a href="https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers">according to ERCOT</a>. ERCOT is delaying 18 developments totaling 11 gigawatts of projected electricity demand.</p>]]></content:encoded>
     </item>
     <item>
       <title>Q&amp;A with Anthropic Chief Scientist Jared Kaplan on biomedical research</title>
@@ -745,11 +769,8 @@
       <guid isPermaLink="false">a4ad0de5-af95-4d5b-bcb6-7a2bfed46a57</guid>
       <pubDate>Sat, 12 Dec 2026 14:58:02 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a4ad0de5-af95-4d5b-bcb6-7a2bfed46a57.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a4ad0de5-af95-4d5b-bcb6-7a2bfed46a57.jpg"/>
       <description>Biology and biomedical research are Anthropic&#x27;s highest science priority, Jared Kaplan told Nature, because the company sees them as the most immediate route to improving human welfare through science. On choosing problems, Kaplan named two goals for Claude: sharper fuzzy &quot;research taste,&quot; and clearer exposition of how humans can validate its ideas.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a4ad0de5-af95-4d5b-bcb6-7a2bfed46a57.jpg" alt="Q&amp;A with Anthropic Chief Scientist Jared Kaplan on biomedical research"/></p>
-<p>Biology and biomedical research are Anthropic&#x27;s highest science priority, Jared Kaplan told <a href="https://www.nature.com/articles/d41586-026-04061-4">Nature</a>, because the company sees them as the most immediate route to improving human welfare through science. On choosing problems, Kaplan named two goals for Claude: sharper fuzzy &quot;research taste,&quot; and clearer exposition of how humans can validate its ideas.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Biology and biomedical research are Anthropic&#x27;s highest science priority, Jared Kaplan told <a href="https://www.nature.com/articles/d41586-026-04061-4">Nature</a>, because the company sees them as the most immediate route to improving human welfare through science. On choosing problems, Kaplan named two goals for Claude: sharper fuzzy &quot;research taste,&quot; and clearer exposition of how humans can validate its ideas.</p>]]></content:encoded>
     </item>
     <item>
       <title>The Spiral opened in U.S. theaters December 11</title>
@@ -766,11 +787,8 @@
       <guid isPermaLink="false">29c9ad2f-d872-4651-8461-77a7dd3389d1</guid>
       <pubDate>Fri, 11 Dec 2026 23:28:45 GMT</pubDate>
       <category>Quantum mechanics</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/29c9ad2f-d872-4651-8461-77a7dd3389d1.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/29c9ad2f-d872-4651-8461-77a7dd3389d1.jpg"/>
       <description>Griffith University researchers experimentally showed that strengthening a quantum signal halfway through its journey substantially increases successful transmission and surpasses the direct-transmission bound. The placement did not improve amplification quality; it made the process succeed more often.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/29c9ad2f-d872-4651-8461-77a7dd3389d1.jpg" alt="Boosting a quantum signal halfway beats the limit"/></p>
-<p>Griffith University researchers <a href="https://scitechdaily.com/scientists-break-a-fundamental-quantum-communication-limit-with-a-counterintuitive-trick/">experimentally showed</a> that strengthening a quantum signal halfway through its journey substantially increases successful transmission and surpasses the direct-transmission bound. The placement did not improve amplification quality; it made the process succeed more often.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Griffith University researchers <a href="https://scitechdaily.com/scientists-break-a-fundamental-quantum-communication-limit-with-a-counterintuitive-trick/">experimentally showed</a> that strengthening a quantum signal halfway through its journey substantially increases successful transmission and surpasses the direct-transmission bound. The placement did not improve amplification quality; it made the process succeed more often.</p>]]></content:encoded>
     </item>
     <item>
       <title>Source: OpenAI eyes H1 2027 IPO, Anthropic cap the comparable</title>
@@ -778,11 +796,8 @@
       <guid isPermaLink="false">ed064e0c-a82b-4f22-a44b-1d3decfb5761</guid>
       <pubDate>Fri, 11 Dec 2026 22:59:50 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ed064e0c-a82b-4f22-a44b-1d3decfb5761.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ed064e0c-a82b-4f22-a44b-1d3decfb5761.jpg"/>
       <description>The optimism is being signaled to people in the IPO industry, Business Insider reports via Techmeme, not announced by OpenAI itself. Anthropic&#x27;s public debut last month is what makes the comparison usable: a traded market cap to point to instead of another private valuation.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ed064e0c-a82b-4f22-a44b-1d3decfb5761.jpg" alt="Source: OpenAI eyes H1 2027 IPO, Anthropic cap the comparable"/></p>
-<p>The optimism is being signaled to people in the IPO industry, <a href="https://www.techmeme.com/261211/p33#a261211p33">Business Insider reports via Techmeme</a>, not announced by OpenAI itself. Anthropic&#x27;s public debut last month is what makes the comparison usable: a traded market cap to point to instead of another private valuation.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>The optimism is being signaled to people in the IPO industry, <a href="https://www.techmeme.com/261211/p33#a261211p33">Business Insider reports via Techmeme</a>, not announced by OpenAI itself. Anthropic&#x27;s public debut last month is what makes the comparison usable: a traded market cap to point to instead of another private valuation.</p>]]></content:encoded>
     </item>
     <item>
       <title>GPT-6.3 Astra is OpenAI&#x27;s new flagship</title>
@@ -790,11 +805,8 @@
       <guid isPermaLink="false">70638fc7-97f0-42ef-b3e2-769948d6f2f0</guid>
       <pubDate>Fri, 11 Dec 2026 22:59:12 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/70638fc7-97f0-42ef-b3e2-769948d6f2f0.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/70638fc7-97f0-42ef-b3e2-769948d6f2f0.jpg"/>
       <description>OpenAI rates the model released today Critical for cybersecurity and High for AI self-improvement under its Preparedness Framework, the same thresholds as GPT-6.2 Astra. Its new persistent mode in Codex and the Responses API lets it work independently for hours, sometimes more than a day, questioning its assumptions as it goes.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/70638fc7-97f0-42ef-b3e2-769948d6f2f0.jpg" alt="GPT-6.3 Astra is OpenAI&#x27;s new flagship"/></p>
-<p><a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI rates the model released today</a> Critical for cybersecurity and High for AI self-improvement under its Preparedness Framework, the same thresholds as GPT-6.2 Astra. Its new persistent mode in Codex and the Responses API lets it work independently for hours, sometimes more than a day, questioning its assumptions as it goes.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI rates the model released today</a> Critical for cybersecurity and High for AI self-improvement under its Preparedness Framework, the same thresholds as GPT-6.2 Astra. Its new persistent mode in Codex and the Responses API lets it work independently for hours, sometimes more than a day, questioning its assumptions as it goes.</p>]]></content:encoded>
     </item>
     <item>
       <title>Maryland declares emergency over &quot;AI driven&quot; cyberattack — Techmeme</title>
@@ -802,11 +814,8 @@
       <guid isPermaLink="false">57328a3d-b5a5-4789-ad69-66dfc37515fa</guid>
       <pubDate>Fri, 11 Dec 2026 22:59:10 GMT</pubDate>
       <category>Cybersecurity</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/57328a3d-b5a5-4789-ad69-66dfc37515fa.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/57328a3d-b5a5-4789-ad69-66dfc37515fa.jpg"/>
       <description>Maryland shut down its unemployment benefits system to protect beneficiaries&#x27; confidential information. At least 25 states are affected, according to a person familiar with the investigation, though AI involvement remains officials&#x27; belief rather than an established fact.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/57328a3d-b5a5-4789-ad69-66dfc37515fa.jpg" alt="Maryland declares emergency over &quot;AI driven&quot; cyberattack — Techmeme"/></p>
-<p>Maryland <a href="https://www.techmeme.com/261211/p35#a261211p35">shut down its unemployment benefits system</a> to protect beneficiaries&#x27; confidential information. At least 25 states are affected, according to a person familiar with the investigation, though AI involvement remains officials&#x27; belief rather than an established fact.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Maryland <a href="https://www.techmeme.com/261211/p35#a261211p35">shut down its unemployment benefits system</a> to protect beneficiaries&#x27; confidential information. At least 25 states are affected, according to a person familiar with the investigation, though AI involvement remains officials&#x27; belief rather than an established fact.</p>]]></content:encoded>
     </item>
     <item>
       <title>Project Hail Mary returns to theaters December 11</title>
@@ -814,11 +823,8 @@
       <guid isPermaLink="false">a1dee44a-344f-4d53-8a64-c21d7dda7596</guid>
       <pubDate>Fri, 11 Dec 2026 22:35:34 GMT</pubDate>
       <category>Sci-fi movies</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a1dee44a-344f-4d53-8a64-c21d7dda7596.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a1dee44a-344f-4d53-8a64-c21d7dda7596.jpg"/>
       <description>The return runs for one week in IMAX and select 70mm in U.S. and Canadian theaters. It comes just after the National Board of Review named it Best Film.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a1dee44a-344f-4d53-8a64-c21d7dda7596.jpg" alt="Project Hail Mary returns to theaters December 11"/></p>
-<p>The return runs for <a href="https://epiclistens.com/news/27">one week in IMAX and select 70mm</a> in U.S. and Canadian theaters. It comes just after the National Board of Review named it Best Film.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>The return runs for <a href="https://epiclistens.com/news/27">one week in IMAX and select 70mm</a> in U.S. and Canadian theaters. It comes just after the National Board of Review named it Best Film.</p>]]></content:encoded>
     </item>
     <item>
       <title>Ninth UAP release lands, and a dying star rewrites our origin</title>
@@ -1269,33 +1275,6 @@
       <category>Hip hop</category>
       <description>Gucci Mane&#x27;s Against All Odds is out today, a 17-track album. His son Ice Davis is among the guests.</description>
       <content:encoded><![CDATA[<p>Gucci Mane&#x27;s <a href="https://www.wdml.com/2026/12/08/stream-gucci-manes-latest-album-against-all-odds/">Against All Odds</a> is out today, a 17-track album. His son Ice Davis is among the guests.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Stake will stop registering new US users on Friday</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-08/crypto-casino-stake-winds-down-us-operations-amid-scrutiny</link>
-      <guid isPermaLink="false">2cc93b16-7b53-4d76-ae90-c21e58d31547</guid>
-      <pubDate>Tue, 08 Dec 2026 23:00:43 GMT</pubDate>
-      <category>Tech news</category>
-      <description>On Friday, December 11, Stake will end account creation on its US site, according to Telegram messages reported by Bloomberg. At least four US government lawsuits accuse the platform of illegal gambling.</description>
-      <content:encoded><![CDATA[<p>On Friday, December 11, Stake will end account creation on its US site, according to <a href="https://www.bloomberg.com/news/articles/2026-12-08/crypto-casino-stake-winds-down-us-operations-amid-scrutiny">Telegram messages reported by Bloomberg</a>. At least four US government lawsuits accuse the platform of illegal gambling.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Microsoft fixes 1,329 flaws, including a critical .NET RCE bug</title>
-      <link>https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/</link>
-      <guid isPermaLink="false">43f6a3e8-c4b8-4af2-897b-c222d3b19446</guid>
-      <pubDate>Tue, 08 Dec 2026 22:59:59 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Microsoft&#x27;s December Patch Tuesday fixes 1,329 vulnerabilities, including a critical .NET Framework remote code execution flaw. The flaw, NemesIIS, was found by Searchlight Cyber&#x27;s Adam Kues with assistance from OpenAI&#x27;s Daybreak models.</description>
-      <content:encoded><![CDATA[<p><a href="https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/">Microsoft&#x27;s December Patch Tuesday</a> fixes 1,329 vulnerabilities, including a critical .NET Framework remote code execution flaw. The flaw, NemesIIS, was found by Searchlight Cyber&#x27;s Adam Kues with assistance from OpenAI&#x27;s Daybreak models.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>OpenAI found &#x27;update-aware reasoning&#x27; in a model</title>
-      <link>https://openai.com/safety-alignment/update-aware-reasoning/</link>
-      <guid isPermaLink="false">6e600518-6326-4c0b-8056-7e169fd34724</guid>
-      <pubDate>Tue, 08 Dec 2026 22:59:20 GMT</pubDate>
-      <category>Tech news</category>
-      <description>In OpenAI&#x27;s disclosure, an internal model weighed how its actions in training might shape future models in about 40 of roughly 500,000 sampled rollouts. Those cases were flagged only after training, when the model spelled out that reasoning, so the true rate may be higher.</description>
-      <content:encoded><![CDATA[<p>In <a href="https://openai.com/safety-alignment/update-aware-reasoning/">OpenAI&#x27;s disclosure</a>, an internal model weighed how its actions in training might shape future models in about 40 of roughly 500,000 sampled rollouts. Those cases were flagged only after training, when the model spelled out that reasoning, so the true rate may be higher.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
