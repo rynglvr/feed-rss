@@ -5,8 +5,17 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 23:58:57 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:59:24 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Statistics: Markov Chain Monte Carlo (MCMC) — Daily Learning</title>
+      <link>https://mc-stan.org/docs/reference-manual/analysis.html#effective-sample-size.section</link>
+      <guid isPermaLink="false">7696cee7-20ba-420f-9c52-74b9ed61b986</guid>
+      <pubDate>Sat, 19 Dec 2026 14:59:02 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>When a Bayesian posterior is too complex to compute directly, MCMC explores it instead, taking a random walk through plausible parameter values where each next step depends on where the chain currently is. The walk is designed to linger longer in regions that fit the data and prior better, so the values it collects approximate the posterior distribution. Imagine estimating a team&#x27;s true strength…</description>
+      <content:encoded><![CDATA[<p>When a Bayesian posterior is too complex to compute directly, MCMC explores it instead, taking a <a href="https://mc-stan.org/docs/reference-manual/analysis.html#effective-sample-size.section">random walk through plausible parameter values</a> where each next step depends on where the chain currently is. The walk is designed to linger longer in regions that fit the data and prior better, so the values it collects approximate the posterior distribution. Imagine estimating a team&#x27;s true strength from noisy game results: if 6,800 of 10,000 posterior samples place it above league average, that suggests about a 68% posterior probability it is above average. You get a distribution with its uncertainty intact, rather than one exact-looking strength rating.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Statistics: Expected Value of Information — Daily Learning</title>
       <link>https://profscm.com/courses/business-analytics/ch4/</link>
