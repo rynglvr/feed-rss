@@ -5,8 +5,17 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Big Idea — the daily thought experiments, paradoxes, and named ideas from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 23:58:57 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:59:24 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/big-idea.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Big Idea: The Chinese Room — Daily Learning</title>
+      <link>https://plato.stanford.edu/archives/win2015/entries/chinese-room/</link>
+      <guid isPermaLink="false">91414064-630f-41be-82b4-e2cb89b1d45f</guid>
+      <pubDate>Sat, 19 Dec 2026 14:58:41 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Imagine you&#x27;re locked in a room with boxes of Chinese symbols and a rulebook, following instructions to turn Chinese questions you don&#x27;t understand into correct Chinese answers convincing enough, in John Searle&#x27;s 1980 Chinese Room argument, to pass as understanding. Searle argued that syntax, the rules for shuffling symbols, is not semantics, what they mean, so when a system talks fluently today,…</description>
+      <content:encoded><![CDATA[<p>Imagine you&#x27;re locked in a room with boxes of Chinese symbols and a rulebook, following instructions to turn Chinese questions you don&#x27;t understand into correct Chinese answers convincing enough, in John Searle&#x27;s 1980 <a href="https://plato.stanford.edu/archives/win2015/entries/chinese-room/">Chinese Room</a> argument, to pass as understanding. Searle argued that syntax, the rules for shuffling symbols, is not semantics, what they mean, so when a system talks fluently today, what would convince you there&#x27;s understanding inside and not just a very good rulebook?</p>]]></content:encoded>
+    </item>
     <item>
       <title>Big Idea: Maxwell&#x27;s Demon — Daily Learning</title>
       <link>https://en.wikipedia.org/wiki/Maxwell%27s_demon</link>
