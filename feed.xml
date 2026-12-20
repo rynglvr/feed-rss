@@ -5,8 +5,50 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 23:57:14 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:58:56 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Three clear the Sunday morning bar</title>
+      <link>https://www.basemtg.com/blog/nauctis-commander-decks</link>
+      <guid isPermaLink="false">bff375d1-5721-4063-a1bd-b1fd04cff9c3</guid>
+      <pubDate>Sun, 20 Dec 2026 15:31:34 GMT</pubDate>
+      <category>Daily digest</category>
+      <description>- Nauctis Commander precons already 19–112% over list before any official decklists: the four decks release February 5, 2027 at $49.99 each, with TCGplayer prices on December 19 at $59.62 to $80.67 for standard decks and $122.60 to $169.46 for the $79.99 Premium editions, so a preorder at list beats the current market - Relativity emerged on its own in bilayer graphene simulations: in large-scale…</description>
+      <content:encoded><![CDATA[<ul><li>- Nauctis Commander precons already 19–112% over list before any official decklists: the four decks release February 5, 2027 at $49.99 each, with <a href="https://www.basemtg.com/blog/nauctis-commander-decks">TCGplayer prices on December 19</a> at $59.62 to $80.67 for standard decks and $122.60 to $169.46 for the $79.99 Premium editions, so a preorder at list beats the current market</li><li>- Relativity emerged on its own in bilayer graphene simulations: in large-scale quantum Monte Carlo simulations reported today from an October peer-reviewed paper, <a href="https://scitechdaily.com/scientists-discover-a-quantum-phenomenon-that-challenges-our-understanding-of-relativity/">electron interactions below about 10 kelvin</a> reorganized the material so its excitations behaved like massless relativistic particles with their own emergent speed limit, raising whether Einstein&#x27;s rules themselves emerged as the universe cooled</li><li>- Project Hail Mary hits number one five years on: Andy Weir&#x27;s novel tops <a href="https://collider.com/project-hail-mary-andy-weir-number-one-hardcover-bestseller-deluxe-edition/">The New York Times Hardcover Fiction list dated December 20</a>, with the trade paperback at 1.1 million copies sold in 2026 by December 14, a five-year-old problem-solving novel carried back to the top by its film</li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Biohub&#x27;s open &quot;world model of protein biology&quot; — Techmeme</title>
+      <link>https://www.fastcompany.com/91659687/chan-zuckerberg-biohub</link>
+      <guid isPermaLink="false">9b2d1789-61b9-4168-ad65-6381b2c93960</guid>
+      <pubDate>Sun, 20 Dec 2026 14:58:41 GMT</pubDate>
+      <category>Science</category>
+      <description>Fast Company&#x27;s December 18 profile casts Biohub as a builder of open AI tools for basic biology. Its May protein system makes 6.8 billion sequences searchable through ESM Atlas.</description>
+      <content:encoded><![CDATA[<p><a href="https://www.fastcompany.com/91659687/chan-zuckerberg-biohub">Fast Company&#x27;s December 18 profile</a> casts Biohub as a builder of open AI tools for basic biology. Its May protein system makes 6.8 billion sequences searchable through ESM Atlas.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>India&#x27;s data centre build-out hits a water backlash</title>
+      <link>https://www.ft.com/content/5657c186-1397-478a-9a56-86d09ea0ecbf</link>
+      <guid isPermaLink="false">894cab1d-94cd-4ab9-83ab-a367752ae526</guid>
+      <pubDate>Sun, 20 Dec 2026 14:58:21 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/894cab1d-94cd-4ab9-83ab-a367752ae526.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/894cab1d-94cd-4ab9-83ab-a367752ae526.jpg"/>
+      <description>S&amp;P Global estimates 60% to 80% of India&#x27;s operating data centres are projected to face high water stress this decade. In Maharashtra, mega projects including Amazon&#x27;s will not receive final clearance until an expert committee reports.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/894cab1d-94cd-4ab9-83ab-a367752ae526.jpg" alt="India&#x27;s data centre build-out hits a water backlash"/></p>
+<p>S&amp;P Global estimates <a href="https://www.ft.com/content/5657c186-1397-478a-9a56-86d09ea0ecbf">60% to 80% of India&#x27;s operating data centres</a> are projected to face high water stress this decade. In Maharashtra, mega projects including Amazon&#x27;s will not receive final clearance until an expert committee reports.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>First polynomial-time posterior sampler for Gaussian mixtures</title>
+      <link>https://arxiv.org/abs/2612.29319</link>
+      <guid isPermaLink="false">9dcd5657-158d-4b9f-b39d-784b3a7867e8</guid>
+      <pubDate>Sun, 20 Dec 2026 14:31:04 GMT</pubDate>
+      <category>Bayesian statistics</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9dcd5657-158d-4b9f-b39d-784b3a7867e8.webp" type="image/webp" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9dcd5657-158d-4b9f-b39d-784b3a7867e8.webp"/>
+      <description>A new algorithm samples Gaussian mixture posteriors in polynomial time at any noise level, including where recovering the clusters themselves is provably impossible. The same toolkit also yields a posterior sampler for mixtures of linear regressions.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9dcd5657-158d-4b9f-b39d-784b3a7867e8.webp" alt="First polynomial-time posterior sampler for Gaussian mixtures"/></p>
+<p>A <a href="https://arxiv.org/abs/2612.29319">new algorithm</a> samples Gaussian mixture posteriors in polynomial time at any noise level, including where recovering the clusters themselves is provably impossible. The same toolkit also yields a posterior sampler for mixtures of linear regressions.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Two clear the evening bar</title>
       <link>https://www.joblo.com/starfish-young-mazino-christopher-eccleston/</link>
@@ -1221,60 +1263,6 @@
       <category>Tech news</category>
       <description>Google is expanding its Gemini agent for business globally into Google Workspace, starting today. Inside Workspace, its new minis are avatar-equipped coworker agents built to take on recurring tasks.</description>
       <content:encoded><![CDATA[<p>Google is <a href="https://www.techmeme.com/261209/p31#a261209p31">expanding its Gemini agent for business globally into Google Workspace</a>, starting today. Inside Workspace, its new minis are avatar-equipped coworker agents built to take on recurring tasks.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>How to build persistent agents (by LangChain) — The Code</title>
-      <link>https://codenewsletter.ai/p/google-s-new-image-model-lets-you-edit-like-figma</link>
-      <guid isPermaLink="false">945ec167-867f-4fcc-b8d0-eb7e92aa3854</guid>
-      <pubDate>Wed, 09 Dec 2026 15:02:06 GMT</pubDate>
-      <category>Developer tools</category>
-      <description>From The Code (Dec 9, 2026), How to build persistent agents (by LangChain): Persistent agents let you automate long-term workflows, but they can easily drift or fail quietly. This guide shows you how to keep them reliable using durable runtimes, trace evaluation, and strict guardrails.</description>
-      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/google-s-new-image-model-lets-you-edit-like-figma">The Code (Dec 9, 2026)</a>, <a href="https://www.langchain.com/blog/building-persistent-agents">How to build persistent agents (by LangChain)</a>: Persistent agents let you automate long-term workflows, but they can easily drift or fail quietly. This guide shows you how to keep them reliable using durable runtimes, trace evaluation, and strict guardrails.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Rivian unveils the D2 robotaxi for Uber</title>
-      <link>https://www.techmeme.com/261209/p30#a261209p30</link>
-      <guid isPermaLink="false">c94bb622-e158-42a9-8008-8b9f8466f5ad</guid>
-      <pubDate>Wed, 09 Dec 2026 15:01:37 GMT</pubDate>
-      <category>Tech news</category>
-      <description>The D2 is a purpose-built robotaxi based on Rivian&#x27;s R2 SUV, built for Uber&#x27;s network. Starting in San Francisco and Miami in 2028, Rivian plans to deploy 10,000 of them.</description>
-      <content:encoded><![CDATA[<p>The <a href="https://www.techmeme.com/261209/p30#a261209p30">D2</a> is a purpose-built robotaxi based on Rivian&#x27;s R2 SUV, built for Uber&#x27;s network. Starting in San Francisco and Miami in 2028, Rivian plans to deploy 10,000 of them.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>ASML warns US MATCH Act could help China — Techmeme</title>
-      <link>https://www.techmeme.com/261209/p25#a261209p25</link>
-      <guid isPermaLink="false">c76b2d3e-f537-4610-bb4b-f7e8a0ec97bc</guid>
-      <pubDate>Wed, 09 Dec 2026 15:00:20 GMT</pubDate>
-      <category>Tech news</category>
-      <description>ASML warned that the MATCH Act could force allies such as the Netherlands and Japan to tighten chip-export controls or face unilateral US restrictions on companies including ASML. The bill could restrict sales of the less advanced DUV machines ASML can still legally export to China.</description>
-      <content:encoded><![CDATA[<p><a href="https://www.techmeme.com/261209/p25#a261209p25">ASML warned</a> that the MATCH Act could force allies such as the Netherlands and Japan to tighten chip-export controls or face unilateral US restrictions on companies including ASML. The bill could restrict sales of the less advanced DUV machines ASML can still legally export to China.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>US scrutinizing AWS and Microsoft over China chip access — Techmeme</title>
-      <link>https://www.techmeme.com/261209/p27#a261209p27</link>
-      <guid isPermaLink="false">58d0f797-4569-4cee-ac71-9b89b23fd23f</guid>
-      <pubDate>Wed, 09 Dec 2026 15:00:10 GMT</pubDate>
-      <category>Tech news</category>
-      <description>US officials are examining the role of Amazon&#x27;s AWS and Microsoft in giving Chinese entities access to high-end Nvidia-powered servers and advanced AI models, according to Tim Culpan&#x27;s Culpium, via Techmeme. The initial inquiries take the focus beyond Chinese-owned data center providers.</description>
-      <content:encoded><![CDATA[<p>US officials are examining the role of Amazon&#x27;s AWS and Microsoft in giving Chinese entities access to high-end Nvidia-powered servers and advanced AI models, according to Tim Culpan&#x27;s Culpium, <a href="https://www.techmeme.com/261209/p27#a261209p27">via Techmeme</a>. The initial inquiries take the focus beyond Chinese-owned data center providers.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Kong turns villain after a space infection</title>
-      <link>https://www.primetimer.com/features/godzilla-x-kong-supernova-trailer-breakdown-kong-turn-villain-after-getting-infected-by-space-crystals</link>
-      <guid isPermaLink="false">1195406d-142d-4d53-9a24-da3a9ddad6c8</guid>
-      <pubDate>Wed, 09 Dec 2026 10:35:50 GMT</pubDate>
-      <category>Sci-fi movies</category>
-      <description>Warner Bros. released the official teaser trailer for Godzilla x Kong: Supernova on Tuesday, December 8, 2026. Crystalline meteors from beyond Earth infect Kong and turn him against Godzilla.</description>
-      <content:encoded><![CDATA[<p>Warner Bros. released the <a href="https://www.primetimer.com/features/godzilla-x-kong-supernova-trailer-breakdown-kong-turn-villain-after-getting-infected-by-space-crystals">official teaser trailer for Godzilla x Kong: Supernova</a> on Tuesday, December 8, 2026. Crystalline meteors from beyond Earth infect Kong and turn him against Godzilla.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Gucci Mane puts his son Ice Davis on Against All Odds</title>
-      <link>https://www.wdml.com/2026/12/08/stream-gucci-manes-latest-album-against-all-odds/</link>
-      <guid isPermaLink="false">a8c4a9b1-8732-4277-9b9f-ea50372b2d4c</guid>
-      <pubDate>Tue, 08 Dec 2026 23:29:51 GMT</pubDate>
-      <category>Hip hop</category>
-      <description>Gucci Mane&#x27;s Against All Odds is out today, a 17-track album. His son Ice Davis is among the guests.</description>
-      <content:encoded><![CDATA[<p>Gucci Mane&#x27;s <a href="https://www.wdml.com/2026/12/08/stream-gucci-manes-latest-album-against-all-odds/">Against All Odds</a> is out today, a 17-track album. His son Ice Davis is among the guests.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
