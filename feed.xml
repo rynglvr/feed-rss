@@ -5,8 +5,41 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 15:58:56 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:57:09 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Three clear the Sunday evening bar</title>
+      <link>https://screenrant.com/dune-part-three-box-office-opening-weekend-global-result/</link>
+      <guid isPermaLink="false">c426c574-d22d-480c-89a1-3f40a584dc7f</guid>
+      <pubDate>Sun, 20 Dec 2026 23:30:05 GMT</pubDate>
+      <category>Daily digest</category>
+      <description>Dune: Part Three is projected at a franchise-record $181M global opening, beating Part Two&#x27;s $178.5M debut despite opening against Avengers: Doomsday. Richard Kelly says his 600-page Donnie Darko sequel novel, published Dec 15, holds &quot;three movies&#x27; worth of material&quot; with no film greenlit; and Don Toliver&#x27;s NITROUS is projected to hold Billboard No. 1 by 120 units over Bing Crosby&#x27;s Ultimate…</description>
+      <content:encoded><![CDATA[<p>Dune: Part Three is <a href="https://screenrant.com/dune-part-three-box-office-opening-weekend-global-result/">projected at a franchise-record $181M global opening</a>, beating Part Two&#x27;s $178.5M debut despite opening against Avengers: Doomsday. Richard Kelly says his 600-page Donnie Darko sequel novel, published Dec 15, holds <a href="https://movieweb.com/donnie-darko-sequel-update/">&quot;three movies&#x27; worth of material&quot; with no film greenlit</a>; and Don Toliver&#x27;s NITROUS is <a href="https://www.hotnewhiphop.com/1018686-don-toliver-no-1-nitrous-second-week">projected to hold Billboard No. 1 by 120 units over Bing Crosby&#x27;s Ultimate Christmas</a>.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Backlash to Anthropic blocking LLM research but exempting itself</title>
+      <link>https://tej.as/blog/who-controls-ai</link>
+      <guid isPermaLink="false">7fb62600-95d8-45ee-922b-b1a0d6bfe769</guid>
+      <pubDate>Sun, 20 Dec 2026 23:01:50 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7fb62600-95d8-45ee-922b-b1a0d6bfe769.webp" type="image/webp" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7fb62600-95d8-45ee-922b-b1a0d6bfe769.webp"/>
+      <description>Starting with its next Opus, Anthropic will block public work on LLM pretraining data, tokenizers, architectures, optimizers and scaling at all model sizes. Hugging Face CEO Clem Delangue says the exemption concentrates power and makes the world much more unsafe.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7fb62600-95d8-45ee-922b-b1a0d6bfe769.webp" alt="Backlash to Anthropic blocking LLM research but exempting itself"/></p>
+<p>Starting with its next Opus, Anthropic will block public work on LLM pretraining data, tokenizers, architectures, optimizers and scaling at all model sizes. Hugging Face CEO Clem Delangue <a href="https://tej.as/blog/who-controls-ai">says the exemption concentrates power and makes the world much more unsafe</a>.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Nadella: AI&#x27;s new physics of cyber favors attackers</title>
+      <link>https://snscratchpad.com/posts/the-asymmetry-of-fire/</link>
+      <guid isPermaLink="false">2163c119-2cf9-4f50-a7a7-9ee717d9bb58</guid>
+      <pubDate>Sun, 20 Dec 2026 23:00:40 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2163c119-2cf9-4f50-a7a7-9ee717d9bb58.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2163c119-2cf9-4f50-a7a7-9ee717d9bb58.jpg"/>
+      <description>Microsoft CEO Satya Nadella argues a simple message to an AI agent can now unleash a persistent attacker with capabilities that once required a nation-state. In his essay, he asks frontier labs to favor verification by design over finding exploits and to give trusted defenders early access at the cost of compute.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2163c119-2cf9-4f50-a7a7-9ee717d9bb58.jpg" alt="Nadella: AI&#x27;s new physics of cyber favors attackers"/></p>
+<p>Microsoft CEO Satya Nadella argues a simple message to an AI agent can now unleash a persistent attacker with capabilities that once required a nation-state. In <a href="https://snscratchpad.com/posts/the-asymmetry-of-fire/">his essay</a>, he asks frontier labs to favor verification by design over finding exploits and to give trusted defenders early access at the cost of compute.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Three clear the Sunday morning bar</title>
       <link>https://www.basemtg.com/blog/nauctis-commander-decks</link>
@@ -703,11 +736,8 @@
       <guid isPermaLink="false">c0767e63-516a-4880-ad8f-08bfd4b387b4</guid>
       <pubDate>Sun, 13 Dec 2026 15:02:36 GMT</pubDate>
       <category>Science</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c0767e63-516a-4880-ad8f-08bfd4b387b4.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c0767e63-516a-4880-ad8f-08bfd4b387b4.png"/>
       <description>A LessWrong author used Claude Code to test a random sample of Blacklight&#x27;s claims and reproduced 28 of 38 findings fully or partially. In a 2026 Nature protein-cage paper from David Baker&#x27;s lab, three 150-value blocks in a central figure fit NumPy&#x27;s np.random.normal sequence under seed 42 at correlations above 0.99.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c0767e63-516a-4880-ad8f-08bfd4b387b4.png" alt="Reproducing 28 Blacklight pseudorandom &quot;data&quot; findings — LessWrong"/></p>
-<p>A <a href="https://www.lesswrong.com/posts/T9eCXfFLJxgp7Q98a/reproducing-28-blacklight-pseudorandom-data-findings">LessWrong author</a> used Claude Code to test a random sample of Blacklight&#x27;s claims and reproduced 28 of 38 findings fully or partially. In a 2026 Nature protein-cage paper from David Baker&#x27;s lab, three 150-value blocks in a central figure fit NumPy&#x27;s <code>np.random.normal</code> sequence under seed 42 at correlations above 0.99.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>A <a href="https://www.lesswrong.com/posts/T9eCXfFLJxgp7Q98a/reproducing-28-blacklight-pseudorandom-data-findings">LessWrong author</a> used Claude Code to test a random sample of Blacklight&#x27;s claims and reproduced 28 of 38 findings fully or partially. In a 2026 Nature protein-cage paper from David Baker&#x27;s lab, three 150-value blocks in a central figure fit NumPy&#x27;s <code>np.random.normal</code> sequence under seed 42 at correlations above 0.99.</p>]]></content:encoded>
     </item>
     <item>
       <title>US PC prices up 10.5% in a year, over twice inflation</title>
@@ -715,11 +745,8 @@
       <guid isPermaLink="false">2ca9d6b6-1c88-4ba9-bef6-d0180fb5b0fa</guid>
       <pubDate>Sun, 13 Dec 2026 14:58:28 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2ca9d6b6-1c88-4ba9-bef6-d0180fb5b0fa.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2ca9d6b6-1c88-4ba9-bef6-d0180fb5b0fa.jpg"/>
       <description>The eurozone rise was steeper still, at more than 13% in the year to October, in a Financial Times analysis reported by Techmeme. Memory makers shifting production toward chips for AI servers have left less capacity for the conventional chips used in laptops and smartphones.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2ca9d6b6-1c88-4ba9-bef6-d0180fb5b0fa.jpg" alt="US PC prices up 10.5% in a year, over twice inflation"/></p>
-<p>The eurozone rise was steeper still, at more than 13% in the year to October, in a <a href="https://www.techmeme.com/261213/p13#a261213p13">Financial Times analysis reported by Techmeme</a>. Memory makers shifting production toward chips for AI servers have left less capacity for the conventional chips used in laptops and smartphones.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>The eurozone rise was steeper still, at more than 13% in the year to October, in a <a href="https://www.techmeme.com/261213/p13#a261213p13">Financial Times analysis reported by Techmeme</a>. Memory makers shifting production toward chips for AI servers have left less capacity for the conventional chips used in laptops and smartphones.</p>]]></content:encoded>
     </item>
     <item>
       <title>Harvard&#x27;s Math 55 hits record 70 students as AI transforms math</title>
@@ -727,11 +754,8 @@
       <guid isPermaLink="false">271f7015-e6af-4dbb-b39c-a3fc8ac6a132</guid>
       <pubDate>Sun, 13 Dec 2026 14:58:07 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/271f7015-e6af-4dbb-b39c-a3fc8ac6a132.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/271f7015-e6af-4dbb-b39c-a3fc8ac6a132.jpg"/>
       <description>The record 70 students are up from 11 twenty years ago in the Harvard course reputed to be the world&#x27;s hardest math class. The Wall Street Journal places the surge amid the “mathocalypse,” including alumnus Levent Alpöge using Claude in a claimed proof of the Riemann hypothesis.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/271f7015-e6af-4dbb-b39c-a3fc8ac6a132.jpg" alt="Harvard&#x27;s Math 55 hits record 70 students as AI transforms math"/></p>
-<p>The <a href="https://www.techmeme.com/261213/p12#a261213p12">record 70 students</a> are up from 11 twenty years ago in the Harvard course reputed to be the world&#x27;s hardest math class. The Wall Street Journal places the surge amid the “mathocalypse,” including alumnus Levent Alpöge using Claude in a claimed proof of the Riemann hypothesis.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>The <a href="https://www.techmeme.com/261213/p12#a261213p12">record 70 students</a> are up from 11 twenty years ago in the Harvard course reputed to be the world&#x27;s hardest math class. The Wall Street Journal places the surge amid the “mathocalypse,” including alumnus Levent Alpöge using Claude in a claimed proof of the Riemann hypothesis.</p>]]></content:encoded>
     </item>
     <item>
       <title>The Donnie Darko sequel arrives December 15 as a novel</title>
@@ -739,11 +763,8 @@
       <guid isPermaLink="false">fd9d583c-410c-4c10-8dfc-1daefcb9eef3</guid>
       <pubDate>Sun, 13 Dec 2026 10:35:39 GMT</pubDate>
       <category>Horror books</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fd9d583c-410c-4c10-8dfc-1daefcb9eef3.webp" type="image/webp" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fd9d583c-410c-4c10-8dfc-1daefcb9eef3.webp"/>
       <description>The Philosophy of Time Travel takes its name from Roberta Sparrow&#x27;s book inside the 2001 film. Richard Kelly frames it as a procedural about whether Donnie&#x27;s death was an accident at all.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fd9d583c-410c-4c10-8dfc-1daefcb9eef3.webp" alt="The Donnie Darko sequel arrives December 15 as a novel"/></p>
-<p><a href="https://ihorror.com/donnie-darko-sequel-novel-philosophy-of-time-travel/">The Philosophy of Time Travel</a> takes its name from Roberta Sparrow&#x27;s book inside the 2001 film. Richard Kelly frames it as a procedural about whether Donnie&#x27;s death was an accident at all.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><a href="https://ihorror.com/donnie-darko-sequel-novel-philosophy-of-time-travel/">The Philosophy of Time Travel</a> takes its name from Roberta Sparrow&#x27;s book inside the 2001 film. Richard Kelly frames it as a procedural about whether Donnie&#x27;s death was an accident at all.</p>]]></content:encoded>
     </item>
     <item>
       <title>J. Cole&#x27;s first stadium headline show streams again tonight</title>
@@ -751,11 +772,8 @@
       <guid isPermaLink="false">d3ed7281-db4d-4516-ba9f-68150bdd6cab</guid>
       <pubDate>Sat, 12 Dec 2026 23:30:24 GMT</pubDate>
       <category>Hip hop</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d3ed7281-db4d-4516-ba9f-68150bdd6cab.webp" type="image/webp" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d3ed7281-db4d-4516-ba9f-68150bdd6cab.webp"/>
       <description>Cole opened with “39 Intro” at FNB Stadium in Johannesburg today to close The Fall-Off World Tour. A 24-hour rebroadcast and on-demand version follow tonight after the Amazon Music livestream.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d3ed7281-db4d-4516-ba9f-68150bdd6cab.webp" alt="J. Cole&#x27;s first stadium headline show streams again tonight"/></p>
-<p>Cole <a href="https://peakstan.com/news/j-cole-opens-first-ever-stadium-show-with-39-intro-in-johannesburg">opened with “39 Intro” at FNB Stadium in Johannesburg</a> today to close The Fall-Off World Tour. A 24-hour rebroadcast and on-demand version follow tonight after the Amazon Music livestream.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Cole <a href="https://peakstan.com/news/j-cole-opens-first-ever-stadium-show-with-39-intro-in-johannesburg">opened with “39 Intro” at FNB Stadium in Johannesburg</a> today to close The Fall-Off World Tour. A 24-hour rebroadcast and on-demand version follow tonight after the Amazon Music livestream.</p>]]></content:encoded>
     </item>
     <item>
       <title>New Jersey&#x27;s online gambling boom faces a crisis</title>
@@ -763,11 +781,8 @@
       <guid isPermaLink="false">9f15f3af-ab07-4bd4-b012-c9f6d3ec9f4f</guid>
       <pubDate>Sat, 12 Dec 2026 23:02:13 GMT</pubDate>
       <category>Online gambling</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9f15f3af-ab07-4bd4-b012-c9f6d3ec9f4f.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9f15f3af-ab07-4bd4-b012-c9f6d3ec9f4f.jpg"/>
       <description>NBC News&#x27;s eight-month investigation, published December 11, found hundreds of residents with gambling losses have declared bankruptcy. In October, Attorney General Jennifer Davenport made data-driven responsible-gaming rules mandatory, requiring online operators to flag at-risk patrons for escalating intervention.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9f15f3af-ab07-4bd4-b012-c9f6d3ec9f4f.jpg" alt="New Jersey&#x27;s online gambling boom faces a crisis"/></p>
-<p>NBC News&#x27;s <a href="https://www.nbcnews.com/news/us-news/sports-betting-online-gambling-new-jersey-addiction-rcna612631">eight-month investigation</a>, published December 11, found hundreds of residents with gambling losses have declared bankruptcy. In October, Attorney General Jennifer Davenport made data-driven responsible-gaming rules mandatory, requiring online operators to flag at-risk patrons for escalating intervention.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>NBC News&#x27;s <a href="https://www.nbcnews.com/news/us-news/sports-betting-online-gambling-new-jersey-addiction-rcna612631">eight-month investigation</a>, published December 11, found hundreds of residents with gambling losses have declared bankruptcy. In October, Attorney General Jennifer Davenport made data-driven responsible-gaming rules mandatory, requiring online operators to flag at-risk patrons for escalating intervention.</p>]]></content:encoded>
     </item>
     <item>
       <title>Instagram, TikTok, Facebook and gambling top free-time regret</title>
@@ -1236,33 +1251,6 @@
       <category>AI safety</category>
       <description>A new LessWrong post argues that falling rates of visible misbehavior do not mean falling total harm. In Apollo&#x27;s coding-agent sessions, the costliest 1% of mistakes accounted for 20% of estimated cost.</description>
       <content:encoded><![CDATA[<p>A <a href="https://www.lesswrong.com/posts/bm7R7p7ijXiTevBm8/rare-events-may-dominate-misalignment-risk">new LessWrong post</a> argues that falling rates of visible misbehavior do not mean falling total harm. In Apollo&#x27;s coding-agent sessions, the costliest 1% of mistakes accounted for 20% of estimated cost.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Paradoxes Of Prescriptivism — Astral Codex Ten</title>
-      <link>https://www.astralcodexten.com/p/paradoxes-of-prescriptivism</link>
-      <guid isPermaLink="false">cb2ddfac-6b51-4ab0-85e8-b9ccacbeea28</guid>
-      <pubDate>Wed, 09 Dec 2026 15:02:33 GMT</pubDate>
-      <category>Thought-provoking ideas</category>
-      <description>Scott Alexander argues the prescriptivist fight is really a question of timing, since even a descriptivist would correct a student who spelled there, their, and they&#x27;re all as &quot;thair.&quot; He proposes splitting the difference at 50% adoption.</description>
-      <content:encoded><![CDATA[<p><a href="https://www.astralcodexten.com/p/paradoxes-of-prescriptivism">Scott Alexander</a> argues the prescriptivist fight is really a question of timing, since even a descriptivist would correct a student who spelled there, their, and they&#x27;re all as &quot;thair.&quot; He proposes splitting the difference at 50% adoption.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Test Before Trust — The Code</title>
-      <link>https://codenewsletter.ai/p/google-s-new-image-model-lets-you-edit-like-figma</link>
-      <guid isPermaLink="false">8fcb58bb-27e0-4e6c-a88b-db4ca0822196</guid>
-      <pubDate>Wed, 09 Dec 2026 15:02:20 GMT</pubDate>
-      <category>Developer tools</category>
-      <description>From The Code (Dec 9, 2026) Test Before Trust: Now that anyone can build AI agents, evals have become critical. Google just dropped a 5-day course that helps you catch agent failures before users do (1K bookmarks).</description>
-      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/google-s-new-image-model-lets-you-edit-like-figma">The Code (Dec 9, 2026)</a><br/>Test Before Trust: Now that anyone can build AI agents, evals have become critical. Google just <a href="https://archive.codenewsletter.ai/2130018461829242930">dropped a 5-day course</a> that helps you catch agent failures before users do (1K bookmarks).</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Google Cloud rolls out Gemini agent globally to Workspace — Techmeme</title>
-      <link>https://www.techmeme.com/261209/p31#a261209p31</link>
-      <guid isPermaLink="false">2e9025cc-56d9-4ea8-bd8d-38805498547c</guid>
-      <pubDate>Wed, 09 Dec 2026 15:02:10 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Google is expanding its Gemini agent for business globally into Google Workspace, starting today. Inside Workspace, its new minis are avatar-equipped coworker agents built to take on recurring tasks.</description>
-      <content:encoded><![CDATA[<p>Google is <a href="https://www.techmeme.com/261209/p31#a261209p31">expanding its Gemini agent for business globally into Google Workspace</a>, starting today. Inside Workspace, its new minis are avatar-equipped coworker agents built to take on recurring tasks.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
