@@ -5,8 +5,20 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Big Idea — the daily thought experiments, paradoxes, and named ideas from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 23:57:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:58:56 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/big-idea.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Big Idea: Braess&#x27;s Paradox — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Braess%27s_paradox</link>
+      <guid isPermaLink="false">d8e745c5-7eba-45d6-a791-960c6c2e2e18</guid>
+      <pubDate>Sun, 20 Dec 2026 14:58:05 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d8e745c5-7eba-45d6-a791-960c6c2e2e18.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d8e745c5-7eba-45d6-a791-960c6c2e2e18.png"/>
+      <description>A new road can slow everyone down: add a near-instant connector to two routes carrying 4,000 drivers, and each person&#x27;s rational chase for the shortcut turns a 65-minute trip into an 80-minute Nash equilibrium nobody can escape alone, the trap known as Braess&#x27;s paradox. If removing that road saves everyone 15 minutes, where else might an extra option, shortcut, or feature rearrange incentives…</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d8e745c5-7eba-45d6-a791-960c6c2e2e18.png" alt="Big Idea: Braess&#x27;s Paradox — Daily Learning"/></p>
+<p>A new road can slow everyone down: add a near-instant connector to two routes carrying 4,000 drivers, and each person&#x27;s rational chase for the shortcut turns a 65-minute trip into an 80-minute Nash equilibrium nobody can escape alone, the trap known as <a href="https://en.wikipedia.org/wiki/Braess%27s_paradox">Braess&#x27;s paradox</a>. If removing that road saves everyone 15 minutes, where else might an extra option, shortcut, or feature rearrange incentives until the whole system runs worse?</p>]]></content:encoded>
+    </item>
     <item>
       <title>Big Idea: The Chinese Room — Daily Learning</title>
       <link>https://plato.stanford.edu/archives/win2015/entries/chinese-room/</link>
