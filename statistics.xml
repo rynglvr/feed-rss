@@ -5,8 +5,20 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 23:57:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:58:56 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Statistics: Partial Pooling — Daily Learning</title>
+      <link>https://profsarthak.github.io/quant-social-scientist/content/02-inference/hierarchical-bayesian-models.html</link>
+      <guid isPermaLink="false">60f2d190-fb9b-492c-961b-6d4042f35701</guid>
+      <pubDate>Sun, 20 Dec 2026 14:59:51 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/60f2d190-fb9b-492c-961b-6d4042f35701.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/60f2d190-fb9b-492c-961b-6d4042f35701.png"/>
+      <description>Partial pooling takes the middle path between judging each group alone, which leaves small samples noisy, and lumping everyone together, which erases real differences: each estimate borrows strength from the shared average, small samples pulled toward it hardest and the data deciding how hard. If league average is .260 and counts like about 100 extra at-bats, hitting .400 over 20 at-bats shrinks…</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/60f2d190-fb9b-492c-961b-6d4042f35701.png" alt="Statistics: Partial Pooling — Daily Learning"/></p>
+<p>Partial pooling takes the middle path between judging each group alone, which leaves small samples noisy, and lumping everyone together, which erases real differences: each estimate <a href="https://profsarthak.github.io/quant-social-scientist/content/02-inference/hierarchical-bayesian-models.html">borrows strength from the shared average</a>, small samples pulled toward it hardest and the data deciding how hard. If league average is .260 and counts like about 100 extra at-bats, hitting .400 over 20 at-bats shrinks to roughly .283 while .400 over 500 stays near .377, which is exactly the guardrail your data-science, betting, and poker calls need against pricing a hot streak like proven skill.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Statistics: Markov Chain Monte Carlo (MCMC) — Daily Learning</title>
       <link>https://mc-stan.org/docs/reference-manual/analysis.html#effective-sample-size.section</link>
