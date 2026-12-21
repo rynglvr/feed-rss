@@ -5,8 +5,17 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Big Idea — the daily thought experiments, paradoxes, and named ideas from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 23:57:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:59:35 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/big-idea.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Big Idea: The Absent-Minded Driver Paradox — Daily Learning</title>
+      <link>https://math.huji.ac.il/raumann/pdf/Minded%20Driver.pdf</link>
+      <guid isPermaLink="false">28267c30-f5b8-4306-b4b6-a74fb9e3c72f</guid>
+      <pubDate>Mon, 21 Dec 2026 14:59:41 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>You must exit at the second of two identical-looking intersections, where the first exit is a bad detour, the second is home, and missing both is merely inconvenient, yet you cannot remember whether you already passed the first, so Aumann, Hart, and Perry put the best advance plan at exiting with probability 1/3 and continuing with probability 2/3 each time, the mix with the best expected…</description>
+      <content:encoded><![CDATA[<p>You must exit at the second of two identical-looking intersections, where the first exit is a bad detour, the second is home, and missing both is merely inconvenient, yet you cannot remember whether you already passed the first, so <a href="https://math.huji.ac.il/raumann/pdf/Minded%20Driver.pdf">Aumann, Hart, and Perry</a> put the best advance plan at exiting with probability 1/3 and continuing with probability 2/3 each time, the mix with the best expected outcome. Under that rule you always reach the first intersection but reach the second only 2/3 of the time, so finding yourself at one is itself evidence at 3-to-2 odds that it is the first, which leaves the Bayesian question: when your strategy shapes the evidence you reason from, should the self at the wheel trust the plan or re-decide on the spot?</p>]]></content:encoded>
+    </item>
     <item>
       <title>Big Idea: Braess&#x27;s Paradox — Daily Learning</title>
       <link>https://en.wikipedia.org/wiki/Braess%27s_paradox</link>
