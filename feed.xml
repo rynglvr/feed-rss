@@ -5,8 +5,50 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 23:57:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:59:34 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Five clear the Monday morning bar</title>
+      <link>https://scibeat.com/articles/61-dna-loss-in-a-roundworm-could-reshape-genome-editing</link>
+      <guid isPermaLink="false">61303711-a318-4fa8-954e-bd5db02b20c6</guid>
+      <pubDate>Mon, 21 Dec 2026 15:30:50 GMT</pubDate>
+      <category>Daily digest</category>
+      <description>- A roundworm deletes 61% of its own DNA, and nobody knows why: a study in Proceedings of the National Academy of Sciences found Auanema rhodense cutting its chromosomes at 28 specific locations during embryonic development, leaving most body cells with about 60 million DNA letters while two cells thought to make eggs or sperm retain about 180 million, a precise genome-deletion system whose…</description>
+      <content:encoded><![CDATA[<ul><li>- A roundworm deletes 61% of its own DNA, and nobody knows why: <a href="https://scibeat.com/articles/61-dna-loss-in-a-roundworm-could-reshape-genome-editing">a study in <em>Proceedings of the National Academy of Sciences</em></a> found <em>Auanema rhodense</em> cutting its chromosomes at 28 specific locations during embryonic development, leaving most body cells with about 60 million DNA letters while two cells thought to make eggs or sperm retain about 180 million, a precise genome-deletion system whose purpose remains unknown; the viral “winged UFO” near the Sun was almost certainly debris next to the camera, since <a href="https://skywatchledger.com/blog/2026-12-20-sightings-2026-12-20-0011.html">analysis of SOHO LASCO C3 frames from December 15</a> found it in nine frames over about 108 minutes fading to roughly 2% of its first brightness, with heliophysicist C Alex Young concluding sunlit debris near SOHO fits far better than an object near the Sun and viral clips compressing those 108 minutes into about one and a half seconds; and a double neutron star in an almost-unbound orbit eclipses for 85 seconds, with <a href="https://phys.org/news/2026-12-astronomers-pulsar-unusually-elongated-orbit.html">a <em>Nature Physics</em> paper using China&#x27;s FAST telescope</a> reporting PSR J0653+0443 as only the second known eclipsing double-neutron-star system after the double pulsar. - Neon takes <em>Outlast</em> with the original game writer scripting it, as <a href="https://nichegamer.com/outlast-movie-moves-forward-with-resident-evil-producer-and-original-game-writer/">Neon acquired worldwide film rights</a> with Roy Lee producing, developer Red Barrels aboard as a production partner, and original writer JT Petty on the screenplay, though no director, cast, or release date has been announced; and winter solstice arrives at 1:50 in the afternoon MST with Ursids overnight, though <a href="https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/">EarthSky&#x27;s guide</a> expects only 5–10 meteors an hour under a bright gibbous moon, making the moon-free hour before dawn on December 22 your best shot at a few bright ones.</li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Capital One to buy Cars.com for about $993 million</title>
+      <link>https://www.techmeme.com/261221/p23#a261221p23</link>
+      <guid isPermaLink="false">4948f57e-74ed-491f-a6a1-eee6d67cd2fb</guid>
+      <pubDate>Mon, 21 Dec 2026 14:58:04 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4948f57e-74ed-491f-a6a1-eee6d67cd2fb.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4948f57e-74ed-491f-a6a1-eee6d67cd2fb.jpg"/>
+      <description>Capital One has agreed to buy Cars.com for $17.00 per share in cash, with closing expected in Q1 2027. That puts a marketplace used by more than 24 million people each month inside its auto financing business.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4948f57e-74ed-491f-a6a1-eee6d67cd2fb.jpg" alt="Capital One to buy Cars.com for about $993 million"/></p>
+<p>Capital One has <a href="https://www.techmeme.com/261221/p23#a261221p23">agreed to buy Cars.com</a> for $17.00 per share in cash, with closing expected in Q1 2027. That puts a marketplace used by more than 24 million people each month inside its auto financing business.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Amazon brings agentic shopping to Instinct via iMessage and RCS</title>
+      <link>https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping</link>
+      <guid isPermaLink="false">579d7e8d-2cc4-47ed-8a9d-6975c4fc66cb</guid>
+      <pubDate>Mon, 21 Dec 2026 14:57:22 GMT</pubDate>
+      <category>Tech news</category>
+      <description>Amazon and Instinct launched a U.S. shopping experience on December 21 for all U.S. Instinct users, with no setup or Amazon account linking required to get recommendations. Checkout stays on Amazon, reached by a link from the conversation to its app or website.</description>
+      <content:encoded><![CDATA[<p>Amazon and Instinct <a href="https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping">launched a U.S. shopping experience</a> on December 21 for all U.S. Instinct users, with no setup or Amazon account linking required to get recommendations. Checkout stays on Amazon, reached by a link from the conversation to its app or website.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Gemini cuts Nash approximation error to one-fifth</title>
+      <link>https://research.google/blog/mathematical-proof-discovery-with-gemini/</link>
+      <guid isPermaLink="false">ff7cf73e-8aed-4741-8db5-bd2a2ed7b297</guid>
+      <pubDate>Mon, 21 Dec 2026 10:35:00 GMT</pubDate>
+      <category>Game theory</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ff7cf73e-8aed-4741-8db5-bd2a2ed7b297.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ff7cf73e-8aed-4741-8db5-bd2a2ed7b297.png"/>
+      <description>Google says its Cogentic system found a polynomial-time algorithm for a 1/5-approximate Nash equilibrium in any two-player game. The previous guarantee had only reached 1/3, making this the largest improvement in nearly 20 years.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ff7cf73e-8aed-4741-8db5-bd2a2ed7b297.png" alt="Gemini cuts Nash approximation error to one-fifth"/></p>
+<p>Google says its Cogentic system <a href="https://research.google/blog/mathematical-proof-discovery-with-gemini/">found a polynomial-time algorithm</a> for a 1/5-approximate Nash equilibrium in any two-player game. The previous guarantee had only reached 1/3, making this the largest improvement in nearly 20 years.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Three clear the Sunday evening bar</title>
       <link>https://screenrant.com/dune-part-three-box-office-opening-weekend-global-result/</link>
@@ -1215,42 +1257,6 @@
       <category>Tech news</category>
       <description>Broadcom reported fourth-quarter results with revenue of $35.4 billion, up 97% from a year earlier. It also forecast first-quarter revenue of about $38.7 billion, above estimates.</description>
       <content:encoded><![CDATA[<p>Broadcom <a href="https://www.techmeme.com/261209/p46#a261209p46">reported fourth-quarter results</a> with revenue of $35.4 billion, up 97% from a year earlier. It also forecast first-quarter revenue of about $38.7 billion, above estimates.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Nvidia&#x27;s 10-Q discloses probes by SEC, DOJ, Commerce</title>
-      <link>https://www.techmeme.com/261209/p48#a261209p48</link>
-      <guid isPermaLink="false">71209fcc-a801-40eb-af22-c5e43941da71</guid>
-      <pubDate>Wed, 09 Dec 2026 23:03:01 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Nvidia filed its delayed 10-Q on December 9, disclosing probes by the SEC, the Justice Department, the Commerce Department, and multiple state authorities. The investigations reach Megaspeed, export-control compliance, Huang&#x27;s relationships, and the board&#x27;s decisions about him.</description>
-      <content:encoded><![CDATA[<p>Nvidia filed its <a href="https://www.techmeme.com/261209/p48#a261209p48">delayed 10-Q</a> on December 9, disclosing probes by the SEC, the Justice Department, the Commerce Department, and multiple state authorities. The investigations reach Megaspeed, export-control compliance, Huang&#x27;s relationships, and the board&#x27;s decisions about him.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Kid Cudi directs the &#x27;Somehow It&#x27;ll Be Alright&#x27; video as RAGER</title>
-      <link>https://hiphop.ninja/article/kid-cudi-directs-the-somehow-it-ll-be-alright-video-as-rager-ahead-of-visions-in-the-night-1323?page=terms</link>
-      <guid isPermaLink="false">bc0275c6-f54d-4376-b496-57cf2a240978</guid>
-      <pubDate>Wed, 09 Dec 2026 22:37:48 GMT</pubDate>
-      <category>Hip hop</category>
-      <description>Kid Cudi directed the video for &#x27;Somehow It&#x27;ll Be Alright&#x27; himself, credited under his own name, Scott Mescudi. The 14-track instrumental dance album, Visions In The Night, arrives Thursday, December 10.</description>
-      <content:encoded><![CDATA[<p><a href="https://hiphop.ninja/article/kid-cudi-directs-the-somehow-it-ll-be-alright-video-as-rager-ahead-of-visions-in-the-night-1323?page=terms">Kid Cudi directed the video for &#x27;Somehow It&#x27;ll Be Alright&#x27; himself</a>, credited under his own name, Scott Mescudi. The 14-track instrumental dance album, Visions In The Night, arrives Thursday, December 10.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Zeta Set print-to-demand window opens today</title>
-      <link>https://www.thegamer.com/magic-the-gathering-zeta-set-print-on-demand-window/</link>
-      <guid isPermaLink="false">74758f6c-6bed-4d82-8312-c25be341491f</guid>
-      <pubDate>Wed, 09 Dec 2026 15:34:05 GMT</pubDate>
-      <category>Magic: The Gathering</category>
-      <description>The Secret Lair x MSCHF Zeta Set re-release costs $19.92 per 7-card booster. The 24-hour window runs from 9 am PT Wednesday December 9 to 9 am PT Thursday December 10.</description>
-      <content:encoded><![CDATA[<p><a href="https://www.thegamer.com/magic-the-gathering-zeta-set-print-on-demand-window/">The Secret Lair x MSCHF Zeta Set re-release</a> costs $19.92 per 7-card booster. The 24-hour window runs from 9 am PT Wednesday December 9 to 9 am PT Thursday December 10.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Rare Events May Dominate Misalignment Risk — LessWrong</title>
-      <link>https://www.lesswrong.com/posts/bm7R7p7ijXiTevBm8/rare-events-may-dominate-misalignment-risk</link>
-      <guid isPermaLink="false">8b366574-08af-435d-918a-7621e6ff4149</guid>
-      <pubDate>Wed, 09 Dec 2026 15:05:09 GMT</pubDate>
-      <category>AI safety</category>
-      <description>A new LessWrong post argues that falling rates of visible misbehavior do not mean falling total harm. In Apollo&#x27;s coding-agent sessions, the costliest 1% of mistakes accounted for 20% of estimated cost.</description>
-      <content:encoded><![CDATA[<p>A <a href="https://www.lesswrong.com/posts/bm7R7p7ijXiTevBm8/rare-events-may-dominate-misalignment-risk">new LessWrong post</a> argues that falling rates of visible misbehavior do not mean falling total harm. In Apollo&#x27;s coding-agent sessions, the costliest 1% of mistakes accounted for 20% of estimated cost.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
