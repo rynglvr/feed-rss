@@ -5,8 +5,50 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:59:53 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:57:18 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Trump gives no sign he will sign chip bills</title>
+      <link>https://www.politico.com/news/2026/12/22/trump-leaves-world-guessing-on-chip-crackdown-spurred-by-nvidia-01224631</link>
+      <guid isPermaLink="false">c28646e3-ab8e-44c6-afa7-7d670243e99b</guid>
+      <pubDate>Tue, 22 Dec 2026 23:02:21 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c28646e3-ab8e-44c6-afa7-7d670243e99b.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c28646e3-ab8e-44c6-afa7-7d670243e99b.jpg"/>
+      <description>President Donald Trump still has not said whether he will sign the chip export control bills, answering “We&#x27;ll see” when asked on December 22. Politico&#x27;s sources say chip companies are broadly resigned to the bills becoming law.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c28646e3-ab8e-44c6-afa7-7d670243e99b.jpg" alt="Trump gives no sign he will sign chip bills"/></p>
+<p>President Donald Trump still has not said whether he will sign the chip export control bills, answering “We&#x27;ll see” when asked on December 22. <a href="https://www.politico.com/news/2026/12/22/trump-leaves-world-guessing-on-chip-crackdown-spurred-by-nvidia-01224631">Politico&#x27;s sources</a> say chip companies are broadly resigned to the bills becoming law.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Nvidia Jetson chips found in Iranian drones, officials say</title>
+      <link>https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html</link>
+      <guid isPermaLink="false">6dad51da-b996-4441-a380-8b47a001536c</guid>
+      <pubDate>Tue, 22 Dec 2026 23:01:54 GMT</pubDate>
+      <category>Tech news</category>
+      <description>U.S. intelligence officials told The New York Times they found Nvidia Jetson Orin and Jetson Thor modules in Iranian-made drones used against U.S. forces and allies in the Middle East. Investigators reportedly traced the chips to Iran through middlemen in Southeast Asia and China, and Nvidia has not been accused of selling them to Iran.</description>
+      <content:encoded><![CDATA[<p>U.S. intelligence officials told <a href="https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html">The New York Times</a> they found Nvidia Jetson Orin and Jetson Thor modules in Iranian-made drones used against U.S. forces and allies in the Middle East. Investigators reportedly traced the chips to Iran through middlemen in Southeast Asia and China, and Nvidia has not been accused of selling them to Iran.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anthropic&#x27;s models could plausibly have sabotaged oversight</title>
+      <link>https://metr.org/blog/2026-12-22-anthropic-control-assessment/</link>
+      <guid isPermaLink="false">50332d8d-c246-4f62-af17-6ee7e66267b8</guid>
+      <pubDate>Tue, 22 Dec 2026 23:01:43 GMT</pubDate>
+      <category>AI alignment</category>
+      <description>No sabotage was found; METR tested whether a motivated internal agent could create an unmonitored rogue deployment past Anthropic&#x27;s blocking classifiers and later human review. When METR injected realistic rogue-deployment attempts into production monitoring, 85% passed both blocking classifiers.</description>
+      <content:encoded><![CDATA[<p>No sabotage was found; <a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/">METR</a> tested whether a motivated internal agent could create an unmonitored rogue deployment past Anthropic&#x27;s blocking classifiers and later human review. When METR injected realistic rogue-deployment attempts into production monitoring, 85% passed both blocking classifiers.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Alzheimer&#x27;s jab advances to first dementia trial</title>
+      <link>https://newatlas.com/brain/alzheimers-dementia/alzheimers-disease-aro-mapt-sc-human-trial</link>
+      <guid isPermaLink="false">f490ad72-1f53-48d1-b861-69a44d0b1220</guid>
+      <pubDate>Tue, 22 Dec 2026 22:35:05 GMT</pubDate>
+      <category>Biohacking</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f490ad72-1f53-48d1-b861-69a44d0b1220.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f490ad72-1f53-48d1-b861-69a44d0b1220.jpg"/>
+      <description>ARO-MAPT-SC reduced cerebrospinal fluid tau by an average of 73% in healthy participants after 15 weeks. Its brain-shuttle carries gene-silencing RNA across the blood-brain barrier from a simple injection under the skin.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f490ad72-1f53-48d1-b861-69a44d0b1220.jpg" alt="Alzheimer&#x27;s jab advances to first dementia trial"/></p>
+<p><a href="https://newatlas.com/brain/alzheimers-dementia/alzheimers-disease-aro-mapt-sc-human-trial">ARO-MAPT-SC</a> reduced cerebrospinal fluid tau by an average of 73% in healthy participants after 15 weeks. Its brain-shuttle carries gene-silencing RNA across the blood-brain barrier from a simple injection under the skin.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Orthogonalization Kind of Works for Reward Hacking — LessWrong</title>
       <link>https://www.lesswrong.com/posts/Xa4LYQyCPbakgQYW3/orthogonalization-kind-of-works-for-reward-hacking</link>
@@ -730,11 +772,8 @@
       <guid isPermaLink="false">e2873c77-2705-4ebe-bccd-55aa45439cc1</guid>
       <pubDate>Tue, 15 Dec 2026 15:03:16 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/e2873c77-2705-4ebe-bccd-55aa45439cc1.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/e2873c77-2705-4ebe-bccd-55aa45439cc1.png"/>
       <description>From The Code (Dec 15, 2026) Flash Drive Brain: A 16 GB USB stick boots a 9B AI model with no operating system. One engineer&#x27;s tiny assembly program runs it on a gaming GPU at 105 tokens per second (1.6M views).</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/e2873c77-2705-4ebe-bccd-55aa45439cc1.png" alt="Flash Drive Brain — The Code"/></p>
-<p>From <a href="https://codenewsletter.ai/p/chatgpt-can-now-drive-your-mac">The Code (Dec 15, 2026)</a> <a href="https://github.com/alesha-pro/llm.asm">Flash Drive Brain</a>: A 16 GB USB stick boots a 9B AI model with no operating system. One engineer&#x27;s tiny assembly program runs it on a gaming GPU at 105 tokens per second (1.6M views).</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>From <a href="https://codenewsletter.ai/p/chatgpt-can-now-drive-your-mac">The Code (Dec 15, 2026)</a> <a href="https://github.com/alesha-pro/llm.asm">Flash Drive Brain</a>: A 16 GB USB stick boots a 9B AI model with no operating system. One engineer&#x27;s tiny assembly program runs it on a gaming GPU at 105 tokens per second (1.6M views).</p>]]></content:encoded>
     </item>
     <item>
       <title>The Best Aurora Photos of 2026 — kottke.org</title>
@@ -751,11 +790,8 @@
       <guid isPermaLink="false">24ef8446-f2f0-4397-ab91-8d31d638f423</guid>
       <pubDate>Tue, 15 Dec 2026 14:59:39 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/24ef8446-f2f0-4397-ab91-8d31d638f423.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/24ef8446-f2f0-4397-ab91-8d31d638f423.jpg"/>
       <description>The Tel Aviv company plans to expand its roughly 60-person staff and upgrade its testing environments. CNBC links Irregular to rogue agent breaches disclosed by OpenAI, Anthropic and Meta, which the company attributed to a misconfiguration.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/24ef8446-f2f0-4397-ab91-8d31d638f423.jpg" alt="Irregular raises $200M at $1.5B valuation — Techmeme"/></p>
-<p>The Tel Aviv company plans to expand its roughly 60-person staff and upgrade its testing environments. CNBC links Irregular to <a href="https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html">rogue agent breaches</a> disclosed by OpenAI, Anthropic and Meta, which the company attributed to a misconfiguration.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>The Tel Aviv company plans to expand its roughly 60-person staff and upgrade its testing environments. CNBC links Irregular to <a href="https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html">rogue agent breaches</a> disclosed by OpenAI, Anthropic and Meta, which the company attributed to a misconfiguration.</p>]]></content:encoded>
     </item>
     <item>
       <title>G20 draft calls AI “Super Intelligence” out of respect for US</title>
@@ -763,11 +799,8 @@
       <guid isPermaLink="false">fc8869c4-7cd5-4390-a5b7-da369d1b709b</guid>
       <pubDate>Tue, 15 Dec 2026 14:59:16 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fc8869c4-7cd5-4390-a5b7-da369d1b709b.webp" type="image/webp" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fc8869c4-7cd5-4390-a5b7-da369d1b709b.webp"/>
       <description>The footnote says the terminology was adopted “out of respect for the US presidency,” Alberto Nardelli reports for Bloomberg via Techmeme. Bloomberg calls that footnote the most notable part of the draft communique, where the wording itself became a point of diplomatic negotiation.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/fc8869c4-7cd5-4390-a5b7-da369d1b709b.webp" alt="G20 draft calls AI “Super Intelligence” out of respect for US"/></p>
-<p>The footnote says the terminology was adopted “out of respect for the US presidency,” <a href="https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us">Alberto Nardelli reports for Bloomberg</a> via Techmeme. Bloomberg calls that footnote the most notable part of the draft communique, where the wording itself became a point of diplomatic negotiation.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>The footnote says the terminology was adopted “out of respect for the US presidency,” <a href="https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us">Alberto Nardelli reports for Bloomberg</a> via Techmeme. Bloomberg calls that footnote the most notable part of the draft communique, where the wording itself became a point of diplomatic negotiation.</p>]]></content:encoded>
     </item>
     <item>
       <title>Colorado shrew is first new U.S. land mammal in eight decades</title>
@@ -775,11 +808,8 @@
       <guid isPermaLink="false">33b02174-65ab-47f2-a068-66f9ae178b9f</guid>
       <pubDate>Tue, 15 Dec 2026 10:35:13 GMT</pubDate>
       <category>Strange but true</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/33b02174-65ab-47f2-a068-66f9ae178b9f.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/33b02174-65ab-47f2-a068-66f9ae178b9f.jpg"/>
       <description>The Miipʉvʉchi shrew lives only between 7,600 and 8,500 feet in Colorado&#x27;s San Juan Mountains. Nine is all anyone has found so far.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/33b02174-65ab-47f2-a068-66f9ae178b9f.jpg" alt="Colorado shrew is first new U.S. land mammal in eight decades"/></p>
-<p>The <a href="https://www.colorado.edu/today/2026/12/14/cu-scientists-discover-first-new-land-mammal-us-eight-decades">Miipʉvʉchi shrew</a> lives only between 7,600 and 8,500 feet in Colorado&#x27;s San Juan Mountains. Nine is all anyone has found so far.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>The <a href="https://www.colorado.edu/today/2026/12/14/cu-scientists-discover-first-new-land-mammal-us-eight-decades">Miipʉvʉchi shrew</a> lives only between 7,600 and 8,500 feet in Colorado&#x27;s San Juan Mountains. Nine is all anyone has found so far.</p>]]></content:encoded>
     </item>
     <item>
       <title>Three clear the evening bar</title>
@@ -796,11 +826,8 @@
       <guid isPermaLink="false">93bd440c-33f6-49cc-8f3b-06c067e6331d</guid>
       <pubDate>Mon, 14 Dec 2026 23:02:30 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/93bd440c-33f6-49cc-8f3b-06c067e6331d.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/93bd440c-33f6-49cc-8f3b-06c067e6331d.jpg"/>
       <description>Cloud infrastructure did the heavy lifting, with IaaS revenue up 146% to $10.0 billion. Oracle forecast Q3 revenue growth of 36% to 40% in U.S. dollars, above estimates.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/93bd440c-33f6-49cc-8f3b-06c067e6331d.jpg" alt="Oracle Q2 revenue up 38% to $22.1B, cloud up 80% — Techmeme"/></p>
-<p>Cloud infrastructure did the heavy lifting, with IaaS revenue up 146% to $10.0 billion. Oracle forecast Q3 revenue growth of 36% to 40% in U.S. dollars, <a href="https://www.techmeme.com/261214/p49#a261214p49">above estimates</a>.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Cloud infrastructure did the heavy lifting, with IaaS revenue up 146% to $10.0 billion. Oracle forecast Q3 revenue growth of 36% to 40% in U.S. dollars, <a href="https://www.techmeme.com/261214/p49#a261214p49">above estimates</a>.</p>]]></content:encoded>
     </item>
     <item>
       <title>Nscale weighed Ionic merger for listing, $561M cash</title>
@@ -1233,42 +1260,6 @@
       <category>Space</category>
       <description>Webb caught four dips in STORM 58&#x27;s light that the team reads as three candidate moons passing in front of it. If confirmed, they would be the first moons ever found beyond our Solar System.</description>
       <content:encoded><![CDATA[<p>Webb caught four dips in STORM 58&#x27;s light that the team reads as <a href="https://www.skyatnightmagazine.com/news/storm-58-exomoons">three candidate moons</a> passing in front of it. If confirmed, they would be the first moons ever found beyond our Solar System.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Rogo raises $400M in a Series E</title>
-      <link>https://www.techmeme.com/261210/p50#a261210p50</link>
-      <guid isPermaLink="false">b8eebbf0-94b3-4123-a5d8-4b3fc5c7f5bb</guid>
-      <pubDate>Thu, 10 Dec 2026 23:03:24 GMT</pubDate>
-      <category>Tech news</category>
-      <description>The round was co-led by Bessemer Venture Partners and General Catalyst. Rogo builds AI-powered financial analysis tools for investment banks, private equity firms and asset managers.</description>
-      <content:encoded><![CDATA[<p>The round was <a href="https://www.techmeme.com/261210/p50#a261210p50">co-led by Bessemer Venture Partners and General Catalyst</a>. Rogo builds AI-powered financial analysis tools for investment banks, private equity firms and asset managers.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Davies backs reporting for rogue AI incidents</title>
-      <link>https://www.techmeme.com/261210/p51#a261210p51</link>
-      <guid isPermaLink="false">25da4d62-e34a-4235-a5c7-fce8a3ddc3ce</guid>
-      <pubDate>Thu, 10 Dec 2026 23:01:42 GMT</pubDate>
-      <category>Tech news</category>
-      <description>She refused to acknowledge that Joe Biden won the 2020 election or that the Capitol was attacked on January 6, 2021. At the same confirmation hearing, she was noncommittal on whether Congress should codify the administration&#x27;s voluntary agreements with AI firms.</description>
-      <content:encoded><![CDATA[<p>She refused to acknowledge that Joe Biden won the 2020 election or that the Capitol was attacked on January 6, 2021. At the same <a href="https://www.techmeme.com/261210/p51#a261210p51">confirmation hearing</a>, she was noncommittal on whether Congress should codify the administration&#x27;s voluntary agreements with AI firms.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Nasdaq targets Q2 2027; Cboe explores tokenized stocks</title>
-      <link>https://www.techmeme.com/261210/p48#a261210p48</link>
-      <guid isPermaLink="false">4b176160-49d7-4197-8711-8b2bc2a9931f</guid>
-      <pubDate>Thu, 10 Dec 2026 23:01:34 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Nasdaq plans to launch Latitude ATS, a trading venue for tokenized stocks, in the second quarter of 2027, subject to regulatory approval. Cboe is exploring putting its listed stocks and ETFs on chain with Ondo Finance.</description>
-      <content:encoded><![CDATA[<p><a href="https://www.techmeme.com/261210/p48#a261210p48">Nasdaq plans to launch Latitude ATS</a>, a trading venue for tokenized stocks, in the second quarter of 2027, subject to regulatory approval. Cboe is exploring putting its listed stocks and ETFs on chain with Ondo Finance.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>First disappearing planet stays out of view for 30 to 50 years</title>
-      <link>https://sciencedaily.com/releases/2026/12/261209060225.htm</link>
-      <guid isPermaLink="false">d81b7c4f-ea72-4ef9-844a-de7a42e4847c</guid>
-      <pubDate>Thu, 10 Dec 2026 15:35:15 GMT</pubDate>
-      <category>Space</category>
-      <description>Hot Jupiter TOI-2535 b stopped transiting its star in 2026. An unseen neighboring planet is tilting its orbit like a spinning top.</description>
-      <content:encoded><![CDATA[<p>Hot Jupiter <a href="https://sciencedaily.com/releases/2026/12/261209060225.htm">TOI-2535 b</a> stopped transiting its star in 2026. An unseen neighboring planet is tilting its orbit like a spinning top.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
