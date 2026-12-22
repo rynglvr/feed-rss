@@ -5,7 +5,7 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:59:53 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:57:18 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Statistics: The False Discovery Rate — Daily Learning</title>
@@ -79,11 +79,8 @@
       <guid isPermaLink="false">0afa9d8b-1409-4672-85ed-c037d030903a</guid>
       <pubDate>Tue, 15 Dec 2026 15:01:29 GMT</pubDate>
       <category>Daily Learning</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/0afa9d8b-1409-4672-85ed-c037d030903a.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/0afa9d8b-1409-4672-85ed-c037d030903a.jpg"/>
       <description>The Brier score grades probabilistic forecasts by the average squared gap between your stated probability and the 1/0 outcome, lower is better: 70% on an event that happens scores (1 − 0.70)² = 0.09, 70% on one that doesn&#x27;t scores (0 − 0.70)² = 0.49, and always saying 50% scores 0.25, so beating that coin-flip bar means your probabilities carry real information. Because your best expected score…</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/0afa9d8b-1409-4672-85ed-c037d030903a.jpg" alt="Statistics: The Brier Score — Daily Learning"/></p>
-<p>The Brier score grades probabilistic forecasts by the average squared gap between your stated probability and the 1/0 outcome, lower is better: 70% on an event that happens scores (1 − 0.70)² = 0.09, 70% on one that doesn&#x27;t scores (0 − 0.70)² = 0.49, and always saying 50% scores 0.25, so beating that coin-flip bar means your probabilities carry real information. Because your best expected score comes from reporting what you truly believe, it rewards honest, well-calibrated probabilities over just picking winners, which makes it a natural way to <a href="https://datafield.dev/blog/brier-score-walk-forward-validation.html">grade a sports-betting model</a> over many games: your 70%s should happen about 70% of the time.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>The Brier score grades probabilistic forecasts by the average squared gap between your stated probability and the 1/0 outcome, lower is better: 70% on an event that happens scores (1 − 0.70)² = 0.09, 70% on one that doesn&#x27;t scores (0 − 0.70)² = 0.49, and always saying 50% scores 0.25, so beating that coin-flip bar means your probabilities carry real information. Because your best expected score comes from reporting what you truly believe, it rewards honest, well-calibrated probabilities over just picking winners, which makes it a natural way to <a href="https://datafield.dev/blog/brier-score-walk-forward-validation.html">grade a sports-betting model</a> over many games: your 70%s should happen about 70% of the time.</p>]]></content:encoded>
     </item>
     <item>
       <title>Statistics: Likelihood Ratios — Daily Learning</title>
