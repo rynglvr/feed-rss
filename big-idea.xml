@@ -5,8 +5,17 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Big Idea — the daily thought experiments, paradoxes, and named ideas from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 23:58:33 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:59:53 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/big-idea.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Big Idea: Aumann&#x27;s Agreement Theorem — Daily Learning</title>
+      <link>https://www.haverford.edu/sites/default/files/Aumann1976.pdf</link>
+      <guid isPermaLink="false">9e57f04c-9845-4ea0-8672-97bed2d275f4</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:44 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Suppose you put something at 70% and I put it at 30%, and that gap is common knowledge: Robert Aumann showed in 1976 that two rational Bayesians who started from the same prior cannot stay there, so at least one of us has to update. Real humans almost never meet the terms, since we hide evidence, reason noisily, and doubt each other&#x27;s competence, which makes persistent disagreement diagnostic for…</description>
+      <content:encoded><![CDATA[<p>Suppose you put something at 70% and I put it at 30%, and that gap is common knowledge: Robert Aumann showed in 1976 that two rational Bayesians who started from the same prior cannot stay there, so <a href="https://www.haverford.edu/sites/default/files/Aumann1976.pdf">at least one of us has to update</a>. Real humans almost never meet the terms, since we hide evidence, reason noisily, and doubt each other&#x27;s competence, which makes persistent disagreement diagnostic for Bayesian thinking and game theory alike, pointing to different priors, evidence that never became common knowledge, or flawed reasoning somewhere, so when you and a smart friend still disagree after sharing everything, which assumption is actually failing?</p>]]></content:encoded>
+    </item>
     <item>
       <title>Big Idea: The Absent-Minded Driver Paradox — Daily Learning</title>
       <link>https://math.huji.ac.il/raumann/pdf/Minded%20Driver.pdf</link>
