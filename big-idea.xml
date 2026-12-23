@@ -5,7 +5,7 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Big Idea — the daily thought experiments, paradoxes, and named ideas from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 15:59:10 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:57:46 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/big-idea.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Big Idea: The Gettier Problem — Daily Learning</title>
@@ -88,11 +88,8 @@
       <guid isPermaLink="false">b9e6438f-d394-4ef4-b243-7bce66a550d4</guid>
       <pubDate>Wed, 16 Dec 2026 15:01:43 GMT</pubDate>
       <category>Daily Learning</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/b9e6438f-d394-4ef4-b243-7bce66a550d4.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/b9e6438f-d394-4ef4-b243-7bce66a550d4.png"/>
       <description>In 1993, Avshalom C. Elitzur and Lev Vaidman proposed interaction-free measurement: put a bomb whose sensor even one photon would trigger in one arm of a Mach–Zehnder interferometer, tune a single photon in superposition of both paths to cancel at a dark detector if the bomb is a dud, and a live bomb&#x27;s mere possibility of absorbing the photon destroys the interference so that detector sometimes…</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/b9e6438f-d394-4ef4-b243-7bce66a550d4.png" alt="Big Idea: The Elitzur–Vaidman Bomb Tester — Daily Learning"/></p>
-<p>In 1993, Avshalom C. Elitzur and Lev Vaidman proposed <a href="https://ar5iv.labs.arxiv.org/html/hep-th/9305002">interaction-free measurement</a>: put a bomb whose sensor even one photon would trigger in one arm of a Mach–Zehnder interferometer, tune a single photon in superposition of both paths to cancel at a dark detector if the bomb is a dud, and a live bomb&#x27;s mere possibility of absorbing the photon destroys the interference so that detector sometimes clicks, though half the photons still detonate it in the basic setup. That click proves the bomb live with a photon that never touched it, a trick labs have since done with real photons and descendants aim to use for imaging fragile objects untouched, so what counts as observing something when the interaction that taught you never actually happened?</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>In 1993, Avshalom C. Elitzur and Lev Vaidman proposed <a href="https://ar5iv.labs.arxiv.org/html/hep-th/9305002">interaction-free measurement</a>: put a bomb whose sensor even one photon would trigger in one arm of a Mach–Zehnder interferometer, tune a single photon in superposition of both paths to cancel at a dark detector if the bomb is a dud, and a live bomb&#x27;s mere possibility of absorbing the photon destroys the interference so that detector sometimes clicks, though half the photons still detonate it in the basic setup. That click proves the bomb live with a photon that never touched it, a trick labs have since done with real photons and descendants aim to use for imaging fragile objects untouched, so what counts as observing something when the interaction that taught you never actually happened?</p>]]></content:encoded>
     </item>
     <item>
       <title>Big Idea: The Many-Worlds Interpretation — Daily Learning</title>
