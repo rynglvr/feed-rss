@@ -5,8 +5,20 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Big Idea — the daily thought experiments, paradoxes, and named ideas from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:57:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:59:10 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/big-idea.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Big Idea: The Gettier Problem — Daily Learning</title>
+      <link>https://www.ditext.com/gettier/gettier.html</link>
+      <guid isPermaLink="false">9722448a-1895-4470-82a7-2129e01ebe66</guid>
+      <pubDate>Wed, 23 Dec 2026 14:59:52 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9722448a-1895-4470-82a7-2129e01ebe66.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9722448a-1895-4470-82a7-2129e01ebe66.png"/>
+      <description>Before 1963, most epistemologists defined knowledge as justified true belief, until Edmund Gettier challenged that definition with Smith, who was assured Jones would get the job they had both applied for and had counted ten coins in Jones&#x27;s pocket, so he justifiably concluded that the man who would get the job had ten coins in his pocket. Smith himself got the job and happened to have ten coins…</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9722448a-1895-4470-82a7-2129e01ebe66.png" alt="Big Idea: The Gettier Problem — Daily Learning"/></p>
+<p>Before 1963, most epistemologists defined knowledge as justified true belief, until <a href="https://www.ditext.com/gettier/gettier.html">Edmund Gettier challenged that definition</a> with Smith, who was assured Jones would get the job they had both applied for and had counted ten coins in Jones&#x27;s pocket, so he justifiably concluded that the man who would get the job had ten coins in his pocket. Smith himself got the job and happened to have ten coins in his own pocket, making his belief true only by luck through a false intermediate step, so the Gettier Problem asks whether that counts as knowledge and, for Bayesian thinking and data science, how much of a well-updated posterior landing on the truth is knowledge rather than luck wearing a good argument&#x27;s clothes?</p>]]></content:encoded>
+    </item>
     <item>
       <title>Big Idea: Aumann&#x27;s Agreement Theorem — Daily Learning</title>
       <link>https://www.haverford.edu/sites/default/files/Aumann1976.pdf</link>
