@@ -5,8 +5,20 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:57:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:59:10 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Statistics: Calibration — Daily Learning</title>
+      <link>https://www.siktintelligence.com/blog/forecast-calibration</link>
+      <guid isPermaLink="false">7285cd67-5191-4593-b7cd-f00e1647c6ad</guid>
+      <pubDate>Wed, 23 Dec 2026 14:59:22 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7285cd67-5191-4593-b7cd-f00e1647c6ad.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7285cd67-5191-4593-b7cd-f00e1647c6ad.jpg"/>
+      <description>Think of calibration as a forecast keeping its promises in bulk: events you call 70% likely should happen about 70% of the time over many such calls, so a model that calls 100 different underdogs 30% shots and sees only 18 win is overconfident about them even if its rankings are good, because calibration is distinct from sharpness and discrimination, which concern how decisive the calls are and…</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7285cd67-5191-4593-b7cd-f00e1647c6ad.jpg" alt="Statistics: Calibration — Daily Learning"/></p>
+<p>Think of calibration as a forecast keeping its promises in bulk: events you call <a href="https://www.siktintelligence.com/blog/forecast-calibration">70% likely</a> should happen about 70% of the time over many such calls, so a model that calls 100 different underdogs 30% shots and sees only 18 win is overconfident about them even if its rankings are good, because calibration is distinct from <a href="https://wlazlod.github.io/probcal/concepts/why-calibration/">sharpness and discrimination</a>, which concern how decisive the calls are and whether the right cases rank higher. That distinction matters wherever a percentage drives a decision, since an inflated win chance inflates expected value and can turn a pass or fold into a bet or call without a real edge, and in data science it can push cases across an action threshold for the wrong reason.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Statistics: The False Discovery Rate — Daily Learning</title>
       <link>https://tidyecology.com/posts/false-discovery-rate-benjamini-hochberg/</link>
