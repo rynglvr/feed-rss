@@ -5,8 +5,20 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 23:57:46 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:59:35 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Statistics: The Winner&#x27;s Curse — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Winner%27s_curse</link>
+      <guid isPermaLink="false">4eeb375b-70f8-40e8-94ca-f1f31466b6ed</guid>
+      <pubDate>Thu, 24 Dec 2026 14:59:54 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4eeb375b-70f8-40e8-94ca-f1f31466b6ed.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4eeb375b-70f8-40e8-94ca-f1f31466b6ed.png"/>
+      <description>When everyone is guessing at the same uncertain value and the highest guess wins, winning itself is evidence you were probably too optimistic: that&#x27;s the winner&#x27;s curse, and if 20 bidders estimate a jar of coins worth $100 with unbiased errors, the winning bid might be $130 not because that bidder knew more, but because they drew the rosiest error. So rational bidders shade their bids down more…</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4eeb375b-70f8-40e8-94ca-f1f31466b6ed.png" alt="Statistics: The Winner&#x27;s Curse — Daily Learning"/></p>
+<p>When everyone is guessing at the same uncertain value and the highest guess wins, winning itself is evidence you were probably too optimistic: that&#x27;s the <a href="https://en.wikipedia.org/wiki/Winner%27s_curse">winner&#x27;s curse</a>, and if 20 bidders estimate a jar of coins worth $100 with unbiased errors, the winning bid might be $130 not because that bidder knew more, but because they drew the rosiest error. So rational bidders shade their bids down more as the field grows, the same trap hiding in sports-betting lines you &quot;beat,&quot; fantasy auctions, and poker pots you win only when opponents fold their worse hands, so before you trust your number, condition on the fact that you won.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Statistics: Calibration — Daily Learning</title>
       <link>https://www.siktintelligence.com/blog/forecast-calibration</link>
