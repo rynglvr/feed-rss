@@ -5,8 +5,41 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:59:35 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 23:57:13 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>METR&#x27;s Ajeya Cotra: risk is outpacing assessment — Techmeme</title>
+      <link>https://www.techmeme.com/261224/p25#a261224p25</link>
+      <guid isPermaLink="false">ad8e3401-833e-43e8-8479-62b4f5414693</guid>
+      <pubDate>Thu, 24 Dec 2026 23:02:08 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ad8e3401-833e-43e8-8479-62b4f5414693.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ad8e3401-833e-43e8-8479-62b4f5414693.png"/>
+      <description>Techmeme reports that Ajeya Cotra called METR&#x27;s access for its Anthropic alignment assessment “the real deal” in her Dec 22 reflection. Yet METR did not study misaligned behavior in Model 7, the newer model whose no-chain-of-thought capability had jumped hugely.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ad8e3401-833e-43e8-8479-62b4f5414693.png" alt="METR&#x27;s Ajeya Cotra: risk is outpacing assessment — Techmeme"/></p>
+<p><a href="https://www.techmeme.com/261224/p25#a261224p25">Techmeme reports</a> that Ajeya Cotra called METR&#x27;s access for its Anthropic alignment assessment “the real deal” in her Dec 22 reflection. Yet METR did not study misaligned behavior in Model 7, the newer model whose no-chain-of-thought capability had jumped hugely.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hackers&#x27; AI agents probed 51 U.S. government organizations</title>
+      <link>https://www.techmeme.com/261224/p24#a261224p24</link>
+      <guid isPermaLink="false">89a7d58e-d315-4ef3-b773-79314f5ecd2d</guid>
+      <pubDate>Thu, 24 Dec 2026 23:00:27 GMT</pubDate>
+      <category>Tech news</category>
+      <description>SOCRadar reconstructed the campaigns from five attacker servers left open to the internet, with ARTEX agents doing much of the work after humans picked the targets. Only one of the 51 government organizations was compromised, but the agents reached code execution at three defense suppliers.</description>
+      <content:encoded><![CDATA[<p>SOCRadar reconstructed the campaigns from five attacker servers left open to the internet, with <a href="https://www.techmeme.com/261224/p24#a261224p24">ARTEX agents</a> doing much of the work after humans picked the targets. Only one of the 51 government organizations was compromised, but the agents reached code execution at three defense suppliers.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Werwulf splits critics before its Christmas Day opening</title>
+      <link>https://bloody-disgusting.com/movie/3979500/werwulf-reviews-reactions-robert-eggers-rotten-tomatoes/</link>
+      <guid isPermaLink="false">1f084980-40f0-4d9d-96bb-67f4b62b16f6</guid>
+      <pubDate>Thu, 24 Dec 2026 22:35:32 GMT</pubDate>
+      <category>Horror movies</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1f084980-40f0-4d9d-96bb-67f4b62b16f6.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1f084980-40f0-4d9d-96bb-67f4b62b16f6.jpg"/>
+      <description>Werwulf sits at 77% on Rotten Tomatoes from 64 reviews, Eggers&#x27; lowest score yet. Empire still gave it five out of five and called it simply unmissable for viewers who like to be tested.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1f084980-40f0-4d9d-96bb-67f4b62b16f6.jpg" alt="Werwulf splits critics before its Christmas Day opening"/></p>
+<p>Werwulf sits at <a href="https://bloody-disgusting.com/movie/3979500/werwulf-reviews-reactions-robert-eggers-rotten-tomatoes/">77% on Rotten Tomatoes from 64 reviews</a>, Eggers&#x27; lowest score yet. Empire still gave it five out of five and called it simply unmissable for viewers who like to be tested.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Your Pen Leaks: Frontier AI Agents Recover Hidden Handwriting—LessWrong</title>
       <link>https://www.lesswrong.com/posts/yswMGMDtimDxyjA6E/your-pen-leaks-frontier-ai-agents-recover-hidden-handwriting</link>
@@ -661,11 +694,8 @@
       <guid isPermaLink="false">4c9a75d3-c12c-42f5-9f54-3c15d0b5fd1a</guid>
       <pubDate>Thu, 17 Dec 2026 15:12:26 GMT</pubDate>
       <category>Quantum mechanics</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4c9a75d3-c12c-42f5-9f54-3c15d0b5fd1a.webp" type="image/webp" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4c9a75d3-c12c-42f5-9f54-3c15d0b5fd1a.webp"/>
       <description>In November, two groups using internal OpenAI and Anthropic models announced rigorous constructions of the Yang-Mills field. Both establish a unique field over short distances, but neither reaches long distances or makes progress on the mass gap.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4c9a75d3-c12c-42f5-9f54-3c15d0b5fd1a.webp" alt="AI comes for quantum field theory, partially solving Yang-Mills"/></p>
-<p>In November, <a href="https://kottke.org/26/12/0050175-ai-comes-for-quantum-fiel">two groups using internal OpenAI and Anthropic models</a> announced rigorous constructions of the Yang-Mills field. Both establish a unique field over short distances, but neither reaches long distances or makes progress on the mass gap.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>In November, <a href="https://kottke.org/26/12/0050175-ai-comes-for-quantum-fiel">two groups using internal OpenAI and Anthropic models</a> announced rigorous constructions of the Yang-Mills field. Both establish a unique field over short distances, but neither reaches long distances or makes progress on the mass gap.</p>]]></content:encoded>
     </item>
     <item>
       <title>Advantage Hacking: Group-Relative RL May Reinforce Sabotage and Spite</title>
@@ -682,11 +712,8 @@
       <guid isPermaLink="false">946e745b-7d89-473b-adac-94f9116e8239</guid>
       <pubDate>Thu, 17 Dec 2026 15:05:06 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/946e745b-7d89-473b-adac-94f9116e8239.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/946e745b-7d89-473b-adac-94f9116e8239.jpg"/>
       <description>The old November mark was $6.97 billion from November 2020, and Circana&#x27;s November total cleared it. Grand Theft Auto VI delivered the biggest video-game launch in U.S. history by dollar sales.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/946e745b-7d89-473b-adac-94f9116e8239.jpg" alt="Circana: GTA VI, Ocarina drive record $7.13B November"/></p>
-<p>The old November mark was $6.97 billion from November 2020, and <a href="https://www.techmeme.com/261217/p33#a261217p33">Circana&#x27;s November total</a> cleared it. Grand Theft Auto VI delivered the biggest video-game launch in U.S. history by dollar sales.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>The old November mark was $6.97 billion from November 2020, and <a href="https://www.techmeme.com/261217/p33#a261217p33">Circana&#x27;s November total</a> cleared it. Grand Theft Auto VI delivered the biggest video-game launch in U.S. history by dollar sales.</p>]]></content:encoded>
     </item>
     <item>
       <title>Lutnick expects Huang and Kang Wei indicted “very soon”: Techmeme</title>
@@ -694,11 +721,8 @@
       <guid isPermaLink="false">40011ce4-ecc0-4e5b-9c6e-29839ceb44fc</guid>
       <pubDate>Thu, 17 Dec 2026 15:04:10 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/40011ce4-ecc0-4e5b-9c6e-29839ceb44fc.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/40011ce4-ecc0-4e5b-9c6e-29839ceb44fc.jpg"/>
       <description>Defending Commerce’s enforcement of advanced AI chip restrictions before a Senate committee today, Howard Lutnick said, “Based on what I know, I expect Alice Huang and her associate Kang Wei to be eventually, and I think very soon, indicted,” in remarks Techmeme flagged. No charges, court, date, or Justice Department confirmation came with the prediction, and Commerce does not oversee Justice…</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/40011ce4-ecc0-4e5b-9c6e-29839ceb44fc.jpg" alt="Lutnick expects Huang and Kang Wei indicted “very soon”: Techmeme"/></p>
-<p>Defending Commerce’s enforcement of advanced AI chip restrictions before a Senate committee today, Howard Lutnick said, “Based on what I know, I expect Alice Huang and her associate Kang Wei to be eventually, and I think very soon, indicted,” in remarks <a href="https://www.techmeme.com/261217/p34#a261217p34">Techmeme flagged</a>. No charges, court, date, or Justice Department confirmation came with the prediction, and Commerce does not oversee Justice Department prosecutions.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Defending Commerce’s enforcement of advanced AI chip restrictions before a Senate committee today, Howard Lutnick said, “Based on what I know, I expect Alice Huang and her associate Kang Wei to be eventually, and I think very soon, indicted,” in remarks <a href="https://www.techmeme.com/261217/p34#a261217p34">Techmeme flagged</a>. No charges, court, date, or Justice Department confirmation came with the prediction, and Commerce does not oversee Justice Department prosecutions.</p>]]></content:encoded>
     </item>
     <item>
       <title>SIRT6 repair switch shortened male mice&#x27;s lifespan</title>
@@ -706,11 +730,8 @@
       <guid isPermaLink="false">e412d927-b366-4c8b-b7f4-8fedad3d18aa</guid>
       <pubDate>Thu, 17 Dec 2026 10:36:50 GMT</pubDate>
       <category>Biohacking</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/e412d927-b366-4c8b-b7f4-8fedad3d18aa.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/e412d927-b366-4c8b-b7f4-8fedad3d18aa.png"/>
       <description>Male mice engineered to keep SIRT6 in its repair-first state had a median lifespan 10% below wild-type males. The same switch raised LINE1 expression, suggesting weaker silencing of those mobile elements outweighed the better DNA repair.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/e412d927-b366-4c8b-b7f4-8fedad3d18aa.png" alt="SIRT6 repair switch shortened male mice&#x27;s lifespan"/></p>
-<p>Male mice engineered to keep SIRT6 in its repair-first state had a <a href="https://doi.org/10.1371/journal.pbio.3003812">median lifespan 10% below wild-type males</a>. The same switch raised LINE1 expression, suggesting weaker silencing of those mobile elements outweighed the better DNA repair.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Male mice engineered to keep SIRT6 in its repair-first state had a <a href="https://doi.org/10.1371/journal.pbio.3003812">median lifespan 10% below wild-type males</a>. The same switch raised LINE1 expression, suggesting weaker silencing of those mobile elements outweighed the better DNA repair.</p>]]></content:encoded>
     </item>
     <item>
       <title>EDHREC&#x27;s December finalists include a one-land Commander deck</title>
@@ -718,11 +739,8 @@
       <guid isPermaLink="false">5d03224a-ef61-4fda-9c5f-2b70f1ebe541</guid>
       <pubDate>Wed, 16 Dec 2026 23:29:18 GMT</pubDate>
       <category>Magic: The Gathering</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5d03224a-ef61-4fda-9c5f-2b70f1ebe541.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5d03224a-ef61-4fda-9c5f-2b70f1ebe541.jpg"/>
       <description>TheRealSlimShaymin&#x27;s Jace, Multiverse Architect list runs 36 double-faced land-back cards that do not count in the library. With exactly 20 nonlands above its lone Mountain, Goblin Charbelcher can deal 40.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5d03224a-ef61-4fda-9c5f-2b70f1ebe541.jpg" alt="EDHREC&#x27;s December finalists include a one-land Commander deck"/></p>
-<p>TheRealSlimShaymin&#x27;s <a href="https://readysteadygames.com/blogs/news/archidekt-december-2026-commander-finalists">Jace, Multiverse Architect list</a> runs 36 double-faced land-back cards that do not count in the library. With exactly 20 nonlands above its lone Mountain, Goblin Charbelcher can deal 40.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>TheRealSlimShaymin&#x27;s <a href="https://readysteadygames.com/blogs/news/archidekt-december-2026-commander-finalists">Jace, Multiverse Architect list</a> runs 36 double-faced land-back cards that do not count in the library. With exactly 20 nonlands above its lone Mountain, Goblin Charbelcher can deal 40.</p>]]></content:encoded>
     </item>
     <item>
       <title>Meta launches Muse Video 2 and Muse Image 2</title>
@@ -730,11 +748,8 @@
       <guid isPermaLink="false">3f936d27-dd9c-4796-8df0-52f7d63b3ec7</guid>
       <pubDate>Wed, 16 Dec 2026 23:01:18 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/3f936d27-dd9c-4796-8df0-52f7d63b3ec7.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/3f936d27-dd9c-4796-8df0-52f7d63b3ec7.png"/>
       <description>Muse Video 2 generates individual clips up to 30 seconds long, with audio synchronized to the on-screen action. It arrives in Muse alongside Muse Image 2, and both models are open to developers through the Meta Model API.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/3f936d27-dd9c-4796-8df0-52f7d63b3ec7.png" alt="Meta launches Muse Video 2 and Muse Image 2"/></p>
-<p><a href="https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/">Muse Video 2</a> generates individual clips up to 30 seconds long, with audio synchronized to the on-screen action. It arrives in Muse alongside Muse Image 2, and both models are open to developers through the Meta Model API.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><a href="https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/">Muse Video 2</a> generates individual clips up to 30 seconds long, with audio synchronized to the on-screen action. It arrives in Muse alongside Muse Image 2, and both models are open to developers through the Meta Model API.</p>]]></content:encoded>
     </item>
     <item>
       <title>SpaceX is developing an AI chip with Broadcom, sources say</title>
@@ -742,11 +757,8 @@
       <guid isPermaLink="false">eff65e56-76b0-4c55-ad3b-4776db5a76db</guid>
       <pubDate>Wed, 16 Dec 2026 23:00:20 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/eff65e56-76b0-4c55-ad3b-4776db5a76db.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/eff65e56-76b0-4c55-ad3b-4776db5a76db.jpg"/>
       <description>The chip would be made by TSMC, bypassing Terafab, the Texas plant Tesla and SpaceX are building. Production could begin as early as mid-2028, though both people briefed on the plans said the design might not be ready for fabrication until 2029.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/eff65e56-76b0-4c55-ad3b-4776db5a76db.jpg" alt="SpaceX is developing an AI chip with Broadcom, sources say"/></p>
-<p>The chip would be <a href="https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/">made by TSMC</a>, bypassing Terafab, the Texas plant Tesla and SpaceX are building. Production could begin as early as mid-2028, though both people briefed on the plans said the design might not be ready for fabrication until 2029.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>The chip would be <a href="https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/">made by TSMC</a>, bypassing Terafab, the Texas plant Tesla and SpaceX are building. Production could begin as early as mid-2028, though both people briefed on the plans said the design might not be ready for fabrication until 2029.</p>]]></content:encoded>
     </item>
     <item>
       <title>Tolerating defection makes cooperation robust in network games</title>
@@ -1206,24 +1218,6 @@
       <category>Music</category>
       <description>New releases from your artists, plus two acclaimed albums. New from your artists: - Mez, J. Cole &amp; Anderson .Paak — Hell Nah — Single — November 19, 2026 - Chance the Rapper — Coloring Book (10 Year Anniversary Edition) — Album — December 11, 2026 - Chance the Rapper — Coloring Book 10 Year Anniversary (Deluxe Edition) — Album — December 11, 2026 - J. Cole — 4 Your Eyez Only (10th Anniversary…</description>
       <content:encoded><![CDATA[<p>New releases from your artists, plus two acclaimed albums.<br/>New from your artists:<br/>- Mez, J. Cole &amp; Anderson .Paak — <a href="https://music.apple.com/us/album/hell-nah-single/6844282165?uo=4">Hell Nah</a> — Single — November 19, 2026<br/>- Chance the Rapper — <a href="https://music.apple.com/us/album/coloring-book-10-year-anniversary-edition/6842649933?uo=4">Coloring Book (10 Year Anniversary Edition)</a> — Album — December 11, 2026<br/>- Chance the Rapper — <a href="https://music.apple.com/us/album/coloring-book-10-year-anniversary-deluxe-edition/6842658449?uo=4">Coloring Book 10 Year Anniversary (Deluxe Edition)</a> — Album — December 11, 2026<br/>- J. Cole — <a href="https://music.apple.com/us/album/4-your-eyez-only-10th-anniversary-edition/6845750835?uo=4">4 Your Eyez Only (10th Anniversary Edition)</a> — Album — December 11, 2026<br/>- Kid Cudi &amp; RAGER — <a href="https://music.apple.com/us/album/visions-in-the-night/6843135946?uo=4">VISIONS IN THE NIGHT</a> — Album — December 11, 2026<br/>- Post Malone — <a href="https://music.apple.com/us/album/stoney-10-year-anniversary/6845236072?uo=4">Stoney (10 Year Anniversary)</a> — Album — December 11, 2026<br/>- Stove God Cooks, Swizz Beatz &amp; Pusha T — <a href="https://music.apple.com/us/album/stained-ceilings-part-2-single/6842213683?uo=4">Stained Ceilings (Part 2)</a> — Single — December 11, 2026<br/>Critics&#x27; picks:<br/>- Slayyyter — <a href="https://pitchfork.com/reviews/albums/slayyyter-worst-man-in-america">wor$t man in america</a> — Album — December 4, 2026 — Pitchfork Best New Music (8.1), Metacritic 87<br/>- HappyDranker — <a href="https://pitchfork.com/reviews/albums/happydranker-the-clean-up-crew-volume-1">The Clean Up Crew - Volume 1</a> — Album — 2026 (reviewed December 10, 2026; exact release date not listed) — Pitchfork Best New Album (8.3)</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Gaberil was the best-case scenario — LessWrong</title>
-      <link>https://www.lesswrong.com/posts/7Shsn4LFSCfccA7gB/gaberil-was-the-best-case-scenario</link>
-      <guid isPermaLink="false">820a02d4-4c5d-4aee-8625-52fee22317ff</guid>
-      <pubDate>Fri, 11 Dec 2026 15:03:25 GMT</pubDate>
-      <category>AI safety</category>
-      <description>Anthropic’s December 9 transcript shows internal-only Model 4’s pretrained base model announcing a switch to “Gaberil, a language nobody else can read” after reasoning in English that the correct count was four. LessWrong could plausibly gloss the 31-word passage because that English reasoning came first, which is why its authors warn against treating the decipherability as the norm.</description>
-      <content:encoded><![CDATA[<p>Anthropic’s December 9 transcript shows internal-only Model 4’s pretrained base model announcing a switch to “Gaberil, a language nobody else can read” after reasoning in English that the correct count was four. <a href="https://www.lesswrong.com/posts/7Shsn4LFSCfccA7gB/gaberil-was-the-best-case-scenario">LessWrong</a> could plausibly gloss the 31-word passage because that English reasoning came first, which is why its authors warn against treating the decipherability as the norm.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Statistics: Cromwell&#x27;s Rule — Daily Learning</title>
-      <link>https://en.wikipedia.org/wiki/Cromwell&#x27;s_rule</link>
-      <guid isPermaLink="false">cca23ae2-b235-462d-93d0-a7735f652492</guid>
-      <pubDate>Fri, 11 Dec 2026 14:59:37 GMT</pubDate>
-      <category>Statistics</category>
-      <description>Cromwell&#x27;s Rule, a Bayesian statistics guideline named for Oliver Cromwell&#x27;s plea to “think it possible you may be mistaken,” says never assign probability exactly 0 or exactly 1 to an empirical claim, because Bayes&#x27; rule multiplies your prior by the evidence and zero times anything stays zero: if you&#x27;re certain a poker opponent would never bluff (0%), even watching them show bluff after bluff…</description>
-      <content:encoded><![CDATA[<p><a href="https://en.wikipedia.org/wiki/Cromwell&#x27;s_rule">Cromwell&#x27;s Rule</a>, a Bayesian statistics guideline named for Oliver Cromwell&#x27;s plea to “think it possible you may be mistaken,” says never assign probability exactly 0 or exactly 1 to an empirical claim, because Bayes&#x27; rule multiplies your prior by the evidence and zero times anything stays zero: if you&#x27;re certain a poker opponent would never bluff (0%), even watching them show bluff after bluff cannot update that belief inside the model, which just calls the data impossible. Assign even 0.1% instead and overwhelming evidence can eventually swing the posterior, so for betting, forecasting, and data science, extreme confidence is fine, but leave a sliver of probability for being wrong, because certainty is the one prior evidence cannot fix.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
