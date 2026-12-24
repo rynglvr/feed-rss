@@ -5,8 +5,56 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 23:57:46 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:59:35 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Your Pen Leaks: Frontier AI Agents Recover Hidden Handwriting—LessWrong</title>
+      <link>https://www.lesswrong.com/posts/yswMGMDtimDxyjA6E/your-pen-leaks-frontier-ai-agents-recover-hidden-handwriting</link>
+      <guid isPermaLink="false">a048ca81-9c88-46cb-aba8-1efb17d33d3b</guid>
+      <pubDate>Thu, 24 Dec 2026 15:03:00 GMT</pubDate>
+      <category>AI privacy</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a048ca81-9c88-46cb-aba8-1efb17d33d3b.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a048ca81-9c88-46cb-aba8-1efb17d33d3b.jpg"/>
+      <description>In Greg Kocher&#x27;s eval, GPT-6.3 Astra recovered the hidden writing in 68% of tasks at extra-high effort without seeing the pen tip or ink. The agents improvised computer-vision pipelines from pen motion, shadows, reflections and sometimes audio alone, with no task-specific training.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a048ca81-9c88-46cb-aba8-1efb17d33d3b.jpg" alt="Your Pen Leaks: Frontier AI Agents Recover Hidden Handwriting—LessWrong"/></p>
+<p>In Greg Kocher&#x27;s eval, <a href="https://www.lesswrong.com/posts/yswMGMDtimDxyjA6E/your-pen-leaks-frontier-ai-agents-recover-hidden-handwriting">GPT-6.3 Astra recovered the hidden writing in 68% of tasks at extra-high effort</a> without seeing the pen tip or ink. The agents improvised computer-vision pipelines from pen motion, shadows, reflections and sometimes audio alone, with no task-specific training.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Lawmakers line up tougher chip bills for 2027</title>
+      <link>https://www.techmeme.com/261224/p18#a261224p18</link>
+      <guid isPermaLink="false">8c61292f-a1c0-415c-8e93-4cf95cdbfdad</guid>
+      <pubDate>Thu, 24 Dec 2026 14:59:41 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8c61292f-a1c0-415c-8e93-4cf95cdbfdad.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8c61292f-a1c0-415c-8e93-4cf95cdbfdad.jpg"/>
+      <description>President Trump warned the just-passed chip bill would “likely cause a large-scale trade war, and worse.” China is considering broad new rare-earth export restrictions in retaliation, though whether Beijing has decided to implement any measure remains unclear.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/8c61292f-a1c0-415c-8e93-4cf95cdbfdad.jpg" alt="Lawmakers line up tougher chip bills for 2027"/></p>
+<p>President Trump warned the just-passed chip bill would <a href="https://www.techmeme.com/261224/p18#a261224p18">“likely cause a large-scale trade war, and worse.”</a> China is considering broad new rare-earth export restrictions in retaliation, though whether Beijing has decided to implement any measure remains unclear.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Wu Yonghui is reportedly leaving ByteDance after Seed shakeup</title>
+      <link>https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company</link>
+      <guid isPermaLink="false">d1714e60-5202-42fb-ae14-04857dfe3bd8</guid>
+      <pubDate>Thu, 24 Dec 2026 14:57:37 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d1714e60-5202-42fb-ae14-04857dfe3bd8.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d1714e60-5202-42fb-ae14-04857dfe3bd8.jpg"/>
+      <description>The Information cited three people with knowledge of the matter on December 24 and said Wu told staff he was leaving for “personal reasons.” He had run ByteDance’s AI division until a leadership shakeup about two weeks earlier, when ByteDance’s CEO replaced him as head of Seed.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/d1714e60-5202-42fb-ae14-04857dfe3bd8.jpg" alt="Wu Yonghui is reportedly leaving ByteDance after Seed shakeup"/></p>
+<p><a href="https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company">The Information</a> cited three people with knowledge of the matter on December 24 and said Wu told staff he was leaving for “personal reasons.” He had run ByteDance’s AI division until a leadership shakeup about two weeks earlier, when ByteDance’s CEO replaced him as head of Seed.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Detector missing nearly half its photons proves quantum spookiness</title>
+      <link>https://www.scimex.org/newsfeed/detector-that-misses-almost-half-its-photons-is-all-it-takes-to-prove-quantum-spookiness</link>
+      <guid isPermaLink="false">ad4acf5d-123a-46b9-b62c-269fdf2a9550</guid>
+      <pubDate>Thu, 24 Dec 2026 12:35:02 GMT</pubDate>
+      <category>Quantum mechanics</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ad4acf5d-123a-46b9-b62c-269fdf2a9550.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ad4acf5d-123a-46b9-b62c-269fdf2a9550.jpg"/>
+      <description>Griffith physicists closed a loophole open since 2012 in the simplest cheat-proof test of EPR steering. Their single detector caught just 51.6% of the photons, enough to prove the quantum link genuine without trusting the other side&#x27;s equipment.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ad4acf5d-123a-46b9-b62c-269fdf2a9550.jpg" alt="Detector missing nearly half its photons proves quantum spookiness"/></p>
+<p>Griffith physicists <a href="https://www.scimex.org/newsfeed/detector-that-misses-almost-half-its-photons-is-all-it-takes-to-prove-quantum-spookiness">closed a loophole open since 2012</a> in the simplest cheat-proof test of EPR steering. Their single detector caught just 51.6% of the photons, enough to prove the quantum link genuine without trusting the other side&#x27;s equipment.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Altman wants a federal cap on how smart AI gets</title>
       <link>https://www.techmeme.com/261223/p31#a261223p31</link>
@@ -1176,60 +1224,6 @@
       <category>Statistics</category>
       <description>Cromwell&#x27;s Rule, a Bayesian statistics guideline named for Oliver Cromwell&#x27;s plea to “think it possible you may be mistaken,” says never assign probability exactly 0 or exactly 1 to an empirical claim, because Bayes&#x27; rule multiplies your prior by the evidence and zero times anything stays zero: if you&#x27;re certain a poker opponent would never bluff (0%), even watching them show bluff after bluff…</description>
       <content:encoded><![CDATA[<p><a href="https://en.wikipedia.org/wiki/Cromwell&#x27;s_rule">Cromwell&#x27;s Rule</a>, a Bayesian statistics guideline named for Oliver Cromwell&#x27;s plea to “think it possible you may be mistaken,” says never assign probability exactly 0 or exactly 1 to an empirical claim, because Bayes&#x27; rule multiplies your prior by the evidence and zero times anything stays zero: if you&#x27;re certain a poker opponent would never bluff (0%), even watching them show bluff after bluff cannot update that belief inside the model, which just calls the data impossible. Assign even 0.1% instead and overwhelming evidence can eventually swing the posterior, so for betting, forecasting, and data science, extreme confidence is fine, but leave a sliver of probability for being wrong, because certainty is the one prior evidence cannot fix.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>STOP CSAM Act in defense bill could force encrypted scans</title>
-      <link>https://x.com/matthew_d_green/status/2131211650216636517</link>
-      <guid isPermaLink="false">0ae6050f-5e90-4bf7-8e59-737fccd16051</guid>
-      <pubDate>Fri, 11 Dec 2026 14:58:47 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Matthew Green warned that the STOP CSAM Act in the FY2027 National Defense Authorization Act imposes a liability regime likely to require scanning of all encrypted cloud media. Removing liability protections, he argued, makes voluntary scanning effectively mandatory because third parties can sue.</description>
-      <content:encoded><![CDATA[<p><a href="https://x.com/matthew_d_green/status/2131211650216636517">Matthew Green warned</a> that the STOP CSAM Act in the FY2027 National Defense Authorization Act imposes a liability regime likely to require scanning of all encrypted cloud media. Removing liability protections, he argued, makes voluntary scanning effectively mandatory because third parties can sue.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>UK investigates reported passport exposure in six countries</title>
-      <link>https://www.reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11/</link>
-      <guid isPermaLink="false">97922e1b-16f2-44a2-9b34-b8d2398714e2</guid>
-      <pubDate>Fri, 11 Dec 2026 14:58:38 GMT</pubDate>
-      <category>Cybersecurity</category>
-      <description>Britain says it is urgently investigating a potential breach of British nationals&#x27; data from international databases. Researcher Eaton Zveare says now-fixed flaws in immigration systems in six countries exposed passport data for millions of people, including Sam Altman.</description>
-      <content:encoded><![CDATA[<p>Britain says it is <a href="https://www.reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11/">urgently investigating a potential breach</a> of British nationals&#x27; data from international databases. Researcher Eaton Zveare says now-fixed flaws in immigration systems in six countries exposed passport data for millions of people, including Sam Altman.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Salesforce in talks to buy Noma Security for $1.6B–$1.7B</title>
-      <link>https://www.calcalistech.com/ctechnews/article/ankmtuatz</link>
-      <guid isPermaLink="false">80450489-a588-4f2c-ae67-292de54bd04f</guid>
-      <pubDate>Fri, 11 Dec 2026 14:58:37 GMT</pubDate>
-      <category>Tech news</category>
-      <description>CTech reports Salesforce is negotiating to acquire Israeli cybersecurity company Noma Security for an estimated $1.6 billion to $1.7 billion, though no deal has resulted yet. Founded in 2023 by Unit 8200 veterans, Noma builds controls for what enterprise AI agents can access and do.</description>
-      <content:encoded><![CDATA[<p><a href="https://www.calcalistech.com/ctechnews/article/ankmtuatz">CTech reports</a> Salesforce is negotiating to acquire Israeli cybersecurity company Noma Security for an estimated $1.6 billion to $1.7 billion, though no deal has resulted yet. Founded in 2023 by Unit 8200 veterans, Noma builds controls for what enterprise AI agents can access and do.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>OpenAI sets up first mainland China subsidiary in Shanghai</title>
-      <link>https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/</link>
-      <guid isPermaLink="false">2ef297b0-8774-4d60-96e2-7507c6aaba6d</guid>
-      <pubDate>Fri, 11 Dec 2026 14:58:08 GMT</pubDate>
-      <category>Tech news</category>
-      <description>The Shanghai unit is Aolian (Shanghai) Supply Chain Management Co Ltd, registered in the city&#x27;s free-trade zone on October 12, 2026, to support supply-chain operations. OpenAI&#x27;s AI models and ChatGPT remain unavailable in mainland China and Hong Kong, even as the company expands into consumer electronics.</description>
-      <content:encoded><![CDATA[<p>The Shanghai unit is Aolian (Shanghai) Supply Chain Management Co Ltd, <a href="https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/">registered in the city&#x27;s free-trade zone</a> on October 12, 2026, to support supply-chain operations. OpenAI&#x27;s AI models and ChatGPT remain unavailable in mainland China and Hong Kong, even as the company expands into consumer electronics.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>FDIC opens a path for banks to issue payment stablecoins</title>
-      <link>https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693</link>
-      <guid isPermaLink="false">f5af5ab8-b3b2-4acf-b36d-5b97836cdfee</guid>
-      <pubDate>Fri, 11 Dec 2026 14:57:44 GMT</pubDate>
-      <category>Tech news</category>
-      <description>The FDIC Board of Directors approved the final rule on Thursday, December 10, implementing the GENIUS Act for agency-supervised banks issuing payment stablecoins through subsidiaries. The reserve deposits behind those tokens will not be insured to token holders on a pass-through basis.</description>
-      <content:encoded><![CDATA[<p>The FDIC Board of Directors <a href="https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693">approved the final rule</a> on Thursday, December 10, implementing the GENIUS Act for agency-supervised banks issuing payment stablecoins through subsidiaries. The reserve deposits behind those tokens will not be insured to token holders on a pass-through basis.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Larry June hands the whole record to Jake One on A Morning Walk</title>
-      <link>https://hiphop.ninja/article/larry-june-hands-the-whole-record-to-jake-one-a-morning-walk-is-out-1380</link>
-      <guid isPermaLink="false">2c5f6da3-a622-4f8b-b933-9d666f29f309</guid>
-      <pubDate>Fri, 11 Dec 2026 14:34:33 GMT</pubDate>
-      <category>Hip hop</category>
-      <description>A Morning Walk landed this morning and runs a tight twenty minutes. It is June&#x27;s third project of 2026, closing his year smaller and sharper than the two before it.</description>
-      <content:encoded><![CDATA[<p><a href="https://hiphop.ninja/article/larry-june-hands-the-whole-record-to-jake-one-a-morning-walk-is-out-1380">A Morning Walk landed this morning</a> and runs a tight twenty minutes. It is June&#x27;s third project of 2026, closing his year smaller and sharper than the two before it.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
