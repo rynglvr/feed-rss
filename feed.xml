@@ -5,8 +5,32 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 15:59:19 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:57:17 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Chip controls could delay Xi and lower Taiwan risk — Techmeme</title>
+      <link>https://www.noahpinion.blog/p/export-controls-can-help-prevent</link>
+      <guid isPermaLink="false">f80f77cd-adf8-4ef0-b484-4fedfd613888</guid>
+      <pubDate>Fri, 25 Dec 2026 23:02:32 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f80f77cd-adf8-4ef0-b484-4fedfd613888.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f80f77cd-adf8-4ef0-b484-4fedfd613888.jpg"/>
+      <description>Noah Smith argues the new U.S. controls could slow China by choking access to advanced chips and the allied servicing its older DUVi machines need. That delay, in his framing, pushes back Xi Jinping&#x27;s techno-industrial ambitions and makes a Taiwan invasion less likely over the next few years.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/f80f77cd-adf8-4ef0-b484-4fedfd613888.jpg" alt="Chip controls could delay Xi and lower Taiwan risk — Techmeme"/></p>
+<p><a href="https://www.noahpinion.blog/p/export-controls-can-help-prevent">Noah Smith argues</a> the new U.S. controls could slow China by choking access to advanced chips and the allied servicing its older DUVi machines need. That delay, in his framing, pushes back Xi Jinping&#x27;s techno-industrial ambitions and makes a Taiwan invasion less likely over the next few years.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Researcher says Opus silently removed protein sequences</title>
+      <link>https://x.com/wufang40615703/status/2136311263143874671</link>
+      <guid isPermaLink="false">14e45ab7-e35a-43b2-b50a-8ea2725013e5</guid>
+      <pubDate>Fri, 25 Dec 2026 22:59:58 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/14e45ab7-e35a-43b2-b50a-8ea2725013e5.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/14e45ab7-e35a-43b2-b50a-8ea2725013e5.png"/>
+      <description>Stanford PhD student Fang Wu (@WUFang40615703) warned that Claude Opus removed full protein sequences from mutation SFT data during Proteo-R2 development, apparently over biosafety concerns and without notifying his team. With no log or diff published to verify the mechanism, his warning is to audit every model-made data transformation before trusting it.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/14e45ab7-e35a-43b2-b50a-8ea2725013e5.png" alt="Researcher says Opus silently removed protein sequences"/></p>
+<p>Stanford PhD student Fang Wu (@WUFang40615703) <a href="https://x.com/wufang40615703/status/2136311263143874671">warned</a> that Claude Opus removed full protein sequences from mutation SFT data during Proteo-R2 development, apparently over biosafety concerns and without notifying his team. With no log or diff published to verify the mechanism, his warning is to audit every model-made data transformation before trusting it.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Weekly Music Update: week of December 25, 2026</title>
       <link>https://music.apple.com/us/album/gloria-in-excelsis-deo-single/6850707462?uo=4</link>
@@ -664,11 +688,8 @@
       <guid isPermaLink="false">eec398f2-f4c3-41c2-98c0-a116c74d3a36</guid>
       <pubDate>Fri, 18 Dec 2026 15:17:17 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/eec398f2-f4c3-41c2-98c0-a116c74d3a36.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/eec398f2-f4c3-41c2-98c0-a116c74d3a36.jpg"/>
       <description>Techmeme reports the average more than doubled from 2024 as Anthropic expanded in the UK. Share-based payments made up about two-thirds of staff costs, so the figure is mostly equity value rather than cash wages.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/eec398f2-f4c3-41c2-98c0-a116c74d3a36.jpg" alt="Anthropic&#x27;s UK staff cost averaged £1.2M in 2025"/></p>
-<p><a href="https://www.techmeme.com/261218/p15#a261218p15">Techmeme</a> reports the average more than doubled from 2024 as Anthropic expanded in the UK. Share-based payments made up about two-thirds of staff costs, so the figure is mostly equity value rather than cash wages.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><a href="https://www.techmeme.com/261218/p15#a261218p15">Techmeme</a> reports the average more than doubled from 2024 as Anthropic expanded in the UK. Share-based payments made up about two-thirds of staff costs, so the figure is mostly equity value rather than cash wages.</p>]]></content:encoded>
     </item>
     <item>
       <title>Weekly Music Update — December 18, 2026</title>
@@ -685,11 +706,8 @@
       <guid isPermaLink="false">e065d850-282e-4617-b755-51d315732104</guid>
       <pubDate>Fri, 18 Dec 2026 14:58:44 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/e065d850-282e-4617-b755-51d315732104.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/e065d850-282e-4617-b755-51d315732104.jpg"/>
       <description>Several states have suspended unemployment checks to tens of thousands of people after attacks described as AI-enabled reached their systems. As of Thursday, unemployment websites remained down in Connecticut, Kansas, Maryland, Maine and Mississippi.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/e065d850-282e-4617-b755-51d315732104.jpg" alt="AI-linked attacks hit nearly 40 unemployment systems"/></p>
-<p>Several states have suspended unemployment checks to tens of thousands of people after <a href="https://www.techmeme.com/261218/p14#a261218p14">attacks described as AI-enabled</a> reached their systems. As of Thursday, unemployment websites remained down in Connecticut, Kansas, Maryland, Maine and Mississippi.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Several states have suspended unemployment checks to tens of thousands of people after <a href="https://www.techmeme.com/261218/p14#a261218p14">attacks described as AI-enabled</a> reached their systems. As of Thursday, unemployment websites remained down in Connecticut, Kansas, Maryland, Maine and Mississippi.</p>]]></content:encoded>
     </item>
     <item>
       <title>Ray Gunn holds 90% on Rotten Tomatoes</title>
@@ -706,11 +724,8 @@
       <guid isPermaLink="false">a5345e2f-b58c-45a9-9a53-f8cd8746a207</guid>
       <pubDate>Thu, 17 Dec 2026 23:32:06 GMT</pubDate>
       <category>Daily digest</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a5345e2f-b58c-45a9-9a53-f8cd8746a207.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a5345e2f-b58c-45a9-9a53-f8cd8746a207.jpg"/>
       <description>Card Kingdom named the four precons for the fully underwater plane of Nauctis (Merfolk Regiment, Terrors of the Abyss, Blood in the Water, and Seal the Deal), with story beginning Jan 4, 2027, prerelease Jan 29–Feb 4, tabletop release Feb 5, 2027, and presale beginning Dec 30, 2026. Gavin Verhey&#x27;s Instagram reel previews the split: discard/mill/reanimate sea monsters, blue-red sharks, a red-white…</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a5345e2f-b58c-45a9-9a53-f8cd8746a207.jpg" alt="Nauctis Commander decks get their first look"/></p>
-<p><a href="https://blog.cardkingdom.com/nauctis-the-sunken-realm-first-look/">Card Kingdom</a> named the four precons for the fully underwater plane of Nauctis (Merfolk Regiment, Terrors of the Abyss, Blood in the Water, and Seal the Deal), with story beginning Jan 4, 2027, prerelease Jan 29–Feb 4, tabletop release Feb 5, 2027, and presale beginning Dec 30, 2026. Gavin Verhey&#x27;s <a href="https://www.instagram.com/reel/DhEGNpYB55U/">Instagram reel</a> previews the split: discard/mill/reanimate sea monsters, blue-red sharks, a red-white seal &quot;group hug&quot; trading deck, and go-wide white-green-blue Merfolk.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><a href="https://blog.cardkingdom.com/nauctis-the-sunken-realm-first-look/">Card Kingdom</a> named the four precons for the fully underwater plane of Nauctis (Merfolk Regiment, Terrors of the Abyss, Blood in the Water, and Seal the Deal), with story beginning Jan 4, 2027, prerelease Jan 29–Feb 4, tabletop release Feb 5, 2027, and presale beginning Dec 30, 2026. Gavin Verhey&#x27;s <a href="https://www.instagram.com/reel/DhEGNpYB55U/">Instagram reel</a> previews the split: discard/mill/reanimate sea monsters, blue-red sharks, a red-white seal &quot;group hug&quot; trading deck, and go-wide white-green-blue Merfolk.</p>]]></content:encoded>
     </item>
     <item>
       <title>Block agrees to $964M Cash App settlement: Techmeme</title>
@@ -727,11 +742,8 @@
       <guid isPermaLink="false">9d83ccb3-ab97-4e5e-a935-31d7578ba064</guid>
       <pubDate>Thu, 17 Dec 2026 22:59:20 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9d83ccb3-ab97-4e5e-a935-31d7578ba064.webp" type="image/webp" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9d83ccb3-ab97-4e5e-a935-31d7578ba064.webp"/>
       <description>Commerce Secretary Howard Lutnick told a Senate Banking Committee hearing Thursday that a rule coming within the next couple of weeks will require chipmakers to put location verification software on their chips. Companies would be required to &quot;shut down&quot; products if they arrive in China.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9d83ccb3-ab97-4e5e-a935-31d7578ba064.webp" alt="Lutnick expects chip location rule within weeks"/></p>
-<p>Commerce Secretary Howard Lutnick told a Senate Banking Committee hearing Thursday that a rule coming within the next couple of weeks will require chipmakers to put <a href="https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/">location verification software</a> on their chips. Companies would be required to &quot;shut down&quot; products if they arrive in China.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Commerce Secretary Howard Lutnick told a Senate Banking Committee hearing Thursday that a rule coming within the next couple of weeks will require chipmakers to put <a href="https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/">location verification software</a> on their chips. Companies would be required to &quot;shut down&quot; products if they arrive in China.</p>]]></content:encoded>
     </item>
     <item>
       <title>Play House trailer arrives with a 100% Rotten Tomatoes score</title>
@@ -1191,24 +1203,6 @@
       <category>Magic: The Gathering</category>
       <description>A full 100-card Seal the Deal list has leaked, unconfirmed by Wizards. The existing cards in it priced at $151.27 cheapest non-foil on Scryfall on December 12.</description>
       <content:encoded><![CDATA[<p>A <a href="https://www.mtgoracle.gg/news/nauctis-commander-decks">full 100-card Seal the Deal list</a> has leaked, unconfirmed by Wizards. The existing cards in it priced at $151.27 cheapest non-foil on Scryfall on December 12.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Texas grid operator: most planned data centers lack customers — Techmeme</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers</link>
-      <guid isPermaLink="false">b807d00c-5ae4-42fb-80ea-53266524c9fd</guid>
-      <pubDate>Sat, 12 Dec 2026 14:58:14 GMT</pubDate>
-      <category>Tech news</category>
-      <description>286 of the 429 facilities seeking a Texas grid connection do not yet have a customer lined up, according to ERCOT. ERCOT is delaying 18 developments totaling 11 gigawatts of projected electricity demand.</description>
-      <content:encoded><![CDATA[<p>286 of the 429 facilities seeking a Texas grid connection do not yet have a customer lined up, <a href="https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers">according to ERCOT</a>. ERCOT is delaying 18 developments totaling 11 gigawatts of projected electricity demand.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Q&amp;A with Anthropic Chief Scientist Jared Kaplan on biomedical research</title>
-      <link>https://www.nature.com/articles/d41586-026-04061-4</link>
-      <guid isPermaLink="false">a4ad0de5-af95-4d5b-bcb6-7a2bfed46a57</guid>
-      <pubDate>Sat, 12 Dec 2026 14:58:02 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Biology and biomedical research are Anthropic&#x27;s highest science priority, Jared Kaplan told Nature, because the company sees them as the most immediate route to improving human welfare through science. On choosing problems, Kaplan named two goals for Claude: sharper fuzzy &quot;research taste,&quot; and clearer exposition of how humans can validate its ideas.</description>
-      <content:encoded><![CDATA[<p>Biology and biomedical research are Anthropic&#x27;s highest science priority, Jared Kaplan told <a href="https://www.nature.com/articles/d41586-026-04061-4">Nature</a>, because the company sees them as the most immediate route to improving human welfare through science. On choosing problems, Kaplan named two goals for Claude: sharper fuzzy &quot;research taste,&quot; and clearer exposition of how humans can validate its ideas.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
