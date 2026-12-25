@@ -5,8 +5,17 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 23:57:13 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:59:19 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Statistics: Stein&#x27;s Paradox — Daily Learning</title>
+      <link>https://arthurslin.github.io/knowledge-engine/posts/steins-paradox/</link>
+      <guid isPermaLink="false">18e514d2-aaaa-43f6-bffa-53f295b9f975</guid>
+      <pubDate>Fri, 25 Dec 2026 15:03:28 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>When you estimate three or more quantities at once, Charles Stein showed in 1956 that pulling each noisy estimate a little toward their common mean beats using each sample average alone in total squared error, even when the quantities have nothing to do with each other. Efron and Morris pulled Roberto Clemente&#x27;s .400 after 45 at-bats in 1970 down to roughly .29 toward the 18-player mean of about…</description>
+      <content:encoded><![CDATA[<p>When you estimate three or more quantities at once, <a href="https://arthurslin.github.io/knowledge-engine/posts/steins-paradox/">Charles Stein showed in 1956</a> that pulling each noisy estimate a little toward their common mean beats using each sample average alone in total squared error, even when the quantities have nothing to do with each other. Efron and Morris pulled Roberto Clemente&#x27;s .400 after 45 at-bats in 1970 down to roughly .29 toward the 18-player mean of about .265, and that borrowing of strength is the data-science and betting lesson: trade a little bias for much less variance.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Statistics: The Winner&#x27;s Curse — Daily Learning</title>
       <link>https://en.wikipedia.org/wiki/Winner%27s_curse</link>
