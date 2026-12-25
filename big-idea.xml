@@ -5,8 +5,20 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Big Idea — the daily thought experiments, paradoxes, and named ideas from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 23:57:13 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:59:19 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/big-idea.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Big Idea: The Doomsday Argument — Daily Learning</title>
+      <link>https://www.scientificamerican.com/article/can-math-predict-the-end-of-humanity-inside-the-doomsday-argument/</link>
+      <guid isPermaLink="false">24138da1-a83f-4c47-a370-b3b8c5c8ac00</guid>
+      <pubDate>Fri, 25 Dec 2026 15:03:14 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/24138da1-a83f-4c47-a370-b3b8c5c8ac00.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/24138da1-a83f-4c47-a370-b3b8c5c8ac00.png"/>
+      <description>Scientific American&#x27;s May 2026 framing puts you at roughly the 117 billionth human ever born, and if your birth rank among everyone who will ever live is roughly random, landing that early shifts Bayes against a future of trillions more people, like drawing ticket 14 from a drum that might hold 100 tickets or a billion. The whole move hinges on the contested self-sampling assumption about who…</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/24138da1-a83f-4c47-a370-b3b8c5c8ac00.png" alt="Big Idea: The Doomsday Argument — Daily Learning"/></p>
+<p>Scientific American&#x27;s May 2026 framing puts you at roughly the <a href="https://www.scientificamerican.com/article/can-math-predict-the-end-of-humanity-inside-the-doomsday-argument/">117 billionth human ever born</a>, and if your birth rank among everyone who will ever live is roughly random, landing that early shifts Bayes against a future of trillions more people, like drawing ticket 14 from a drum that might hold 100 tickets or a billion. The whole move hinges on the contested self-sampling assumption about who counts in your reference class (only humans, or also Neanderthals, intelligent aliens, and future cyborg descendants), so is “I am probably not special” a sound rule for reasoning about reality or the trap that makes the argument feel stronger than it is?</p>]]></content:encoded>
+    </item>
     <item>
       <title>Big Idea: The Sleeping Beauty Problem — Daily Learning</title>
       <link>https://www.effortlessmath.com/blog/sleeping-beauty-problem/</link>
