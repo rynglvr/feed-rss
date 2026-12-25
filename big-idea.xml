@@ -5,7 +5,7 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Big Idea — the daily thought experiments, paradoxes, and named ideas from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 15:59:19 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:57:18 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/big-idea.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Big Idea: The Doomsday Argument — Daily Learning</title>
@@ -88,11 +88,8 @@
       <guid isPermaLink="false">872965ea-4291-4afd-a29e-38c3a4712471</guid>
       <pubDate>Fri, 18 Dec 2026 14:59:50 GMT</pubDate>
       <category>Daily Learning</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/872965ea-4291-4afd-a29e-38c3a4712471.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/872965ea-4291-4afd-a29e-38c3a4712471.png"/>
       <description>In 1867, James Clerk Maxwell imagined Maxwell&#x27;s Demon, a tiny being guarding a door between two chambers of gas and letting fast molecules pass one way and slow ones the other, seemingly sorting hot from cold without work and violating the second law of thermodynamics; the resolution took over a century, because the demon must measure, store, and eventually erase information about each molecule,…</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/872965ea-4291-4afd-a29e-38c3a4712471.png" alt="Big Idea: Maxwell&#x27;s Demon — Daily Learning"/></p>
-<p>In 1867, James Clerk Maxwell imagined <a href="https://en.wikipedia.org/wiki/Maxwell%27s_demon">Maxwell&#x27;s Demon</a>, a tiny being guarding a door between two chambers of gas and letting fast molecules pass one way and slow ones the other, seemingly sorting hot from cold without work and violating the second law of thermodynamics; the resolution took over a century, because the demon must measure, store, and eventually erase information about each molecule, and erasing it dissipates heat by Landauer&#x27;s principle, so the total entropy ledger still balances. Information is physical and knowing carries a thermodynamic cost, so if information and entropy are the same currency, what does that imply about minds, computers, and a universe that might itself be processing information?</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>In 1867, James Clerk Maxwell imagined <a href="https://en.wikipedia.org/wiki/Maxwell%27s_demon">Maxwell&#x27;s Demon</a>, a tiny being guarding a door between two chambers of gas and letting fast molecules pass one way and slow ones the other, seemingly sorting hot from cold without work and violating the second law of thermodynamics; the resolution took over a century, because the demon must measure, store, and eventually erase information about each molecule, and erasing it dissipates heat by Landauer&#x27;s principle, so the total entropy ledger still balances. Information is physical and knowing carries a thermodynamic cost, so if information and entropy are the same currency, what does that imply about minds, computers, and a universe that might itself be processing information?</p>]]></content:encoded>
     </item>
     <item>
       <title>Big Idea: The Two Envelopes Paradox — Daily Learning</title>
