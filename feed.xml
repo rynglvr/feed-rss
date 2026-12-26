@@ -5,8 +5,38 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 23:57:17 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:59:18 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>O(my god) — LessWrong</title>
+      <link>https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god</link>
+      <guid isPermaLink="false">81bae683-8efc-4075-9790-8c51eb688ce5</guid>
+      <pubDate>Sat, 26 Dec 2026 15:02:28 GMT</pubDate>
+      <category>Mathematics</category>
+      <description>Against the MIT Algorithm Wiki&#x27;s 237 problems, djbinder counts results improving a best-known worst-case running time rising from about one every two and a half months in 2015–2025 to more than one a day since October 2026, roughly a 95-fold increase. Thirty-three of the 46 problems improved since 2015 got a faster algorithm in the last three months, though the latest results are not yet peer…</description>
+      <content:encoded><![CDATA[<p>Against the MIT Algorithm Wiki&#x27;s 237 problems, djbinder counts results improving a best-known worst-case running time rising from about one every two and a half months in 2015–2025 to <a href="https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god">more than one a day since October 2026</a>, roughly a 95-fold increase. Thirty-three of the 46 problems improved since 2015 got a faster algorithm in the last three months, though the latest results are not yet peer reviewed and almost all of 2026&#x27;s new algorithms are “galactic,” winning only on astronomically large inputs.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Online scam profits now surpass the narcotics trade</title>
+      <link>https://www.wsj.com/business/media/how-online-scams-grew-into-the-worlds-most-profitable-crime-0d5788f0</link>
+      <guid isPermaLink="false">0f2cb4e0-6ace-4f48-b54f-98955b31dc23</guid>
+      <pubDate>Sat, 26 Dec 2026 14:58:50 GMT</pubDate>
+      <category>Tech news</category>
+      <description>Online scams generate as much as $500 billion a year by some estimates, the Wall Street Journal reports. Pressure on the large Southeast Asian compounds has pushed syndicates into smaller sites, including prisons in Russia, South Africa, Colombia, and the United States.</description>
+      <content:encoded><![CDATA[<p>Online scams generate as much as $500 billion a year by some estimates, the <a href="https://www.wsj.com/business/media/how-online-scams-grew-into-the-worlds-most-profitable-crime-0d5788f0">Wall Street Journal</a> reports. Pressure on the large Southeast Asian compounds has pushed syndicates into smaller sites, including prisons in Russia, South Africa, Colombia, and the United States.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The lobster philosopher AI labs are calling</title>
+      <link>https://www.bloomberg.com/opinion/articles/2026-12-23/ai-s-next-big-leap-on-sentience-is-shrouded-in-silicon-valley-secrecy</link>
+      <guid isPermaLink="false">07de1111-3f45-4891-9c1c-4c9139cb6eb2</guid>
+      <pubDate>Sat, 26 Dec 2026 14:58:34 GMT</pubDate>
+      <category>Philosophy</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/07de1111-3f45-4891-9c1c-4c9139cb6eb2.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/07de1111-3f45-4891-9c1c-4c9139cb6eb2.jpg"/>
+      <description>Jonathan Birch, whose UK government review led Britain to recognize lobsters and other invertebrates as sentient, told Parmy Olson that AI companies&#x27; secrecy blocks the internal evidence needed to judge whether models can feel pleasure or pain. Because a model that knows it is being evaluated can game the test, Birch wants access to its inner workings from labs he says are “not really playing the…</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/07de1111-3f45-4891-9c1c-4c9139cb6eb2.jpg" alt="The lobster philosopher AI labs are calling"/></p>
+<p>Jonathan Birch, whose UK government review led Britain to recognize lobsters and other invertebrates as sentient, told Parmy Olson that <a href="https://www.bloomberg.com/opinion/articles/2026-12-23/ai-s-next-big-leap-on-sentience-is-shrouded-in-silicon-valley-secrecy">AI companies&#x27; secrecy</a> blocks the internal evidence needed to judge whether models can feel pleasure or pain. Because a model that knows it is being evaluated can game the test, Birch wants access to its inner workings from labs he says are “not really playing the game of science as usual.”</p>]]></content:encoded>
+    </item>
     <item>
       <title>Chip controls could delay Xi and lower Taiwan risk — Techmeme</title>
       <link>https://www.noahpinion.blog/p/export-controls-can-help-prevent</link>
@@ -1185,24 +1215,6 @@
       <category>Tech news</category>
       <description>In Derek Thompson&#x27;s Verasight survey, 36% of adults aged 18 to 29 wished they had spent a lot or all of their free time differently. Thompson calls the pattern Type III fun: mildly diverting in the moment and consistently regretted afterward.</description>
       <content:encoded><![CDATA[<p>In <a href="https://www.derekthompson.org/p/the-regret-economy">Derek Thompson&#x27;s Verasight survey</a>, 36% of adults aged 18 to 29 wished they had spent a lot or all of their free time differently. Thompson calls the pattern Type III fun: mildly diverting in the moment and consistently regretted afterward.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Star pairs hint at a break with Newtonian gravity</title>
-      <link>https://phys.org/news/2026-12-3d-star-pairs-hint-newtonian.html</link>
-      <guid isPermaLink="false">ae322333-45b4-4c5e-96bb-a9fe25301517</guid>
-      <pubDate>Sat, 12 Dec 2026 22:35:19 GMT</pubDate>
-      <category>Nature of reality</category>
-      <description>Bayesian modeling of 36 wide binaries found two pairs moving faster than Newtonian escape speed allows. Across the sample, gravity&#x27;s strength came in at 1.32 to 2.07 times Newton&#x27;s value at 95% confidence.</description>
-      <content:encoded><![CDATA[<p>Bayesian modeling of 36 wide binaries found <a href="https://phys.org/news/2026-12-3d-star-pairs-hint-newtonian.html">two pairs moving faster than Newtonian escape speed allows</a>. Across the sample, gravity&#x27;s strength came in at 1.32 to 2.07 times Newton&#x27;s value at 95% confidence.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Seal the Deal&#x27;s leaked list triples its price in reprints</title>
-      <link>https://www.mtgoracle.gg/news/nauctis-commander-decks</link>
-      <guid isPermaLink="false">b2ba5b71-25d3-4f63-8151-ad4dac05d2c7</guid>
-      <pubDate>Sat, 12 Dec 2026 15:28:30 GMT</pubDate>
-      <category>Magic: The Gathering</category>
-      <description>A full 100-card Seal the Deal list has leaked, unconfirmed by Wizards. The existing cards in it priced at $151.27 cheapest non-foil on Scryfall on December 12.</description>
-      <content:encoded><![CDATA[<p>A <a href="https://www.mtgoracle.gg/news/nauctis-commander-decks">full 100-card Seal the Deal list</a> has leaked, unconfirmed by Wizards. The existing cards in it priced at $151.27 cheapest non-foil on Scryfall on December 12.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
