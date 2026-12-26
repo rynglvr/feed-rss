@@ -5,8 +5,20 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 23:57:18 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:59:18 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Statistics: The Bootstrap — Daily Learning</title>
+      <link>https://www.mlvisualization.com/visualizations/bootstrapping</link>
+      <guid isPermaLink="false">b2fd02bd-84ba-4f9f-94b3-d91f8732cfd4</guid>
+      <pubDate>Sat, 26 Dec 2026 14:58:18 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/b2fd02bd-84ba-4f9f-94b3-d91f8732cfd4.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/b2fd02bd-84ba-4f9f-94b3-d91f8732cfd4.png"/>
+      <description>The bootstrap estimates how uncertain a result is by resampling your own data, with replacement, thousands of times and recomputing the statistic each time; say a betting model went 58-for-100, each resample draws 100 results from those same 58 wins and 42 losses, so some resamples land at 51 wins and others at 65, and that spread approximates the sampling uncertainty around 58%. It shines when…</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/b2fd02bd-84ba-4f9f-94b3-d91f8732cfd4.png" alt="Statistics: The Bootstrap — Daily Learning"/></p>
+<p>The bootstrap estimates how uncertain a result is by <a href="https://www.mlvisualization.com/visualizations/bootstrapping">resampling your own data</a>, with replacement, thousands of times and recomputing the statistic each time; say a betting model went 58-for-100, each resample draws 100 results from those same 58 wins and 42 losses, so some resamples land at 51 wins and others at 65, and that spread approximates the sampling uncertainty around 58%. It shines when there&#x27;s no clean formula for a statistic — a median, a Sharpe ratio, a poker win rate with a few huge pots — because the computer does the algebra by brute force, but it can&#x27;t invent information you never collected: if your original 100 bets were all against weak opponents, every resample inherits that bias, so think of it as asking, &#x27;If the world looked exactly like my sample, how much would my answer wobble?&#x27; — a powerful question, as long as you remember the &#x27;if.&#x27;</p>]]></content:encoded>
+    </item>
     <item>
       <title>Statistics: Stein&#x27;s Paradox — Daily Learning</title>
       <link>https://arthurslin.github.io/knowledge-engine/posts/steins-paradox/</link>
