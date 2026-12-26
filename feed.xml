@@ -5,8 +5,38 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:59:18 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 23:57:16 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Small-business AI ads are meeting consumer backlash</title>
+      <link>https://www.techmeme.com/261226/p8#a261226p8</link>
+      <guid isPermaLink="false">a177b4be-3d7c-44e5-b336-d045dbebd981</guid>
+      <pubDate>Sat, 26 Dec 2026 23:01:02 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a177b4be-3d7c-44e5-b336-d045dbebd981.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a177b4be-3d7c-44e5-b336-d045dbebd981.jpg"/>
+      <description>Small businesses are increasingly creating promotional materials with generative AI, according to Financial Times reporting picked up by Techmeme. Canva found 74% of consumers lose interest in brands that feel overly AI-generated.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/a177b4be-3d7c-44e5-b336-d045dbebd981.jpg" alt="Small-business AI ads are meeting consumer backlash"/></p>
+<p>Small businesses are increasingly creating promotional materials with generative AI, according to Financial Times reporting <a href="https://www.techmeme.com/261226/p8#a261226p8">picked up by Techmeme</a>. Canva found 74% of consumers lose interest in brands that feel overly AI-generated.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Moats, IDEs, SwiftUI over; open source dying — Techmeme</title>
+      <link>https://www.techmeme.com/261226/p9#a261226p9</link>
+      <guid isPermaLink="false">a868fff1-eca8-4cdb-867b-d131233f857c</guid>
+      <pubDate>Sat, 26 Dec 2026 23:00:39 GMT</pubDate>
+      <category>Tech news</category>
+      <description>Steven Troughton-Smith argues in “End Of An Era” on Techmeme that agent-driven development has left software with no technical moats. His proof is a from-scratch iPhone 5 emulator, built with Codex and GPT-6.1 Sol, that booted iOS 6 within a day.</description>
+      <content:encoded><![CDATA[<p>Steven Troughton-Smith argues in <a href="https://www.techmeme.com/261226/p9#a261226p9">“End Of An Era” on Techmeme</a> that agent-driven development has left software with no technical moats. His proof is a from-scratch iPhone 5 emulator, built with Codex and GPT-6.1 Sol, that booted iOS 6 within a day.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>New fragment of oldest Revelation manuscript identified in Cairo</title>
+      <link>https://www.thearchaeologist.org/blog/papyrus-98-book-of-revelation-new-fragment</link>
+      <guid isPermaLink="false">04c222ac-e472-4185-9ddc-02559655d294</guid>
+      <pubDate>Sat, 26 Dec 2026 22:34:31 GMT</pubDate>
+      <category>Ancient manuscripts</category>
+      <description>The Cairo strip carries Revelation 2:2–3 in Greek on the back of a used legal document. It picks up almost exactly where the previously known fragment stops.</description>
+      <content:encoded><![CDATA[<p>The Cairo strip carries Revelation 2:2–3 in Greek <a href="https://www.thearchaeologist.org/blog/papyrus-98-book-of-revelation-new-fragment">on the back of a used legal document</a>. It picks up almost exactly where the previously known fragment stops.</p>]]></content:encoded>
+    </item>
     <item>
       <title>O(my god) — LessWrong</title>
       <link>https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god</link>
@@ -688,11 +718,8 @@
       <guid isPermaLink="false">9a487703-6dd4-4759-ae9c-bd338c98d62e</guid>
       <pubDate>Fri, 18 Dec 2026 23:38:46 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9a487703-6dd4-4759-ae9c-bd338c98d62e.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9a487703-6dd4-4759-ae9c-bd338c98d62e.jpg"/>
       <description>Elad Gil argues in AI 10X in 2027 that AI capabilities are compounding on an exponent while adoption stays roughly linear, so frontier labs keep pulling away from everyone else. His sharpest 2027 call is organizational: default agent swarms, coordinated teams rather than a single assistant, arriving in tech companies first.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9a487703-6dd4-4759-ae9c-bd338c98d62e.jpg" alt="Elad Gil sees AI compounding past linear adoption in 2027"/></p>
-<p>Elad Gil argues in <a href="https://blog.eladgil.com/p/ai-10x-in-2027">AI 10X in 2027</a> that AI capabilities are compounding on an exponent while adoption stays roughly linear, so frontier labs keep pulling away from everyone else. His sharpest 2027 call is organizational: default agent swarms, coordinated teams rather than a single assistant, arriving in tech companies first.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Elad Gil argues in <a href="https://blog.eladgil.com/p/ai-10x-in-2027">AI 10X in 2027</a> that AI capabilities are compounding on an exponent while adoption stays roughly linear, so frontier labs keep pulling away from everyone else. His sharpest 2027 call is organizational: default agent swarms, coordinated teams rather than a single assistant, arriving in tech companies first.</p>]]></content:encoded>
     </item>
     <item>
       <title>Three clear the evening bar</title>
@@ -1188,33 +1215,6 @@
       <category>Horror books</category>
       <description>The Philosophy of Time Travel takes its name from Roberta Sparrow&#x27;s book inside the 2001 film. Richard Kelly frames it as a procedural about whether Donnie&#x27;s death was an accident at all.</description>
       <content:encoded><![CDATA[<p><a href="https://ihorror.com/donnie-darko-sequel-novel-philosophy-of-time-travel/">The Philosophy of Time Travel</a> takes its name from Roberta Sparrow&#x27;s book inside the 2001 film. Richard Kelly frames it as a procedural about whether Donnie&#x27;s death was an accident at all.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>J. Cole&#x27;s first stadium headline show streams again tonight</title>
-      <link>https://peakstan.com/news/j-cole-opens-first-ever-stadium-show-with-39-intro-in-johannesburg</link>
-      <guid isPermaLink="false">d3ed7281-db4d-4516-ba9f-68150bdd6cab</guid>
-      <pubDate>Sat, 12 Dec 2026 23:30:24 GMT</pubDate>
-      <category>Hip hop</category>
-      <description>Cole opened with “39 Intro” at FNB Stadium in Johannesburg today to close The Fall-Off World Tour. A 24-hour rebroadcast and on-demand version follow tonight after the Amazon Music livestream.</description>
-      <content:encoded><![CDATA[<p>Cole <a href="https://peakstan.com/news/j-cole-opens-first-ever-stadium-show-with-39-intro-in-johannesburg">opened with “39 Intro” at FNB Stadium in Johannesburg</a> today to close The Fall-Off World Tour. A 24-hour rebroadcast and on-demand version follow tonight after the Amazon Music livestream.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>New Jersey&#x27;s online gambling boom faces a crisis</title>
-      <link>https://www.nbcnews.com/news/us-news/sports-betting-online-gambling-new-jersey-addiction-rcna612631</link>
-      <guid isPermaLink="false">9f15f3af-ab07-4bd4-b012-c9f6d3ec9f4f</guid>
-      <pubDate>Sat, 12 Dec 2026 23:02:13 GMT</pubDate>
-      <category>Online gambling</category>
-      <description>NBC News&#x27;s eight-month investigation, published December 11, found hundreds of residents with gambling losses have declared bankruptcy. In October, Attorney General Jennifer Davenport made data-driven responsible-gaming rules mandatory, requiring online operators to flag at-risk patrons for escalating intervention.</description>
-      <content:encoded><![CDATA[<p>NBC News&#x27;s <a href="https://www.nbcnews.com/news/us-news/sports-betting-online-gambling-new-jersey-addiction-rcna612631">eight-month investigation</a>, published December 11, found hundreds of residents with gambling losses have declared bankruptcy. In October, Attorney General Jennifer Davenport made data-driven responsible-gaming rules mandatory, requiring online operators to flag at-risk patrons for escalating intervention.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Instagram, TikTok, Facebook and gambling top free-time regret</title>
-      <link>https://www.derekthompson.org/p/the-regret-economy</link>
-      <guid isPermaLink="false">3635c376-6662-43d1-bd20-e68b370911b2</guid>
-      <pubDate>Sat, 12 Dec 2026 23:01:00 GMT</pubDate>
-      <category>Tech news</category>
-      <description>In Derek Thompson&#x27;s Verasight survey, 36% of adults aged 18 to 29 wished they had spent a lot or all of their free time differently. Thompson calls the pattern Type III fun: mildly diverting in the moment and consistently regretted afterward.</description>
-      <content:encoded><![CDATA[<p>In <a href="https://www.derekthompson.org/p/the-regret-economy">Derek Thompson&#x27;s Verasight survey</a>, 36% of adults aged 18 to 29 wished they had spent a lot or all of their free time differently. Thompson calls the pattern Type III fun: mildly diverting in the moment and consistently regretted afterward.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
