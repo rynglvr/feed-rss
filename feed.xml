@@ -5,8 +5,44 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 16:00:02 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:57:22 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Trump won&#x27;t sign chip export bill, but will let it pass — Techmeme</title>
+      <link>https://www.cnn.com/2026/12/27/politics/trump-ai-chip-bill?cid=external-feeds_iluminar_meta</link>
+      <guid isPermaLink="false">48e885b5-646e-4056-a060-b86aaaee9ac8</guid>
+      <pubDate>Sun, 27 Dec 2026 23:21:42 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/48e885b5-646e-4056-a060-b86aaaee9ac8.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/48e885b5-646e-4056-a060-b86aaaee9ac8.jpg"/>
+      <description>President Donald Trump reversed his Thursday pledge to sign the bill limiting advanced-chip exports, saying Sunday he will take no action and let it become law without his signature. He called it “misguided Legislation” that would do “serious damage” to US-China ties. The unanimously passed bill restricts U.S. licenses for the most advanced AI chips bound for China, Cuba, Iran, Russia and North…</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/48e885b5-646e-4056-a060-b86aaaee9ac8.jpg" alt="Trump won&#x27;t sign chip export bill, but will let it pass — Techmeme"/></p>
+<p>President Donald Trump reversed his Thursday pledge to sign <a href="https://www.cnn.com/2026/12/27/politics/trump-ai-chip-bill?cid=external-feeds_iluminar_meta">the bill limiting advanced-chip exports</a>, saying Sunday he will take no action and let it become law without his signature. He called it “misguided Legislation” that would do “serious damage” to US-China ties. The unanimously passed bill restricts U.S. licenses for the most advanced AI chips bound for China, Cuba, Iran, Russia and North Korea, and requires location-based security mechanisms to help detect smuggling. Going unsigned lets Trump register dissent without risking a veto override, so the restrictions take effect even as he disowns them.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Insurance on Oracle, Meta, Nvidia bonds hits record prices</title>
+      <link>https://www.techmeme.com/261227/p11#a261227p11</link>
+      <guid isPermaLink="false">5993b7b0-9845-4024-97f0-392aabedf75c</guid>
+      <pubDate>Sun, 27 Dec 2026 23:06:10 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5993b7b0-9845-4024-97f0-392aabedf75c.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5993b7b0-9845-4024-97f0-392aabedf75c.jpg"/>
+      <description>Five-year insurance on Oracle debt climbed above 420 basis points in December for the first time. Morgan Stanley puts average weekly trading in hyperscaler credit-default swaps in 2026 at more than six times the 2025 level.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5993b7b0-9845-4024-97f0-392aabedf75c.jpg" alt="Insurance on Oracle, Meta, Nvidia bonds hits record prices"/></p>
+<p>Five-year insurance on Oracle debt <a href="https://www.techmeme.com/261227/p11#a261227p11">climbed above 420 basis points in December</a> for the first time. Morgan Stanley puts average weekly trading in hyperscaler credit-default swaps in 2026 at more than six times the 2025 level.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>ARTEX attack put Orlando Health on pen and paper — Techmeme</title>
+      <link>https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</link>
+      <guid isPermaLink="false">c27a10bc-9057-4efd-8b5c-183d5763fe66</guid>
+      <pubDate>Sun, 27 Dec 2026 22:59:02 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c27a10bc-9057-4efd-8b5c-183d5763fe66.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c27a10bc-9057-4efd-8b5c-183d5763fe66.jpg"/>
+      <description>Orlando Health says it purposefully took select technology systems offline on the evening of December 20 while defending against ARTEX, an AI-enabled hacking tool. Recovery could take anywhere from a few days to several weeks.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/c27a10bc-9057-4efd-8b5c-183d5763fe66.jpg" alt="ARTEX attack put Orlando Health on pen and paper — Techmeme"/></p>
+<p>Orlando Health says it <a href="https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/">purposefully took select technology systems offline on the evening of December 20</a> while defending against ARTEX, an AI-enabled hacking tool. Recovery could take anywhere from a few days to several weeks.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Banks red-team with ARTEX as AI attacks strain CrowdStrike</title>
       <link>https://www.techmeme.com/261227/p7#a261227p7</link>
@@ -625,11 +661,8 @@
       <guid isPermaLink="false">894cab1d-94cd-4ab9-83ab-a367752ae526</guid>
       <pubDate>Sun, 20 Dec 2026 14:58:21 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/894cab1d-94cd-4ab9-83ab-a367752ae526.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/894cab1d-94cd-4ab9-83ab-a367752ae526.jpg"/>
       <description>S&amp;P Global estimates 60% to 80% of India&#x27;s operating data centres are projected to face high water stress this decade. In Maharashtra, mega projects including Amazon&#x27;s will not receive final clearance until an expert committee reports.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/894cab1d-94cd-4ab9-83ab-a367752ae526.jpg" alt="India&#x27;s data centre build-out hits a water backlash"/></p>
-<p>S&amp;P Global estimates <a href="https://www.ft.com/content/5657c186-1397-478a-9a56-86d09ea0ecbf">60% to 80% of India&#x27;s operating data centres</a> are projected to face high water stress this decade. In Maharashtra, mega projects including Amazon&#x27;s will not receive final clearance until an expert committee reports.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>S&amp;P Global estimates <a href="https://www.ft.com/content/5657c186-1397-478a-9a56-86d09ea0ecbf">60% to 80% of India&#x27;s operating data centres</a> are projected to face high water stress this decade. In Maharashtra, mega projects including Amazon&#x27;s will not receive final clearance until an expert committee reports.</p>]]></content:encoded>
     </item>
     <item>
       <title>First polynomial-time posterior sampler for Gaussian mixtures</title>
@@ -637,11 +670,8 @@
       <guid isPermaLink="false">9dcd5657-158d-4b9f-b39d-784b3a7867e8</guid>
       <pubDate>Sun, 20 Dec 2026 14:31:04 GMT</pubDate>
       <category>Bayesian statistics</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9dcd5657-158d-4b9f-b39d-784b3a7867e8.webp" type="image/webp" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9dcd5657-158d-4b9f-b39d-784b3a7867e8.webp"/>
       <description>A new algorithm samples Gaussian mixture posteriors in polynomial time at any noise level, including where recovering the clusters themselves is provably impossible. The same toolkit also yields a posterior sampler for mixtures of linear regressions.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/9dcd5657-158d-4b9f-b39d-784b3a7867e8.webp" alt="First polynomial-time posterior sampler for Gaussian mixtures"/></p>
-<p>A <a href="https://arxiv.org/abs/2612.29319">new algorithm</a> samples Gaussian mixture posteriors in polynomial time at any noise level, including where recovering the clusters themselves is provably impossible. The same toolkit also yields a posterior sampler for mixtures of linear regressions.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>A <a href="https://arxiv.org/abs/2612.29319">new algorithm</a> samples Gaussian mixture posteriors in polynomial time at any noise level, including where recovering the clusters themselves is provably impossible. The same toolkit also yields a posterior sampler for mixtures of linear regressions.</p>]]></content:encoded>
     </item>
     <item>
       <title>Two clear the evening bar</title>
@@ -667,11 +697,8 @@
       <guid isPermaLink="false">54cf0b4f-5478-4700-9efc-cb18bf0456dd</guid>
       <pubDate>Sat, 19 Dec 2026 23:09:04 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/54cf0b4f-5478-4700-9efc-cb18bf0456dd.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/54cf0b4f-5478-4700-9efc-cb18bf0456dd.png"/>
       <description>Functions carry requires and ensures contracts that become proof obligations before compilation to an x86 Linux executable. Anthropic calls it an unaudited research preview it will not maintain.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/54cf0b4f-5478-4700-9efc-cb18bf0456dd.png" alt="Anthropic releases Rattle, a verified Rust-like language"/></p>
-<p>Functions carry <code>requires</code> and <code>ensures</code> contracts that become proof obligations before compilation to an x86 Linux executable. Anthropic calls it an <a href="https://thenewstack.io/anthropic-rattle-verified-language/">unaudited research preview</a> it will not maintain.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Functions carry <code>requires</code> and <code>ensures</code> contracts that become proof obligations before compilation to an x86 Linux executable. Anthropic calls it an <a href="https://thenewstack.io/anthropic-rattle-verified-language/">unaudited research preview</a> it will not maintain.</p>]]></content:encoded>
     </item>
     <item>
       <title>Four clear the morning bar</title>
@@ -1203,15 +1230,6 @@
       <category>Daily digest</category>
       <description>All four Nauctis Commander decks have leaked without confirmation from Wizards of the Coast, two as full 100-card lists and the other two incomplete or oversized, and if quantum-collapse models are right, new calculations suggest time itself carries an intrinsic uncertainty far below anything measurable. The Geminids peak tonight around 3 a.m. at about 50 meteors per hour under dark skies, though…</description>
       <content:encoded><![CDATA[<p>All four <a href="https://www.mtgoracle.gg/news/nauctis-commander-decklists-leaked.html">Nauctis Commander decks have leaked</a> without confirmation from Wizards of the Coast, two as full 100-card lists and the other two incomplete or oversized, and if quantum-collapse models are right, <a href="https://sciencedaily.com/releases/2026/12/261212222916.htm">new calculations</a> suggest time itself carries an intrinsic uncertainty far below anything measurable. The <a href="https://www.beaconjournal.com/story/lifestyle/nature-wildlife/2026/12/13/geminid-meteor-shower-timing-tips/93175688007/">Geminids peak tonight</a> around 3 a.m. at about 50 meteors per hour under dark skies, though the <a href="https://weather.com/us/co/city/longmont/hourbyhour">Longmont forecast</a> is mostly cloudy, so it is worth a look only if the clouds break.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Reproducing 28 Blacklight pseudorandom &quot;data&quot; findings — LessWrong</title>
-      <link>https://www.lesswrong.com/posts/T9eCXfFLJxgp7Q98a/reproducing-28-blacklight-pseudorandom-data-findings</link>
-      <guid isPermaLink="false">c0767e63-516a-4880-ad8f-08bfd4b387b4</guid>
-      <pubDate>Sun, 13 Dec 2026 15:02:36 GMT</pubDate>
-      <category>Science</category>
-      <description>A LessWrong author used Claude Code to test a random sample of Blacklight&#x27;s claims and reproduced 28 of 38 findings fully or partially. In a 2026 Nature protein-cage paper from David Baker&#x27;s lab, three 150-value blocks in a central figure fit NumPy&#x27;s np.random.normal sequence under seed 42 at correlations above 0.99.</description>
-      <content:encoded><![CDATA[<p>A <a href="https://www.lesswrong.com/posts/T9eCXfFLJxgp7Q98a/reproducing-28-blacklight-pseudorandom-data-findings">LessWrong author</a> used Claude Code to test a random sample of Blacklight&#x27;s claims and reproduced 28 of 38 findings fully or partially. In a 2026 Nature protein-cage paper from David Baker&#x27;s lab, three 150-value blocks in a central figure fit NumPy&#x27;s <code>np.random.normal</code> sequence under seed 42 at correlations above 0.99.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
