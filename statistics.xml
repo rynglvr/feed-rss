@@ -5,8 +5,20 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 23:57:16 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 16:00:02 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Statistics: Simpson&#x27;s Paradox — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Simpson&#x27;s_paradox</link>
+      <guid isPermaLink="false">76ec1aa6-cfbc-421b-92ca-d4899544be88</guid>
+      <pubDate>Sun, 27 Dec 2026 14:58:03 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/76ec1aa6-cfbc-421b-92ca-d4899544be88.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/76ec1aa6-cfbc-421b-92ca-d4899544be88.png"/>
+      <description>A treatment can win on recovery for both mild and severe cases yet lose overall, about 55% to 71%, in this reversal. Pooling lets the larger subgroup pull each weighted average harder, here mostly severe cases for treatment and mostly mild ones for control, so ask what hidden grouping variable, whether severity, opponent strength, poker stakes level, or traffic source, might be doing the work.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/76ec1aa6-cfbc-421b-92ca-d4899544be88.png" alt="Statistics: Simpson&#x27;s Paradox — Daily Learning"/></p>
+<p>A treatment can win on recovery for both mild and severe cases yet lose overall, about 55% to 71%, in this <a href="https://en.wikipedia.org/wiki/Simpson&#x27;s_paradox">reversal</a>. Pooling lets the larger subgroup pull each weighted average harder, here mostly severe cases for treatment and mostly mild ones for control, so ask what hidden grouping variable, whether severity, opponent strength, poker stakes level, or traffic source, might be doing the work.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Statistics: The Bootstrap — Daily Learning</title>
       <link>https://www.mlvisualization.com/visualizations/bootstrapping</link>
