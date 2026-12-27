@@ -5,8 +5,32 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 23:57:16 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 16:00:02 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Banks red-team with ARTEX as AI attacks strain CrowdStrike</title>
+      <link>https://www.techmeme.com/261227/p7#a261227p7</link>
+      <guid isPermaLink="false">5d5b9962-5365-478b-b804-a66575012e5f</guid>
+      <pubDate>Sun, 27 Dec 2026 14:59:00 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5d5b9962-5365-478b-b804-a66575012e5f.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5d5b9962-5365-478b-b804-a66575012e5f.jpg"/>
+      <description>Industry experts say cyber-response groups such as CrowdStrike face extreme workloads as banks battle AI-driven attacks, with financial institutions under particularly intense fire because of the money they hold. Some banks are now red-teaming their own defenses using ARTEX.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/5d5b9962-5365-478b-b804-a66575012e5f.jpg" alt="Banks red-team with ARTEX as AI attacks strain CrowdStrike"/></p>
+<p>Industry experts say cyber-response groups such as CrowdStrike face <a href="https://www.techmeme.com/261227/p7#a261227p7">extreme workloads as banks battle AI-driven attacks</a>, with financial institutions under particularly intense fire because of the money they hold. Some banks are now red-teaming their own defenses using ARTEX.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Gulf AI faces Iranian drones and tighter U.S. chip controls</title>
+      <link>https://www.techmeme.com/261227/p8#a261227p8</link>
+      <guid isPermaLink="false">dc2dce6b-bc33-438a-8f08-268bd9688720</guid>
+      <pubDate>Sun, 27 Dec 2026 14:57:46 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/dc2dce6b-bc33-438a-8f08-268bd9688720.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/dc2dce6b-bc33-438a-8f08-268bd9688720.jpg"/>
+      <description>Gulf governments and U.S. technology firms are weighing smaller, anti-drone-equipped clusters and underground facilities after Iranian strikes on U.S.-linked technology sites. November Commerce Department rules let only UAE government agencies and G42 and Core42 receive advanced chips without further approval.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/dc2dce6b-bc33-438a-8f08-268bd9688720.jpg" alt="Gulf AI faces Iranian drones and tighter U.S. chip controls"/></p>
+<p>Gulf governments and U.S. technology firms are <a href="https://www.techmeme.com/261227/p8#a261227p8">weighing smaller, anti-drone-equipped clusters and underground facilities</a> after Iranian strikes on U.S.-linked technology sites. November Commerce Department rules let only UAE government agencies and G42 and Core42 receive advanced chips without further approval.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Small-business AI ads are meeting consumer backlash</title>
       <link>https://www.techmeme.com/261226/p8#a261226p8</link>
@@ -1188,33 +1212,6 @@
       <category>Science</category>
       <description>A LessWrong author used Claude Code to test a random sample of Blacklight&#x27;s claims and reproduced 28 of 38 findings fully or partially. In a 2026 Nature protein-cage paper from David Baker&#x27;s lab, three 150-value blocks in a central figure fit NumPy&#x27;s np.random.normal sequence under seed 42 at correlations above 0.99.</description>
       <content:encoded><![CDATA[<p>A <a href="https://www.lesswrong.com/posts/T9eCXfFLJxgp7Q98a/reproducing-28-blacklight-pseudorandom-data-findings">LessWrong author</a> used Claude Code to test a random sample of Blacklight&#x27;s claims and reproduced 28 of 38 findings fully or partially. In a 2026 Nature protein-cage paper from David Baker&#x27;s lab, three 150-value blocks in a central figure fit NumPy&#x27;s <code>np.random.normal</code> sequence under seed 42 at correlations above 0.99.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>US PC prices up 10.5% in a year, over twice inflation</title>
-      <link>https://www.techmeme.com/261213/p13#a261213p13</link>
-      <guid isPermaLink="false">2ca9d6b6-1c88-4ba9-bef6-d0180fb5b0fa</guid>
-      <pubDate>Sun, 13 Dec 2026 14:58:28 GMT</pubDate>
-      <category>Tech news</category>
-      <description>The eurozone rise was steeper still, at more than 13% in the year to October, in a Financial Times analysis reported by Techmeme. Memory makers shifting production toward chips for AI servers have left less capacity for the conventional chips used in laptops and smartphones.</description>
-      <content:encoded><![CDATA[<p>The eurozone rise was steeper still, at more than 13% in the year to October, in a <a href="https://www.techmeme.com/261213/p13#a261213p13">Financial Times analysis reported by Techmeme</a>. Memory makers shifting production toward chips for AI servers have left less capacity for the conventional chips used in laptops and smartphones.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Harvard&#x27;s Math 55 hits record 70 students as AI transforms math</title>
-      <link>https://www.techmeme.com/261213/p12#a261213p12</link>
-      <guid isPermaLink="false">271f7015-e6af-4dbb-b39c-a3fc8ac6a132</guid>
-      <pubDate>Sun, 13 Dec 2026 14:58:07 GMT</pubDate>
-      <category>Tech news</category>
-      <description>The record 70 students are up from 11 twenty years ago in the Harvard course reputed to be the world&#x27;s hardest math class. The Wall Street Journal places the surge amid the “mathocalypse,” including alumnus Levent Alpöge using Claude in a claimed proof of the Riemann hypothesis.</description>
-      <content:encoded><![CDATA[<p>The <a href="https://www.techmeme.com/261213/p12#a261213p12">record 70 students</a> are up from 11 twenty years ago in the Harvard course reputed to be the world&#x27;s hardest math class. The Wall Street Journal places the surge amid the “mathocalypse,” including alumnus Levent Alpöge using Claude in a claimed proof of the Riemann hypothesis.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>The Donnie Darko sequel arrives December 15 as a novel</title>
-      <link>https://ihorror.com/donnie-darko-sequel-novel-philosophy-of-time-travel/</link>
-      <guid isPermaLink="false">fd9d583c-410c-4c10-8dfc-1daefcb9eef3</guid>
-      <pubDate>Sun, 13 Dec 2026 10:35:39 GMT</pubDate>
-      <category>Horror books</category>
-      <description>The Philosophy of Time Travel takes its name from Roberta Sparrow&#x27;s book inside the 2001 film. Richard Kelly frames it as a procedural about whether Donnie&#x27;s death was an accident at all.</description>
-      <content:encoded><![CDATA[<p><a href="https://ihorror.com/donnie-darko-sequel-novel-philosophy-of-time-travel/">The Philosophy of Time Travel</a> takes its name from Roberta Sparrow&#x27;s book inside the 2001 film. Richard Kelly frames it as a procedural about whether Donnie&#x27;s death was an accident at all.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
