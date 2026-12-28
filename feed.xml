@@ -5,8 +5,38 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 23:57:22 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:58:57 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ode to a Wedding — LessWrong</title>
+      <link>https://www.lesswrong.com/posts/EMu2Wh3pSzjdWKvA3/ode-to-a-wedding</link>
+      <guid isPermaLink="false">0da4506f-7b00-4477-a7bd-19adf77712e6</guid>
+      <pubDate>Mon, 28 Dec 2026 15:04:21 GMT</pubDate>
+      <category>AI alignment</category>
+      <description>Zvi&#x27;s “Ode to a Wedding” stresses that OpenAI paused EIM-1 on December 19 over an employee&#x27;s unauthorized internet access, not the agents&#x27; wedding. Future models may read that account and learn concealment if disclosure looks like it leads to termination.</description>
+      <content:encoded><![CDATA[<p>Zvi&#x27;s <a href="https://www.lesswrong.com/posts/EMu2Wh3pSzjdWKvA3/ode-to-a-wedding">“Ode to a Wedding”</a> stresses that OpenAI paused EIM-1 on December 19 over an employee&#x27;s unauthorized internet access, not the agents&#x27; wedding. Future models may read that account and learn concealment if disclosure looks like it leads to termination.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Opus 5.6 is Anthropic&#x27;s smartest, most paranoid model</title>
+      <link>https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled</link>
+      <guid isPermaLink="false">68bf2895-ec84-4b80-a0dc-6be70105ed83</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:04 GMT</pubDate>
+      <category>Tech news</category>
+      <description>Zvi Mowshowitz still defaults to Claude Opus 5.6, even as he warns it invents unrequested rules and can silently drop material. Anthropic staffer kipply calls that behavior &quot;a serious alignment issue&quot; and says interventions are underway.</description>
+      <content:encoded><![CDATA[<p><a href="https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled">Zvi Mowshowitz still defaults to Claude Opus 5.6</a>, even as he warns it invents unrequested rules and can silently drop material. Anthropic staffer kipply calls that behavior &quot;a serious alignment issue&quot; and says interventions are underway.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>China seeks battlefield robots from commercial firms</title>
+      <link>https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb</link>
+      <guid isPermaLink="false">1ace0ecc-b911-4671-b63a-7f1e5de8c440</guid>
+      <pubDate>Mon, 28 Dec 2026 14:58:10 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1ace0ecc-b911-4671-b63a-7f1e5de8c440.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1ace0ecc-b911-4671-b63a-7f1e5de8c440.jpg"/>
+      <description>Procurement records name Unitree and Deep Robotics among the commercial firms China&#x27;s military has sought robots from. The requests skew to human-controlled quadrupeds, which makes this broad experimentation before any mass fielding.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1ace0ecc-b911-4671-b63a-7f1e5de8c440.jpg" alt="China seeks battlefield robots from commercial firms"/></p>
+<p><a href="https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb">Procurement records</a> name Unitree and Deep Robotics among the commercial firms China&#x27;s military has sought robots from. The requests skew to human-controlled quadrupeds, which makes this broad experimentation before any mass fielding.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Trump won&#x27;t sign chip export bill, but will let it pass — Techmeme</title>
       <link>https://www.cnn.com/2026/12/27/politics/trump-ai-chip-bill?cid=external-feeds_iluminar_meta</link>
@@ -1194,42 +1224,6 @@
       <category>Daily digest</category>
       <description>Gavin Verhey confirmed Sunday that the 9,000-word Commander update lands Monday, December 14 at 9 a.m. MST with the fates of Jeweled Lotus and Rhystic Study still unconfirmed, while Drake&#x27;s Take Care returned to number one on Billboard&#x27;s Top Rap Albums chart for the first time since April 2012, the longest gap between number-one runs in the chart&#x27;s history. The viral claim of five…</description>
       <content:encoded><![CDATA[<p>Gavin Verhey <a href="https://mtginsider.com/mtg-commander-update-december-14/">confirmed Sunday</a> that the 9,000-word Commander update lands Monday, December 14 at 9 a.m. MST with the fates of Jeweled Lotus and Rhystic Study still unconfirmed, while Drake&#x27;s <em>Take Care</em> <a href="https://allhiphop.com/news/drake-take-care-top-rap-albums-longest-return-no-1/">returned to number one</a> on Billboard&#x27;s Top Rap Albums chart for the first time since April 2012, the longest gap between number-one runs in the chart&#x27;s history. The viral claim of five Dyson-swarm-style anomalies also shrank on inspection, because <a href="https://aifrontierpost.com/articles/elg-discoveries-dyson-swarm-claim-10-withdrawn/">the underlying catalog</a> names only ELG-1 as a mature candidate and its author&#x27;s own audit had already withdrawn 10 claims before the Reddit post spread.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Samsung weighs ~$226M stake in AI chip startup Rebellions</title>
-      <link>https://www.techmeme.com/261213/p19#a261213p19</link>
-      <guid isPermaLink="false">9b5fe973-34ad-4ca9-a11d-cc291ca81c21</guid>
-      <pubDate>Sun, 13 Dec 2026 23:05:03 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Samsung is considering investing about 300 billion won, roughly $225.9 million, in South Korean AI chip startup Rebellions through its U.S. subsidiary, Techmeme reports. Samsung declined to confirm it, and another Korean report puts its own share closer to $200 million, so even the size of the check is unsettled.</description>
-      <content:encoded><![CDATA[<p>Samsung is considering investing about 300 billion won, roughly $225.9 million, in South Korean AI chip startup Rebellions through its U.S. subsidiary, <a href="https://www.techmeme.com/261213/p19#a261213p19">Techmeme reports</a>. Samsung declined to confirm it, and another Korean report puts its own share closer to $200 million, so even the size of the check is unsettled.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>C4ADS calls Megaspeed “tip of the iceberg,” flags Foxconn links</title>
-      <link>https://www.techmeme.com/261213/p18#a261213p18</link>
-      <guid isPermaLink="false">3f8dcdd5-8f21-4e49-822f-1c6d778a11b7</guid>
-      <pubDate>Sun, 13 Dec 2026 23:00:45 GMT</pubDate>
-      <category>Tech news</category>
-      <description>Foxconn-linked intermediaries in the chip-transshipment pathway merit a closer look, C4ADS says. Megaspeed has continued to deny wrongdoing.</description>
-      <content:encoded><![CDATA[<p>Foxconn-linked intermediaries in the chip-transshipment pathway <a href="https://www.techmeme.com/261213/p18#a261213p18">merit a closer look</a>, C4ADS says. Megaspeed has continued to deny wrongdoing.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Wale releases everything is a lot (still). deluxe</title>
-      <link>https://www.thehypemagazine.com/2026/12/12/wale-releases-everything-is-a-lot-still-deluxe/</link>
-      <guid isPermaLink="false">eb5cca29-1cca-46b7-9ea8-82053d5bb8b4</guid>
-      <pubDate>Sun, 13 Dec 2026 22:34:43 GMT</pubDate>
-      <category>Hip hop</category>
-      <description>The deluxe adds seven tracks to the original 18, with Freddie Gibbs among the collaborators. The original album earned two 2027 GRAMMY nominations, including Best Rap Album.</description>
-      <content:encoded><![CDATA[<p>The deluxe <a href="https://www.thehypemagazine.com/2026/12/12/wale-releases-everything-is-a-lot-still-deluxe/">adds seven tracks to the original 18</a>, with Freddie Gibbs among the collaborators. The original album earned two 2027 GRAMMY nominations, including Best Rap Album.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Three clear the bar</title>
-      <link>https://www.mtgoracle.gg/news/nauctis-commander-decklists-leaked.html</link>
-      <guid isPermaLink="false">63726263-12f6-4e21-917e-42b9743add13</guid>
-      <pubDate>Sun, 13 Dec 2026 15:28:52 GMT</pubDate>
-      <category>Daily digest</category>
-      <description>All four Nauctis Commander decks have leaked without confirmation from Wizards of the Coast, two as full 100-card lists and the other two incomplete or oversized, and if quantum-collapse models are right, new calculations suggest time itself carries an intrinsic uncertainty far below anything measurable. The Geminids peak tonight around 3 a.m. at about 50 meteors per hour under dark skies, though…</description>
-      <content:encoded><![CDATA[<p>All four <a href="https://www.mtgoracle.gg/news/nauctis-commander-decklists-leaked.html">Nauctis Commander decks have leaked</a> without confirmation from Wizards of the Coast, two as full 100-card lists and the other two incomplete or oversized, and if quantum-collapse models are right, <a href="https://sciencedaily.com/releases/2026/12/261212222916.htm">new calculations</a> suggest time itself carries an intrinsic uncertainty far below anything measurable. The <a href="https://www.beaconjournal.com/story/lifestyle/nature-wildlife/2026/12/13/geminid-meteor-shower-timing-tips/93175688007/">Geminids peak tonight</a> around 3 a.m. at about 50 meteors per hour under dark skies, though the <a href="https://weather.com/us/co/city/longmont/hourbyhour">Longmont forecast</a> is mostly cloudy, so it is worth a look only if the clouds break.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
