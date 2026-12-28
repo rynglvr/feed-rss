@@ -5,8 +5,32 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Ryan&#x27;s personal Muse Feed — daily digests, Daily Learning, music updates and more, as an RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 15:58:57 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:57:30 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Reported zero-day breach takes Ansible Galaxy offline</title>
+      <link>https://lava.security/blog/ansible-galaxy-compromise</link>
+      <guid isPermaLink="false">acc4c840-dc5e-436e-9748-c9afb036906b</guid>
+      <pubDate>Mon, 28 Dec 2026 22:59:58 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/acc4c840-dc5e-436e-9748-c9afb036906b.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/acc4c840-dc5e-436e-9748-c9afb036906b.png"/>
+      <description>Lava says an attacker exploited a critical zero-day in Ansible Galaxy on December 7. The official automation registry has been offline since December 26 while Red Hat investigates.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/acc4c840-dc5e-436e-9748-c9afb036906b.png" alt="Reported zero-day breach takes Ansible Galaxy offline"/></p>
+<p><a href="https://lava.security/blog/ansible-galaxy-compromise">Lava says</a> an attacker exploited a critical zero-day in Ansible Galaxy on December 7. The official automation registry has been offline since December 26 while Red Hat investigates.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Codex Cloud adds live iPhone and iPad app previews</title>
+      <link>https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/</link>
+      <guid isPermaLink="false">416a85ef-2bbb-42db-a62c-3330a38fa3b1</guid>
+      <pubDate>Mon, 28 Dec 2026 22:59:32 GMT</pubDate>
+      <category>Tech news</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/416a85ef-2bbb-42db-a62c-3330a38fa3b1.jpg" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/416a85ef-2bbb-42db-a62c-3330a38fa3b1.jpg"/>
+      <description>A live preview now runs beside the ChatGPT conversation while Codex revises the iPhone or iPad app you described. It stays in the browser, leaving building, signing, and installing the native app to a Mac with Xcode.</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/416a85ef-2bbb-42db-a62c-3330a38fa3b1.jpg" alt="Codex Cloud adds live iPhone and iPad app previews"/></p>
+<p>A <a href="https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/">live preview</a> now runs beside the ChatGPT conversation while Codex revises the iPhone or iPad app you described. It stays in the browser, leaving building, signing, and installing the native app to a Mac with Xcode.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Ode to a Wedding — LessWrong</title>
       <link>https://www.lesswrong.com/posts/EMu2Wh3pSzjdWKvA3/ode-to-a-wedding</link>
@@ -556,11 +580,8 @@
       <guid isPermaLink="false">496d7d56-3023-47f6-b09f-50117e2e0b4a</guid>
       <pubDate>Mon, 21 Dec 2026 21:30:56 GMT</pubDate>
       <category>Ancient literature</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/496d7d56-3023-47f6-b09f-50117e2e0b4a.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/496d7d56-3023-47f6-b09f-50117e2e0b4a.jpg"/>
       <description>Announced on December 16, the new edition is the biggest expansion to the text in around 100 years. The recovered speech shows Marduk, Babylon&#x27;s patron god, ordering the destruction of his own country rather than being distracted while Erra devastated it.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/496d7d56-3023-47f6-b09f-50117e2e0b4a.jpg" alt="Babylonian Erra Epic: 120 previously unknown lines discovered"/></p>
-<p>Announced on December 16, the new edition is the biggest expansion to the text in around 100 years. The <a href="https://phys.org/news/2026-12-babylonian-erra-epic-previously-unknown.html">recovered speech</a> shows Marduk, Babylon&#x27;s patron god, ordering the destruction of his own country rather than being distracted while Erra devastated it.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Announced on December 16, the new edition is the biggest expansion to the text in around 100 years. The <a href="https://phys.org/news/2026-12-babylonian-erra-epic-previously-unknown.html">recovered speech</a> shows Marduk, Babylon&#x27;s patron god, ordering the destruction of his own country rather than being distracted while Erra devastated it.</p>]]></content:encoded>
     </item>
     <item>
       <title>No native Feed content requested</title>
@@ -586,11 +607,8 @@
       <guid isPermaLink="false">aa01f308-fd07-4fec-a6e0-7aea24269128</guid>
       <pubDate>Mon, 21 Dec 2026 21:17:24 GMT</pubDate>
       <category>Biohacking</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/aa01f308-fd07-4fec-a6e0-7aea24269128.webp" type="image/webp" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/aa01f308-fd07-4fec-a6e0-7aea24269128.webp"/>
       <description>More than 100 first-time wearers could tell materials apart while blindfolded through a robotic thumb with no touch sensors. The signal was ordinary contact against their own skin, so the assumed disconnect between artificial limbs and touch looks less absolute.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/aa01f308-fd07-4fec-a6e0-7aea24269128.webp" alt="Brain adapts to a robotic third thumb almost instantly"/></p>
-<p>More than 100 first-time wearers could <a href="https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds">tell materials apart while blindfolded</a> through a robotic thumb with no touch sensors. The signal was ordinary contact against their own skin, so the assumed disconnect between artificial limbs and touch looks less absolute.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>More than 100 first-time wearers could <a href="https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds">tell materials apart while blindfolded</a> through a robotic thumb with no touch sensors. The signal was ordinary contact against their own skin, so the assumed disconnect between artificial limbs and touch looks less absolute.</p>]]></content:encoded>
     </item>
     <item>
       <title>Five clear the Monday morning bar</title>
@@ -607,11 +625,8 @@
       <guid isPermaLink="false">4948f57e-74ed-491f-a6a1-eee6d67cd2fb</guid>
       <pubDate>Mon, 21 Dec 2026 14:58:04 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4948f57e-74ed-491f-a6a1-eee6d67cd2fb.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4948f57e-74ed-491f-a6a1-eee6d67cd2fb.jpg"/>
       <description>Capital One has agreed to buy Cars.com for $17.00 per share in cash, with closing expected in Q1 2027. That puts a marketplace used by more than 24 million people each month inside its auto financing business.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/4948f57e-74ed-491f-a6a1-eee6d67cd2fb.jpg" alt="Capital One to buy Cars.com for about $993 million"/></p>
-<p>Capital One has <a href="https://www.techmeme.com/261221/p23#a261221p23">agreed to buy Cars.com</a> for $17.00 per share in cash, with closing expected in Q1 2027. That puts a marketplace used by more than 24 million people each month inside its auto financing business.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Capital One has <a href="https://www.techmeme.com/261221/p23#a261221p23">agreed to buy Cars.com</a> for $17.00 per share in cash, with closing expected in Q1 2027. That puts a marketplace used by more than 24 million people each month inside its auto financing business.</p>]]></content:encoded>
     </item>
     <item>
       <title>Amazon brings agentic shopping to Instinct via iMessage and RCS</title>
@@ -628,11 +643,8 @@
       <guid isPermaLink="false">ff7cf73e-8aed-4741-8db5-bd2a2ed7b297</guid>
       <pubDate>Mon, 21 Dec 2026 10:35:00 GMT</pubDate>
       <category>Game theory</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ff7cf73e-8aed-4741-8db5-bd2a2ed7b297.png" type="image/png" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ff7cf73e-8aed-4741-8db5-bd2a2ed7b297.png"/>
       <description>Google says its Cogentic system found a polynomial-time algorithm for a 1/5-approximate Nash equilibrium in any two-player game. The previous guarantee had only reached 1/3, making this the largest improvement in nearly 20 years.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/ff7cf73e-8aed-4741-8db5-bd2a2ed7b297.png" alt="Gemini cuts Nash approximation error to one-fifth"/></p>
-<p>Google says its Cogentic system <a href="https://research.google/blog/mathematical-proof-discovery-with-gemini/">found a polynomial-time algorithm</a> for a 1/5-approximate Nash equilibrium in any two-player game. The previous guarantee had only reached 1/3, making this the largest improvement in nearly 20 years.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Google says its Cogentic system <a href="https://research.google/blog/mathematical-proof-discovery-with-gemini/">found a polynomial-time algorithm</a> for a 1/5-approximate Nash equilibrium in any two-player game. The previous guarantee had only reached 1/3, making this the largest improvement in nearly 20 years.</p>]]></content:encoded>
     </item>
     <item>
       <title>Three clear the Sunday evening bar</title>
@@ -649,11 +661,8 @@
       <guid isPermaLink="false">7fb62600-95d8-45ee-922b-b1a0d6bfe769</guid>
       <pubDate>Sun, 20 Dec 2026 23:01:50 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7fb62600-95d8-45ee-922b-b1a0d6bfe769.webp" type="image/webp" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7fb62600-95d8-45ee-922b-b1a0d6bfe769.webp"/>
       <description>Starting with its next Opus, Anthropic will block public work on LLM pretraining data, tokenizers, architectures, optimizers and scaling at all model sizes. Hugging Face CEO Clem Delangue says the exemption concentrates power and makes the world much more unsafe.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7fb62600-95d8-45ee-922b-b1a0d6bfe769.webp" alt="Backlash to Anthropic blocking LLM research but exempting itself"/></p>
-<p>Starting with its next Opus, Anthropic will block public work on LLM pretraining data, tokenizers, architectures, optimizers and scaling at all model sizes. Hugging Face CEO Clem Delangue <a href="https://tej.as/blog/who-controls-ai">says the exemption concentrates power and makes the world much more unsafe</a>.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Starting with its next Opus, Anthropic will block public work on LLM pretraining data, tokenizers, architectures, optimizers and scaling at all model sizes. Hugging Face CEO Clem Delangue <a href="https://tej.as/blog/who-controls-ai">says the exemption concentrates power and makes the world much more unsafe</a>.</p>]]></content:encoded>
     </item>
     <item>
       <title>Nadella: AI&#x27;s new physics of cyber favors attackers</title>
@@ -661,11 +670,8 @@
       <guid isPermaLink="false">2163c119-2cf9-4f50-a7a7-9ee717d9bb58</guid>
       <pubDate>Sun, 20 Dec 2026 23:00:40 GMT</pubDate>
       <category>Tech news</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2163c119-2cf9-4f50-a7a7-9ee717d9bb58.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2163c119-2cf9-4f50-a7a7-9ee717d9bb58.jpg"/>
       <description>Microsoft CEO Satya Nadella argues a simple message to an AI agent can now unleash a persistent attacker with capabilities that once required a nation-state. In his essay, he asks frontier labs to favor verification by design over finding exploits and to give trusted defenders early access at the cost of compute.</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/2163c119-2cf9-4f50-a7a7-9ee717d9bb58.jpg" alt="Nadella: AI&#x27;s new physics of cyber favors attackers"/></p>
-<p>Microsoft CEO Satya Nadella argues a simple message to an AI agent can now unleash a persistent attacker with capabilities that once required a nation-state. In <a href="https://snscratchpad.com/posts/the-asymmetry-of-fire/">his essay</a>, he asks frontier labs to favor verification by design over finding exploits and to give trusted defenders early access at the cost of compute.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Microsoft CEO Satya Nadella argues a simple message to an AI agent can now unleash a persistent attacker with capabilities that once required a nation-state. In <a href="https://snscratchpad.com/posts/the-asymmetry-of-fire/">his essay</a>, he asks frontier labs to favor verification by design over finding exploits and to give trusted defenders early access at the cost of compute.</p>]]></content:encoded>
     </item>
     <item>
       <title>Three clear the Sunday morning bar</title>
@@ -1206,24 +1212,6 @@
       <category>Tech news</category>
       <description>Growth Equity at Goldman Sachs Alternatives led the Series E, as Techmeme reports from Bloomberg. CEO Aaron Katz told Bloomberg ClickHouse expects to pass $500 million in annualized revenue by the end of 2026.</description>
       <content:encoded><![CDATA[<p>Growth Equity at Goldman Sachs Alternatives led the Series E, as <a href="https://www.techmeme.com/261214/p24#a261214p24">Techmeme reports from Bloomberg</a>. CEO Aaron Katz told Bloomberg ClickHouse expects to pass $500 million in annualized revenue by the end of 2026.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Kanye built Izzo&#x27;s hook by cutting the middle phrase</title>
-      <link>https://www.instagram.com/reel/Dg24FSAoUAY/</link>
-      <guid isPermaLink="false">7f481f4c-f4cc-4b24-b552-1d9363b103ed</guid>
-      <pubDate>Mon, 14 Dec 2026 10:36:42 GMT</pubDate>
-      <category>Hip hop</category>
-      <description>A sample study from seven-follower @sourcematerial.fm shows Kanye removing the middle of three Jackson 5 phrases in Jay-Z&#x27;s Izzo, so the third answers the first directly. He then swaps in an earlier phrase for the first while keeping that same ending, so the hook varies without losing its reply.</description>
-      <content:encoded><![CDATA[<p>A <a href="https://www.instagram.com/reel/Dg24FSAoUAY/">sample study</a> from seven-follower @sourcematerial.fm shows Kanye removing the middle of three Jackson 5 phrases in Jay-Z&#x27;s Izzo, so the third answers the first directly. He then swaps in an earlier phrase for the first while keeping that same ending, so the hook varies without losing its reply.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Three clear the evening bar</title>
-      <link>https://mtginsider.com/mtg-commander-update-december-14/</link>
-      <guid isPermaLink="false">bfe46280-fc1a-4027-84ac-a81fc46378f9</guid>
-      <pubDate>Sun, 13 Dec 2026 23:29:31 GMT</pubDate>
-      <category>Daily digest</category>
-      <description>Gavin Verhey confirmed Sunday that the 9,000-word Commander update lands Monday, December 14 at 9 a.m. MST with the fates of Jeweled Lotus and Rhystic Study still unconfirmed, while Drake&#x27;s Take Care returned to number one on Billboard&#x27;s Top Rap Albums chart for the first time since April 2012, the longest gap between number-one runs in the chart&#x27;s history. The viral claim of five…</description>
-      <content:encoded><![CDATA[<p>Gavin Verhey <a href="https://mtginsider.com/mtg-commander-update-december-14/">confirmed Sunday</a> that the 9,000-word Commander update lands Monday, December 14 at 9 a.m. MST with the fates of Jeweled Lotus and Rhystic Study still unconfirmed, while Drake&#x27;s <em>Take Care</em> <a href="https://allhiphop.com/news/drake-take-care-top-rap-albums-longest-return-no-1/">returned to number one</a> on Billboard&#x27;s Top Rap Albums chart for the first time since April 2012, the longest gap between number-one runs in the chart&#x27;s history. The viral claim of five Dyson-swarm-style anomalies also shrank on inspection, because <a href="https://aifrontierpost.com/articles/elg-discoveries-dyson-swarm-claim-10-withdrawn/">the underlying catalog</a> names only ELG-1 as a mature candidate and its author&#x27;s own audit had already withdrawn 10 claims before the Reddit post spread.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
