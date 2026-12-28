@@ -5,8 +5,17 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 23:57:22 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:58:58 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Statistics: Thompson Sampling — Daily Learning</title>
+      <link>https://id3es.com/math/bayesian-bandits.html</link>
+      <guid isPermaLink="false">e6f4c7fb-e988-4264-90bf-b3f36070250c</guid>
+      <pubDate>Mon, 28 Dec 2026 15:01:04 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Say one ad variant has won about 55% of 90 trials and another has won 3 of its only 5, for 60%, so a greedy rule picks the newcomer every time and may never learn whether that 60% is real. Thompson sampling, a Bayesian answer to explore-vs-exploit, instead draws a plausible win rate for each option from your current uncertainty about it and picks the highest draw, which here favors the newcomer…</description>
+      <content:encoded><![CDATA[<p>Say one ad variant has won about 55% of 90 trials and another has won 3 of its only 5, for 60%, so a greedy rule picks the newcomer every time and may never learn whether that 60% is real. Thompson sampling, a Bayesian answer to explore-vs-exploit, instead <a href="https://id3es.com/math/bayesian-bandits.html">draws a plausible win rate for each option from your current uncertainty about it</a> and picks the highest draw, which here favors the newcomer only about 55% of the time, so trials split roughly evenly until evidence narrows the uncertainty and exploration fades: act as if a randomly drawn plausible world were true, and let uncertainty itself drive exploration.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Statistics: Simpson&#x27;s Paradox — Daily Learning</title>
       <link>https://en.wikipedia.org/wiki/Simpson&#x27;s_paradox</link>
