@@ -5,8 +5,20 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:57:30 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:01:14 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Statistics: The Kelly Criterion — Daily Learning</title>
+      <link>https://value-betting.space/articles/kelly-criterion-how-much-to-stake</link>
+      <guid isPermaLink="false">657e6bb7-3322-494c-8240-8eb0d701bef7</guid>
+      <pubDate>Tue, 29 Dec 2026 14:59:21 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/657e6bb7-3322-494c-8240-8eb0d701bef7.webp" type="image/webp" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/657e6bb7-3322-494c-8240-8eb0d701bef7.webp"/>
+      <description>An edge tells you a bet is worth taking, and Kelly tells you how much of your bankroll it deserves: size repeated bets as edge divided by odds, so a 55% winner at even money gets about 10% of your bankroll, while staking everything makes eventual ruin nearly certain. Because your estimated edge is uncertain, many people bet half-Kelly or less, since overbetting hurts long-run growth far more than…</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/657e6bb7-3322-494c-8240-8eb0d701bef7.webp" alt="Statistics: The Kelly Criterion — Daily Learning"/></p>
+<p>An edge tells you a bet is worth taking, and Kelly tells you how much of your bankroll it deserves: size repeated bets as edge divided by odds, so a 55% winner at even money gets <a href="https://value-betting.space/articles/kelly-criterion-how-much-to-stake">about 10% of your bankroll</a>, while staking everything makes eventual ruin nearly certain. Because your estimated edge is uncertain, many people bet half-Kelly or less, since overbetting hurts long-run growth far more than underbetting; having an edge is not enough, because sizing decides whether it compounds or blows up.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Statistics: Thompson Sampling — Daily Learning</title>
       <link>https://id3es.com/math/bayesian-bandits.html</link>
