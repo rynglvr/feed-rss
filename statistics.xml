@@ -5,8 +5,20 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:01:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:58:43 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Statistics: Regression to the Mean — Daily Learning</title>
+      <link>https://en.wikipedia.org/wiki/Regression_to_the_mean</link>
+      <guid isPermaLink="false">1df2a5ac-23d5-4ef3-8e14-3ba50fb51d98</guid>
+      <pubDate>Wed, 30 Dec 2026 14:58:39 GMT</pubDate>
+      <category>Daily Learning</category>
+      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1df2a5ac-23d5-4ef3-8e14-3ba50fb51d98.png" type="image/png" medium="image"/>
+      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1df2a5ac-23d5-4ef3-8e14-3ba50fb51d98.png"/>
+      <description>Extreme results are usually part skill, part luck, so the next result tends to drift back toward average, not because the universe balances out but because the luck part rarely repeats at full strength; that drift is regression to the mean. A poker player winning at 15 big blinds per 100 hands over a hot month, when their true edge is closer to 5, should expect future months nearer 5 even playing…</description>
+      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/1df2a5ac-23d5-4ef3-8e14-3ba50fb51d98.png" alt="Statistics: Regression to the Mean — Daily Learning"/></p>
+<p>Extreme results are usually part skill, part luck, so the next result tends to drift back toward average, not because the universe balances out but because the luck part rarely repeats at full strength; that drift is <a href="https://en.wikipedia.org/wiki/Regression_to_the_mean">regression to the mean</a>. A poker player winning at 15 big blinds per 100 hands over a hot month, when their true edge is closer to 5, should expect future months nearer 5 even playing just as well, just as a team shooting 55% from three for a week is probably good but not that good, and praising after a peak or scolding after a slump often takes credit for improvement that was coming anyway.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Statistics: The Kelly Criterion — Daily Learning</title>
       <link>https://value-betting.space/articles/kelly-criterion-how-much-to-stake</link>
