@@ -5,8 +5,17 @@
     <link>https://github.com/rynglvr/feed-rss</link>
     <description>Statistics — the daily bite-sized statistics concepts from Ryan&#x27;s Muse Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:58:43 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:58:42 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/rynglvr/feed-rss/main/statistics.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Statistics: Conformal Prediction — Daily Learning</title>
+      <link>https://arxiv.org/abs/2107.07511?context=cs</link>
+      <guid isPermaLink="false">8728328d-e819-44bc-8578-4ccd026b5070</guid>
+      <pubDate>Thu, 31 Dec 2026 14:57:47 GMT</pubDate>
+      <category>Daily Learning</category>
+      <description>Conformal prediction, as Angelopoulos and Bates set out in their 2021 tutorial, turns any model&#x27;s point prediction into an interval with a coverage guarantee and no assumption that the model or data follow a particular distribution: hold out calibration cases the model wasn&#x27;t trained on, measure how wrong it typically was there, and widen new predictions enough to cover the truth at your chosen…</description>
+      <content:encoded><![CDATA[<p>Conformal prediction, as Angelopoulos and Bates set out in their 2021 tutorial, turns any model&#x27;s point prediction into an interval with a <a href="https://arxiv.org/abs/2107.07511?context=cs">coverage guarantee</a> and no assumption that the model or data follow a particular distribution: hold out calibration cases the model wasn&#x27;t trained on, measure how wrong it typically was there, and widen new predictions enough to cover the truth at your chosen rate, say 90%, as long as future cases are exchangeable with the calibration cases, roughly drawn the same way. If a model predicts a player will score 24 points and calibration says a 6-point cushion gives 90% coverage, the interval is 18–30 points, and over many such predictions about 90% of those intervals should contain the actual total even if the model is mediocre, since a bad model just earns wider, more honest intervals; that 90% is overall coverage, though, not a promise for every subgroup or a specific game, and the guarantee can break if the world shifts, like an injury or rule change making new games unlike the calibration games.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Statistics: Regression to the Mean — Daily Learning</title>
       <link>https://en.wikipedia.org/wiki/Regression_to_the_mean</link>
@@ -91,11 +100,8 @@
       <guid isPermaLink="false">7285cd67-5191-4593-b7cd-f00e1647c6ad</guid>
       <pubDate>Wed, 23 Dec 2026 14:59:22 GMT</pubDate>
       <category>Daily Learning</category>
-      <media:content url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7285cd67-5191-4593-b7cd-f00e1647c6ad.jpg" type="image/jpeg" medium="image"/>
-      <media:thumbnail url="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7285cd67-5191-4593-b7cd-f00e1647c6ad.jpg"/>
       <description>Think of calibration as a forecast keeping its promises in bulk: events you call 70% likely should happen about 70% of the time over many such calls, so a model that calls 100 different underdogs 30% shots and sees only 18 win is overconfident about them even if its rankings are good, because calibration is distinct from sharpness and discrimination, which concern how decisive the calls are and…</description>
-      <content:encoded><![CDATA[<p><img src="https://raw.githubusercontent.com/rynglvr/feed-rss/main/media/7285cd67-5191-4593-b7cd-f00e1647c6ad.jpg" alt="Statistics: Calibration — Daily Learning"/></p>
-<p>Think of calibration as a forecast keeping its promises in bulk: events you call <a href="https://www.siktintelligence.com/blog/forecast-calibration">70% likely</a> should happen about 70% of the time over many such calls, so a model that calls 100 different underdogs 30% shots and sees only 18 win is overconfident about them even if its rankings are good, because calibration is distinct from <a href="https://wlazlod.github.io/probcal/concepts/why-calibration/">sharpness and discrimination</a>, which concern how decisive the calls are and whether the right cases rank higher. That distinction matters wherever a percentage drives a decision, since an inflated win chance inflates expected value and can turn a pass or fold into a bet or call without a real edge, and in data science it can push cases across an action threshold for the wrong reason.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Think of calibration as a forecast keeping its promises in bulk: events you call <a href="https://www.siktintelligence.com/blog/forecast-calibration">70% likely</a> should happen about 70% of the time over many such calls, so a model that calls 100 different underdogs 30% shots and sees only 18 win is overconfident about them even if its rankings are good, because calibration is distinct from <a href="https://wlazlod.github.io/probcal/concepts/why-calibration/">sharpness and discrimination</a>, which concern how decisive the calls are and whether the right cases rank higher. That distinction matters wherever a percentage drives a decision, since an inflated win chance inflates expected value and can turn a pass or fold into a bet or call without a real edge, and in data science it can push cases across an action threshold for the wrong reason.</p>]]></content:encoded>
     </item>
     <item>
       <title>Statistics: The False Discovery Rate — Daily Learning</title>
